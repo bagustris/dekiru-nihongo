@@ -57,14 +57,20 @@ async function getLesson(book, n) {
 }
 
 // --- views ---
-async function renderHome() {
+// Each route() bumps this; an async render that finds it changed has been
+// superseded by a newer navigation and must not touch the DOM or the player.
+let renderSeq = 0;
+
+async function renderHome(seq) {
   Player.setQueue([]);
   el.app.replaceChildren(h('p', { class: 'muted' }, '読み込み中… Loading'));
   let books;
   try { books = await getBooks(); } catch {
+    if (seq !== renderSeq) return;
     el.app.replaceChildren(h('p', { class: 'error' }, 'data/books.json を読み込めません。Could not load data.'));
     return;
   }
+  if (seq !== renderSeq) return;
   el.app.replaceChildren(
     h('p', { class: 'intro' }, '台本をタップすると音声が流れます。Tap a script to hear its audio.'),
     books.map((b) => h('section', { class: 'card' },
@@ -89,14 +95,21 @@ function lineEl(ln) {
     ln.kansai && variantBlock('kansai', '関西弁 Kansai', ln.kansai));
 }
 
-async function renderLesson(book, n) {
+async function renderLesson(book, n, seq) {
+  Player.setQueue([]);
   el.app.replaceChildren(h('p', { class: 'muted' }, '読み込み中… Loading'));
   let les, books;
   try { [les, books] = await Promise.all([getLesson(book, n), getBooks()]); } catch {
+    if (seq !== renderSeq) return;
     el.app.replaceChildren(h('p', { class: 'error' }, 'レッスンを読み込めません。Could not load lesson.'));
     return;
   }
+  if (seq !== renderSeq) return;
   const meta = books.find((b) => b.id === book);
+  if (!meta) {
+    el.app.replaceChildren(h('p', { class: 'error' }, 'レッスンを読み込めません。Could not load lesson.'));
+    return;
+  }
   const queue = [];
   const sections = les.sections.map((sec) => h('section', { class: 'card' },
     h('h3', {}, `${sec.id} ${sec.title}`, sec.bookPage ? h('span', { class: 'sub' }, `本冊 p.${sec.bookPage}`) : null),
@@ -126,8 +139,9 @@ async function renderLesson(book, n) {
 }
 
 function route() {
+  const seq = ++renderSeq;
   const m = location.hash.match(/^#\/b\/(\d+)\/(\d+)$/);
-  if (m) renderLesson(m[1], Number(m[2])); else renderHome();
+  if (m) renderLesson(m[1], Number(m[2]), seq); else renderHome(seq);
 }
 window.addEventListener('hashchange', route);
 

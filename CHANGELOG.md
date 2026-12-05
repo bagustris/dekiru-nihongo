@@ -9,6 +9,17 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [0.1.1]
+
+### Fixed
+- Offline audio caching: the service worker no longer drops audio responses
+  (206 Range replies made `cache.put()` throw, which lost the response), caches
+  only complete files, and answers Range requests from the cache.
+- Navigating quickly between lessons/home could render a stale page over the
+  newer one; unknown book ids no longer crash the lesson view, and playback
+  stops as soon as you leave a lesson.
+- `icon.svg` is now precached.
+
 ## [0.1.0]
 
 ### Added

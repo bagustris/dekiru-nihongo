@@ -144,7 +144,7 @@ def parse(pdf: Path, book: str):
             continue
         for sec in lessons[ln]["sections"]:
             for it in sec["items"]:
-                if sec["id"] == st and it["no"] == no and it["track"] == "202" and ln == 15:
+                if sec["id"] == st and it.get("no") == no and it["track"] == "202" and ln == 15:
                     it["track"] = track
     # an item with no track is a sub-part ("2 -2") of the previous item: merge
     for les in lessons.values():

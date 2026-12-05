@@ -3,7 +3,7 @@
 
 Usage: transcribe.py            # all textless tracks of 7024083/7024084 + every 7024085 track
 Writes data/asr/<book>/<track>.json = {"segments": [{"start","end","text"}]}. Skips existing files.
-Whisper gives no speaker labels; merge_asr.py turns segments into unlabeled lines (asr: true).
+Whisper gives no speaker labels; build_data.py turns segments into unlabeled lines (asr: true).
 """
 import json, sys, glob, re
 from pathlib import Path
@@ -21,7 +21,7 @@ def wanted():
                     if it.get("textless"):
                         yield book, it["track"]
     for p in sorted(glob.glob(str(ROOT / "raw/7024085_audio0*/**/*.mp3"), recursive=True)):
-        yield "7024085", Path(p).stem
+        yield "7024085", re.sub(r"_v\d$", "", Path(p).stem)
 
 
 def source(book, track):
@@ -37,6 +37,9 @@ def main():
         if out.exists():
             continue
         src = source(book, track)
+        if src is None:
+            print(book, track, "no source mp3, skipped", file=sys.stderr)
+            continue
         segs, _ = model.transcribe(src, language="ja", beam_size=5, vad_filter=True,
                                    condition_on_previous_text=False)
         data = {"segments": [{"start": round(s.start, 2), "end": round(s.end, 2), "text": s.text.strip()} for s in segs]}
