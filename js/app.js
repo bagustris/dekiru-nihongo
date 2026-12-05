@@ -14,8 +14,17 @@ const el = {
   playerNext: document.getElementById('player-next'),
 };
 
-function openSettings() { el.settingsOverlay.classList.remove('hidden'); }
-function closeSettings() { el.settingsOverlay.classList.add('hidden'); }
+function openSettings() {
+  el.settingsOverlay.classList.remove('hidden');
+  el.btnSettingsClose.focus();
+}
+function closeSettings() {
+  el.settingsOverlay.classList.add('hidden');
+  el.btnSettings.focus();
+}
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && !el.settingsOverlay.classList.contains('hidden')) closeSettings();
+});
 
 el.btnHomeTitle.addEventListener('click', () => { location.hash = '#/'; });
 
@@ -73,7 +82,7 @@ async function renderHome(seq) {
   if (seq !== renderSeq) return;
   el.app.replaceChildren(
     h('p', { class: 'intro' }, '台本をタップすると音声が流れます。Tap a script to hear its audio.'),
-    books.map((b) => h('section', { class: 'card' },
+    ...books.map((b) => h('section', { class: 'card' },
       h('h2', {}, b.title, h('span', { class: 'sub' }, b.en)),
       h('ol', { class: 'lesson-list' }, b.lessons.map((l) =>
         h('li', {}, h('a', { href: `#/b/${b.id}/${l.lesson}` },
@@ -132,8 +141,8 @@ async function renderLesson(book, n, seq) {
   el.app.replaceChildren(
     h('p', {}, h('a', { href: '#/' }, '← ' + meta.title)),
     h('h2', { class: 'lesson-title' }, `第${les.lesson}課 ${les.title}`),
-    h('p', { class: 'notice' }, '丁寧さの違い・関西弁は AI が作成した学習用の例で、正確とは限りません。Register and Kansai-ben variants are AI-generated study aids and may be imperfect; "auto" lines are machine-transcribed.'),
-    sections,
+    h('p', { class: 'notice' }, '丁寧さの違い・関西弁は AI が作成した学習用の例で、正確とは限りません。Register and Kansai-ben variants are AI-generated study aids.'),
+    ...sections,
     h('nav', { class: 'lesson-nav' }, prev, next));
   window.scrollTo(0, 0);
 }

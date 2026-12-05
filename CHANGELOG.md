@@ -9,6 +9,13 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [0.1.2]
+
+### Fixed
+- Home and lesson pages rendered "[object HTMLElement]" instead of content.
+- Escape closes the settings dialog and focus moves in/out of it.
+- `encode_audio.sh` now aborts on track-name collisions.
+
 ## [0.1.1]
 
 ### Fixed

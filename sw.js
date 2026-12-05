@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'dekiru-nihongo-v2';
+const CACHE_VERSION = 'dekiru-nihongo-v3';
 
 // Explicit file list, not a glob — must mirror every <script>/<link> in
 // index.html. Bump CACHE_VERSION whenever any of these change, or installed
