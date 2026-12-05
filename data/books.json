@@ -1,0 +1,196 @@
+[
+ {
+  "id": "7024083",
+  "title": "できる日本語 初級",
+  "en": "Beginner (Shokyu)",
+  "lessons": [
+   {
+    "lesson": 1,
+    "title": "はじめまして",
+    "tracks": 22,
+    "variants": 76
+   },
+   {
+    "lesson": 2,
+    "title": "買い物・食事",
+    "tracks": 16,
+    "variants": 80
+   },
+   {
+    "lesson": 3,
+    "title": "スケジュール",
+    "tracks": 23,
+    "variants": 100
+   },
+   {
+    "lesson": 4,
+    "title": "私の国・町",
+    "tracks": 23,
+    "variants": 88
+   },
+   {
+    "lesson": 5,
+    "title": "休みの日",
+    "tracks": 21,
+    "variants": 106
+   },
+   {
+    "lesson": 6,
+    "title": "一緒に！",
+    "tracks": 24,
+    "variants": 124
+   },
+   {
+    "lesson": 7,
+    "title": "友達の家で",
+    "tracks": 20,
+    "variants": 91
+   },
+   {
+    "lesson": 8,
+    "title": "大切な人",
+    "tracks": 21,
+    "variants": 130
+   },
+   {
+    "lesson": 9,
+    "title": "好きなこと",
+    "tracks": 20,
+    "variants": 116
+   },
+   {
+    "lesson": 10,
+    "title": "バスツアー",
+    "tracks": 20,
+    "variants": 76
+   },
+   {
+    "lesson": 11,
+    "title": "私の生活",
+    "tracks": 20,
+    "variants": 120
+   },
+   {
+    "lesson": 12,
+    "title": "病気・けが",
+    "tracks": 17,
+    "variants": 115
+   },
+   {
+    "lesson": 13,
+    "title": "私のおすすめ",
+    "tracks": 14,
+    "variants": 96
+   },
+   {
+    "lesson": 14,
+    "title": "国・町の習慣",
+    "tracks": 20,
+    "variants": 101
+   },
+   {
+    "lesson": 15,
+    "title": "イベント情報・ニュースから",
+    "tracks": 19,
+    "variants": 110
+   }
+  ]
+ },
+ {
+  "id": "7024084",
+  "title": "できる日本語 初中級",
+  "en": "Pre-intermediate (Shochukyu)",
+  "lessons": [
+   {
+    "lesson": 1,
+    "title": "新しい一歩",
+    "tracks": 18,
+    "variants": 142
+   },
+   {
+    "lesson": 2,
+    "title": "楽しいショッピング",
+    "tracks": 21,
+    "variants": 121
+   },
+   {
+    "lesson": 3,
+    "title": "私の目標",
+    "tracks": 15,
+    "variants": 90
+   },
+   {
+    "lesson": 4,
+    "title": "住んでいる町で",
+    "tracks": 14,
+    "variants": 76
+   },
+   {
+    "lesson": 5,
+    "title": "大変な1日",
+    "tracks": 15,
+    "variants": 114
+   },
+   {
+    "lesson": 6,
+    "title": "旅行に行こう",
+    "tracks": 11,
+    "variants": 48
+   },
+   {
+    "lesson": 7,
+    "title": "西川さんの家へ",
+    "tracks": 14,
+    "variants": 73
+   },
+   {
+    "lesson": 8,
+    "title": "ありがとう",
+    "tracks": 16,
+    "variants": 105
+   },
+   {
+    "lesson": 9,
+    "title": "アルバイト先で",
+    "tracks": 17,
+    "variants": 79
+   },
+   {
+    "lesson": 10,
+    "title": "旅行に行って",
+    "tracks": 21,
+    "variants": 118
+   },
+   {
+    "lesson": 11,
+    "title": "地域社会の中で",
+    "tracks": 13,
+    "variants": 71
+   },
+   {
+    "lesson": 12,
+    "title": "私の健康法",
+    "tracks": 17,
+    "variants": 83
+   },
+   {
+    "lesson": 13,
+    "title": "親の気持ち・子の気持ち",
+    "tracks": 14,
+    "variants": 74
+   },
+   {
+    "lesson": 14,
+    "title": "イベント・行事",
+    "tracks": 15,
+    "variants": 70
+   },
+   {
+    "lesson": 15,
+    "title": "気になるニュース",
+    "tracks": 13,
+    "variants": 46
+   }
+  ]
+ }
+]

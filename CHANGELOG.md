@@ -1,0 +1,21 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+The version shown in the app's Settings → About panel is read from the latest
+entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
+source of truth for the app version.
+
+## [0.1.0]
+
+### Added
+- Click-to-play reader for できる日本語 第2版 初級 (7024083, 300 tracks) and
+  初中級 (7024084, 234 tracks): every script item plays its audio track.
+- Opposite-register (casual ⇄ teineigo) and Kansai-ben variants for each line,
+  behind settings toggles. Variants are AI-generated study aids.
+- Tracks whose script is not printed in the PDF (「聞いてみよう」 etc.) show
+  "see the book, p.N" instead of text.
+- Installable, offline-capable PWA; playback speed and auto-play-next settings.

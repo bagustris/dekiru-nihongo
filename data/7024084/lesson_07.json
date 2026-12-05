@@ -1,0 +1,483 @@
+{
+ "book": "7024084",
+ "lesson": 7,
+ "title": "西川さんの家へ",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "初めての訪問",
+   "items": [
+    {
+     "track": "095",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 102
+    },
+    {
+     "no": 1,
+     "track": "096",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン、パク、アンナ",
+       "text": "こんにちは。",
+       "register": "casual"
+      },
+      {
+       "speaker": "西川",
+       "text": "ああ、ワンさん、こんにちは。お父さん、こちら、交流会で友達になったワンさんとパクさんとアンナさん。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "はじめまして。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川父",
+       "text": "皆さん、よくいらっしゃいました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン、パク、アンナ",
+       "text": "お邪魔します。⋮",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川父",
+       "text": "ワンさん、日本の生活はいかがですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "中国とはいろいろなことが違って、とてもおもしろいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川父",
+       "text": "そうですか。今は何をなさっているんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "学生です。日本語学校で日本語を勉強しています。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "097",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "お父さんは、お休みの日、どんなことをなさっているんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川父",
+       "text": "私は音楽を聞くのが好きで、ときどき、コンサートに行きます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうなんですか。私も好きです！どんな音楽をお聞きになりますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川父",
+       "text": "よくクラシックを聞きます。ワンさんはクラシックをお聞きになりますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "はい、大好きです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "098",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "あ、旅行の写真がありますね。どちらへ行かれたんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川姉",
+       "text": "長野です。山に登ったり、温泉に入ったりしました。いいところですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "私も行ったことがあります！また行きたいです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "099",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "西川母",
+       "text": "料理ができましたよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "あっ、お手伝いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川母",
+       "text": "ありがとう。じゃ、これを持って行ってもらえませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "はい。どこに置きましょうか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "あ、アンナさん、ここにお願いします。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "100",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "中村",
+       "text": "こんにちは。中村と言います。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "ナタポンと申します。",
+       "register": "polite"
+      },
+      {
+       "speaker": "中村",
+       "text": "ナタポンさんは日本で何をなさっているんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "私は日本語学校で日本語を勉強しています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "中村",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "将来は国へ帰って自分の会社を作りたいんです。中村さんは何をなさっているんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "中村",
+       "text": "私は旅行会社で働いています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "わあ、いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "101",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "高橋",
+       "text": "こんにちは。はじめまして。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "パクと申します。よろしくお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "高橋",
+       "text": "パクさんですね。私は高橋です。よろしくお願いします。パクさんはどちらからいらっしゃったんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "韓国のプサンから参りました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "高橋",
+       "text": "プサンですか。あのう、ニュースで見ましたが、台風は大丈夫ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "ご存じですか。大変でしたが、もう大丈夫です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "高橋",
+       "text": "そうですか。よかったです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "102",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "中村さんはどちらに住んでいるんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "中村",
+       "text": "私は今、横浜に住んでいます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "横浜ですか。いいところですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "中村",
+       "text": "ええ、遊ぶところがたくさんあります。海が見える公園もあるし、中華街もあります。アンナさんは、週末はどんなことをなさっているんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "私は、友達と食事をしたり、買い物をしたりすることが多いです。でも、家で音楽を聞いて、ゆっくりするのも好きです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "中村",
+       "text": "音楽ですか。どんな音楽をお聞きになるんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "いろいろ聞きますが、特にジャズが好きです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "中村",
+       "text": "そうですか。あっ、今度、横浜でジャズコンサートがありますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "えっ、本当ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "中村",
+       "text": "はい。もしよかったら、一緒に行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ええ、ぜひ！",
+       "register": "casual"
+      },
+      {
+       "speaker": "中村",
+       "text": "じゃ、またご連絡しますね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "はい。お待ちしています。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 95
+  },
+  {
+   "id": "ST2",
+   "title": "一緒に作りましょう",
+   "items": [
+    {
+     "no": 1,
+     "track": "103",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "西川母",
+       "text": "アンナさん、今日はよろしくお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "今日の料理はシチーという家庭料理です。おいしいですよ。まず、肉を小さく切ります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川母",
+       "text": "……このくらいでいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "はい。切った肉と水、ローリエを鍋に入れて、肉がやわらかくなるまでゆでます。だいたい30分くらいです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "104",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "……肉をゆでている間に、野菜を切りましょう。タマネギは薄く切ります。ニンジンとジャガイモは細く切ります。タマネギとニンジンはフライパンで少し炒めます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川母",
+       "text": "アンナさん、これは何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "これはキャベツの漬物です。あとで一緒に煮ます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川母",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "105",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "西川母",
+       "text": "肉はそろそろいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "はい、そうですね。じゃ、キャベツとほかの野菜も入れましょう。沸騰したら、弱火にして、野菜がやわらかくなるまで煮ます。7分くらいです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "106",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "……そろそろ見てみましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川母",
+       "text": "おいしそうですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "じゃ、最後に、塩、コショウで味をつけましょう。ちょっと食べてみてください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川母",
+       "text": "おいしいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "もっとすっぱくしたかったら、お酢を入れるといいですよ。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 0,
+     "track": "107",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "木村",
+       "text": "ええと、まず初めに材料を切っておきます。タマネギは薄く切って、ジャガイモとニンジンと肉は小さく切っておきます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "タマネギは薄く、ジャガイモとニンジンは小さく……。わかりました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "次に、そのタマネギをフライパンで炒めます。茶色くなったら、肉、ジャガイモとニンジンを入れて、一緒に炒めます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "タマネギが茶色くなるまで……。何分ぐらいかかりますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "うーん。本当は30分ぐらいがいいですけど、早く作りたいときは10分ぐらいでもいいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、肉はどんな肉がいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "好きな肉でいいですよ。4人分で200グラムぐらい？ええと、それで、みんな一緒に炒めたら、水を入れて、弱火にしてください。野菜がやわらかくなるまで煮ます。最後にカレールーを入れたら、できあがりです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "ルーは最後ですね、わかりました。今晩、作ってみます。ありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "track": "108",
+     "kind": "listen",
+     "textless": true,
+     "lines": []
+    }
+   ],
+   "bookPage": 99
+  }
+ ]
+}

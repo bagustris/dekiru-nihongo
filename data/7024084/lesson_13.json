@@ -1,0 +1,488 @@
+{
+ "book": "7024084",
+ "lesson": 13,
+ "title": "親の気持ち・子の気持ち",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "町で見かけた子どもたち",
+   "items": [
+    {
+     "track": "193",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 188
+    },
+    {
+     "no": 1,
+     "track": "194",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "あ、あそこ。人がたくさん集まってるね。あれ、何？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "ああ、塾だよ。子どもを待ってるの。ほら、子どもたちが出てきたよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "わあ、小さい子どももたくさんいるね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうだね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "私が親だったら、小さいときはもっと子どもを遊ばせるけど……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "そっか。でも、あの子のお父さん、お母さんはあの子の将来のために、いろいろ習わせてるんだと思うよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうだけど……。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "195",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "あ、あそこを見て。子どもたちが道に絵を描いて遊んでるよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "本当だ。この間は、公園で子どもたちが野球をやってるのを見たよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "遅くまで、とても頑張っていた。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "196",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "私も子どもの頃は、よく友達とサッカーをしていたよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうなんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "勉強も大切だけど、やっぱり子どもは外で元気に遊んだほうがいいと思う。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "それもそうだね。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "197",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "Ａ",
+       "text": "あ、見て！子どもがお年寄りの荷物を持ってあげてるよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "本当だ。えらいね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "この間は電車でお年寄りが乗ってきたのに、ずっと座ってる高校生を見たけど、ああいう子どももいるんだね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "うん。僕はこの間、子どもたちが街でごみ拾いをしてるのを見たよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "ボランティアでやってたみたい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "そうなんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "僕も子どもの頃はよくボランティアに参加したな。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "私も。子どもにボランティアをさせるのはいい経験になるよね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "うん。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "198",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "Ａ",
+       "text": "あの子、歩きながらゲームしてる。前見ないで歩いてるけど大丈夫かな。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "本当だ。あ、危ない。……あーよかった。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "危なかったね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "そうだね。歩きながらするのはちょっとね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "うん、僕も子どもの頃からゲームをしてて今もとても好きだけど、歩きながらは危ないよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "うん。ゲームが悪いんじゃなくて、ゲームの使い方がよくないから、ゲームが悪いものみたいに言われるんだよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "そうだね。ゲームは頭にもいいと思うし、人と友達になるのにも便利だと思う。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "うん。みんなで一緒に遊べるゲームもあるからね。家の中でスポーツができるゲームもあって、おもしろいよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "あ、知ってる。休みの日、家族みんなで遊べていいらしいね。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "199",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "Ａ",
+       "text": "わあ、子どもが外で元気に遊んでいますよ。あんなに汚くなって！",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "わあ、すごいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "前はああいう子どもがたくさんいたのにね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "ええ。昔は川や山で遊んでいましたが、今は自由に遊べるところが少なくなってしまいましたからね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "本当に残念ですね。でも、私はできれば、自分の子どもは自然の中で遊ばせたいと思っているんです。学校で習えないことがいろいろ学べますから。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "そうですね。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 181
+  },
+  {
+   "id": "ST2",
+   "title": "思い出すと",
+   "items": [
+    {
+     "no": 1,
+     "track": "200",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "これ、山口さんのお母さん？",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "うん、そうだよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。優しそうな人だね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "うーん、私が子どもの頃は厳しかったよ。毎日テレビばかり見てたから、よく叱られた。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "201",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "山口",
+       "text": "毎日勉強させられたし、掃除や料理も手伝わされた。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "そのときは大変で、お母さんの気持ちがわからなかったけど、今は自分で何でもできるようになって、よかったと思ってる。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "そっか。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "今になってあのときのお母さんの気持ちを考えると、とても感謝してるよ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "202",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "山口",
+       "text": "パクさんのうちはどうだった？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "私の両親も教育には熱心だったけど、そんなに厳しくなかった。やりたいことはだいたいさせてくれたよ。小学生のときは水泳を習わせてもらったし、高校生のときは友達と旅行に行かせてもらった。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "へえ。そうなんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "私も子どもには好きなことをさせたいと思っているんだ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "203",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "Ａ",
+       "text": "子どもの頃、ご両親は厳しかった？",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "うん、とっても厳しかった。子どもの頃、食べ物は全部食べろ！ご飯を食べるときはテレビを見るな！とよく言われたよ。お菓子ばかり食べていたから、よく叱られたよ。毎日、嫌いな野菜を食べさせられた。食事が終わるまでずっと両親が見てて、私は泣きながら食べたこともあるよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "でも、何でも食べられるようになって、今はよかったと思ってるよ。自分の子どもにも同じことを教えたいな。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "204",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "Ａ",
+       "text": "子どもの頃何か習ってた？",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "うん、僕は子どもの頃ピアノを習ってた。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "へえ。いいね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "うん、でも、小さい頃は母に毎日毎日練習させられて嫌だった。なかなか上手にならなくて、やめたいと思ったときもあった。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "そっか。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "でも、発表会で上手に弾けたとき、みんなに褒められて、うれしかった。それで音楽が好きになって、高校生まで続けたんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "へえ、そうなんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "今はもう習ってないけど、ときどきピアノを弾くよ。好きな曲を自由に弾けるようになって、ピアノを楽しむことができるから、ピアノを習ってよかったと思ってるよ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "205",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "Ａ",
+       "text": "これ、どこへ行ったときの写真ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "イギリスへ行ったときの写真です。高校生のときに1年間留学していたんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "へえ。留学ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "私は英語の勉強のために1年イギリスへ行きたくて、両親に何回も頼みました。でも、両親は私を心配して、なかなか留学させてくれませんでした。そのときは両親が嫌いになって、けんかもしました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "へえ。それで、どうしたんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "私は英語を一生懸命勉強して、やる気を見せて、やっとイギリスへ行かせてもらいました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "そうですか。イギリスは楽しかったですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "ええ。イギリスへ行って、1人になって、両親が今まで私にいろいろなことをしてくれていたことが、初めてわかりました。今、私は日本へ来ていますが、その気持ちは変わっていません。両親のことをとても大切に思っています。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "track": "206",
+     "kind": "listen",
+     "textless": true,
+     "lines": []
+    }
+   ],
+   "bookPage": 185
+  }
+ ]
+}

@@ -1,0 +1,772 @@
+{
+ "book": "7024084",
+ "lesson": 2,
+ "title": "楽しいショッピング",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "上手に買い物",
+   "items": [
+    {
+     "track": "019",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 42
+    },
+    {
+     "no": 1,
+     "track": "020",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "いろいろなカメラがありますね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "そうですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "メアリーさん、あのカメラはどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "あのカメラですか。あれは高そうです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "……あっ、メアリーさん、29,800円ですよ。ほら。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "あっ、安いですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "021",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "このカメラ、かわいいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "よかったら、このカメラで写真を撮ってみますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "え、撮ってみてもいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "ええ、どうぞ、どうぞ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "……わあ、小さくて軽いですね。パクさんも持ってみて。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "わあ、本当だ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "022",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "メアリー",
+       "text": "あのう、そのカメラを見せてもらえませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "はい、こちらはおすすめですよ。暗いところでもきれいな写真を撮ることができます。夜、写真を撮りたいとき、このボタンを押してください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "はい。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "023",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "このカメラはいろいろなことができますから、いいと思いますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "でも、ボタンが多いですから、ちょっとわかりにくいです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "track": "024",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "ああ、そうですね。ボタンが多すぎますね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "はい。もっと使い方が簡単なのがいいです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 6,
+     "track": "025",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "あ、メアリーさん、これはどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "あ、よさそうですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "こちらは今、大変人気がありますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "あ、画面が大きいので、見やすいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "026",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "西川",
+       "text": "ホセさんは何か買いたいものがありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ホセ",
+       "text": "来週、富士山に登るので、靴を買いたいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "じゃ、4階へ行きましょう。⋮",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "いらっしゃいませ。どんな靴をお探しですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ホセ",
+       "text": "あのう、山に登るとき、はく靴はありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "はい、こちらです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "ホセさん、この靴はどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ホセ",
+       "text": "あっ、よさそうですね。はいてみてもいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "はい、どうぞ。……いかがですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ホセ",
+       "text": "……ああ、ちょっと歩きにくいです。ここが痛いです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "そうですか。じゃ、こちらはいかがですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ホセ",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "西川",
+       "text": "ホセさん、それは軽そうですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ホセ",
+       "text": "はい、軽いですよ。サイズもちょうどいいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ホセ",
+       "text": "じゃ、これをください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "ありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "027",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "Ａ",
+       "text": "あ、今日はプロイさんの誕生日ですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "そうですか。じゃ、何かプレゼントをあげませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "いいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "ケーキはどうですか。プロイさんは甘い物が好きですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "そうしましょう。⋮",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "わあ、ケーキがたくさんありますね。えっ、1つ950円。高すぎますね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "でも、全部、おいしそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "ええ。あ、佐藤さん、あそこにもケーキの店がありますよ。見てみませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "そうですね。⋮",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "いらっしゃいませ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "このイチゴのケーキ、おいしそうですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "ええ。あ、ケーキの中にイチゴがたくさん入っていますよ。このお店のほうが安いですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "じゃ、このケーキを買いましょう。すみません。これを5つください。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "028",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "パクさんはどんなかばんを買いたい？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "旅行のとき持って行くかばん。大きくて、軽いかばんを買いたい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そう。じゃ、この黒いかばんはどう？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "えっ？高そうだよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ううん。高くないよ。3,000円。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。ちょっと持ってみる。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "どう？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "わあ、軽い。",
+       "register": "casual"
+      },
+      {
+       "speaker": "店員",
+       "text": "いかがですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "このかばんはとても軽くて、持ちやすいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "ええ、そちらは今年の新しいかばんで、今、人気がありますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。あのう、その黄色いのも見せてもらえませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "はい、どうぞ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "わあ、ちょっと大きすぎますね。……この黒いかばんがいいです。これをください。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 33
+  },
+  {
+   "id": "ST2",
+   "title": "一緒に食事",
+   "items": [
+    {
+     "no": 1,
+     "track": "029",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "おなかがすきましたね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "何を食べますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですねえ。あ、ここにメニューが置いてありますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "わあ、全部おいしそうですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "030",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "ワンさん、これは何と読みますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ええと、「むりょう」と読みますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "ああ、無料。今日、このお店はご飯が無料ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "はい。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "031",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "あ、ワンさん、「ドリンクバー」と書いてありますよ。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "032",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "「ドリンクバー」はどういう意味ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "コーヒーやジュースなどの飲み物が飲み放題という意味です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "track": "033",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "ワンさん、あちらの店もおいしそうです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですね。あ、でも、この店もよさそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "じゃ、この店にしましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 6,
+     "track": "034",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "すみませーん。ご飯、お願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ナタポンさん、またおかわりですか。食べすぎですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "あ、はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "店員",
+       "text": "お待たせしました。ご飯です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "……あれ、このご飯は多すぎますね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 7,
+     "track": "035",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "店員",
+       "text": "ありがとうございました。またお越しください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "おいしかったですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですね。食べすぎました。おなかがいっぱいです。ふーっ。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "036",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ホセ",
+       "text": "高橋さん、おなかがすきましたね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "高橋",
+       "text": "そうですね。あ、メニューが貼ってあります。おいしそうですよ。ホセさん、ここにしましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ホセ",
+       "text": "いいですね。⋮",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "いらっしゃいませ。何名様ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ホセ",
+       "text": "2人です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "こちらへどうぞ。こちらは今日のメニューです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "高橋",
+       "text": "これは辛そうですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ホセ",
+       "text": "でも、おいしそうですよ。ええと……私はこの牛肉カレーセットにします。高橋さんは？",
+       "register": "polite"
+      },
+      {
+       "speaker": "高橋",
+       "text": "私は辛い食べ物が苦手なので……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ホセ",
+       "text": "そうですか。じゃ、これはどうですか。辛い食べ物が苦手な人も食べられると書いてありますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "高橋",
+       "text": "本当だ。おいしそうですね。じゃ、私はこのカレーラーメンにします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ホセ",
+       "text": "飲み物は？",
+       "register": "casual"
+      },
+      {
+       "speaker": "高橋",
+       "text": "オレンジジュースにします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ホセ",
+       "text": "じゃ、私も。……すみません、注文をお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ホセ",
+       "text": "牛肉カレーセットを1つと、カレーラーメンを1つ、それからオレンジジュースを2つお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "かしこまりました。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "037",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "店員",
+       "text": "ご注文は？",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "ええと、すみません。この「組み合わせ自由」はどういう意味ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "こちらは「ハンバーグとパン、ハンバーグとライスのセット、どちらもできます」という意味です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。じゃ、このハンバーグセットで、ハンバーグとパンにします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "かしこまりました。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "038",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "店員",
+       "text": "こちらはケーキセットです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "わあ、おいしそう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "パクさんのケーキもおいしそうだね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "山口さん、砂糖取って。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "どうぞ。……あ、パクさん、砂糖、入れすぎだよ！",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ……私、甘くないコーヒーは飲めないから……。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "track": "039",
+     "kind": "listen",
+     "textless": true,
+     "lines": []
+    }
+   ],
+   "bookPage": 39
+  }
+ ]
+}

@@ -1,0 +1,711 @@
+{
+ "book": "7024083",
+ "lesson": 15,
+ "title": "イベント情報・ニュースから",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "これ、知ってる？",
+   "items": [
+    {
+     "track": "282",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 268
+    },
+    {
+     "no": 1,
+     "track": "283",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "何、何？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "みどり公園でフリーマーケットがあるそうです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "日曜日、一緒に行きませんか。服や本などが安いそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "いいですね。行きましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "284",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "あ、もしもし、マルコさん、今度の日曜日、時間がありますか。フリーマーケットに行きませんか。うん、うん、うん、えっ？本当？マルコさんの恋人が？そうですか。じゃ、また今度。⋮",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "メアリーさん、マルコさんの恋人が国から来るそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "へえ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "285",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アナウンサー",
+       "text": "東京都渋谷区でバスの事故がありました。この事故で歌手の木村ユウトさんがけがをしました。⋮",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "大変！大変！",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "どうしたんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "事故で木村ユウトがけがをしたそうです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "えっ！じゃ、来週のコンサートは？",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "わかりません。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 0,
+     "track": "286",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "マリヤムさん、今度の土曜日からニコニコショッピングビルでセールが始まるそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "えっ？本当ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "はい。週末、一緒に買い物に行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "いいですね。新しいスカートがほしいですから、行きたいです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "287",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "週末、高尾山へ行きませんか。高尾山でビールが飲み放題だそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "へえ、いいですね。でも、週末は雨だそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "えっ？そうなんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "来週の週末はどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "288",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "さくらセンターで交流会があるそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ。何をしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "近くに住んでいる日本人と話したり、日本料理を作ったりするそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "わあ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "アンナさん、一緒に行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "はい、ぜひ行きたいです。いつですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "ええと、2回あります。水曜日と金曜日の夜7時からだそうです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "金曜日はアルバイトがありますから、行くことができません。水曜日はどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "いいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "じゃ、水曜日に。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "289",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "交流会の鈴木さんが結婚するそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "へえ。よかったですね。一緒に何かプレゼントをあげませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいですね。何をあげますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "絵はどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですね。絵もいいですが、お皿はどうですか。まだ大きいお皿がないそうですから。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "いいですね。そうしましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "290",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "山口",
+       "text": "スマイルの木村ユウトが事故でけがをしたそうです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "えっ？本当ですか。木村ユウトは大丈夫ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "はい。でも、1か月くらい入院するそうです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "来月のコンサートは中止になったそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "残念ですね。コンサートに行きたかったです。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 257
+  },
+  {
+   "id": "ST2",
+   "title": "雑誌を見て町へ",
+   "items": [
+    {
+     "no": 1,
+     "track": "291",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "隣の町に新しい動物園ができたそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "えっ？本当ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ええ、友達と3人で行ったら、プレゼントをもらうことができるそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "プレゼント！いいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "じゃ、時間があったら、アンナさんと3人で行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいですね。じゃ、アンナさんに電話します。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "292",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "西川",
+       "text": "カルロスさん、週末、みどり公園でフリーマーケットがあるそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "えっ？フリーマーケット？",
+       "register": "casual"
+      },
+      {
+       "speaker": "西川",
+       "text": "はい。きっと安くていい物があると思います。もしよかったら、一緒に行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "いいですね。いつ行きますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "土曜日はどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "いいですね。行きましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "293",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "山口",
+       "text": "メアリーさん、一緒に料理を習いに行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "いいですね。どこで習うことができますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "そうですねえ。……あっ、さくらセンターで料理教室があるそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "へえ。ぜひ行きたいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "でも、無料じゃないと思いますが、大丈夫ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "うーん。無料じゃなくても、行きたいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "じゃ、この料理教室へ行きましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "294",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "パクさん、昨日、お台場に新しい遊園地ができたそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "ええ、私も雑誌で見ました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "日曜日、時間があったら一緒に遊びに行きませんか。きっと楽しいと思います。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいですね。あっ、でも、日曜日、天気はどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "大丈夫だと思いますが……。もし雨だったら、500円安くなるそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。じゃ、行きましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "295",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "ナタポンさん、ジョニー・スミスが日本へ来るそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "えっ？本当ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ええ、10月にコンサートがあるそうです。一緒に行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "ジョニー・スミスのコンサート！ぜひ聞きに行きたいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "明日の9時からチケットの予約が始まるそうです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "じゃ、私が予約します。どうやって予約しますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "明日9時にここに電話したら予約できると思います。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "わかりました。明日の9時に電話します。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "296",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "カルロス",
+       "text": "メアリーさん、「ミラクル」という映画を知っていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "みらくる？",
+       "register": "casual"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "とてもおもしろい映画ですよ。先週「ミラクル2」が始まりました。よかったら、今から一緒に見に行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "いいですね。映画は何時からですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "3時15分からです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "えっ！3時15分？じゃ、急ぎましょう！",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "あ、大丈夫ですよ。ニコニコ映画館は席がたくさんありますから、急がなくても見ることができると思います。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 261
+  },
+  {
+   "id": "ST3",
+   "title": "町を歩いて",
+   "items": [
+    {
+     "no": 1,
+     "track": "297",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "のどがかわきましたね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "じゃ、あそこでちょっと休みましょう。⋮",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "いらっしゃいませ。……どうぞ。⋮",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "あっ、あのう、コップが汚れています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "あっ、すみません。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "298",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク・山口",
+       "text": "ごちそうさまでした。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "ありがとうございました。⋮",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "おいしかったですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですね。あっ、見てください！東京タワーの電気がついていますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "わあ、きれいですね。写真を撮りませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "299",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "Ａ",
+       "text": "あっ、あそこに人がたくさん集まっていますよ。何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "さあ、わかりません。私たちも見に行きましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "はい。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "300",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "Ａ",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "あっ、ワンさん、今どこにいますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "すみません。今、まだバスの中にいます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "大丈夫ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "はい、事故で道が混んでいます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "また電話します。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "はい、わかりました。待っています。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 265
+  }
+ ]
+}

@@ -1,0 +1,825 @@
+{
+ "book": "7024083",
+ "lesson": 8,
+ "title": "大切な人",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "家族・友達",
+   "items": [
+    {
+     "track": "150",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 152
+    },
+    {
+     "no": 1,
+     "track": "151",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "ダニエルさんはどこに住んでいますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "上野に住んでいます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "えっ？私も上野に住んでいますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですか。上野はいいところですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "152",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "ダニエルさんは誰と住んでいますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "妻と2人で住んでいます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "153",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "アンナさんは兄弟がいますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "はい。弟が1人います。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "154",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "弟は会社員です。車の会社で働いています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "へえ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 0,
+     "track": "155",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "ナタポンさんはどこに住んでいますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "私は三鷹に住んでいます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "みたか？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "はい。学校から三鷹まで電車で20分くらいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "へえ。どんなところですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "いいところですよ。緑が多いです。そして、にぎやかです。近くに有名な美術館があります。大きい公園もあります。春、桜がとてもきれいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "156",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "",
+       "text": "山口さんは兄弟がいますか。山口さんの兄弟は何をしていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "山口さんは兄弟がいますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "はい。兄が1人と弟が1人います。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "兄は銀行で働いています。弟は中国の大学で勉強しています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。お兄さんと一緒に住んでいますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "いいえ、兄は横浜に住んでいます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "157",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "",
+       "text": "メアリーさんは日本人の友達がいますか。メアリーさんの友達は何をしていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "メアリーさんは日本人の友達がいますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "はい。2人います。川野さんと佐藤さんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "川野さんは高校で音楽を教えています。佐藤さんはコンピューターの会社で働いています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 138
+  },
+  {
+   "id": "ST2",
+   "title": "こんな人",
+   "items": [
+    {
+     "no": 1,
+     "track": "158",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "パクさん、この人は誰ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "この人は山口さんです。私の友達です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "へえ。日本人の友達がいますか。いいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "山口さんはふじみ大学の学生です。ふじみ大学で英語を勉強しています。山口さんはテニスが上手ですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "へえ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "159",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "あ、犬！パクさんのうちの犬ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい。マルコさんもペットがいますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "はい。国に犬が1匹います。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "うちの犬は目が大きいです。見てください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "わあ、かわいいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "ええ。国で毎朝、犬と公園へ行きました。犬に会いたいです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "160",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "この人は誰ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "イさんです。私の友達です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "イさんはどんな人ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "おもしろくて、親切な人です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "161",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "この人は誰ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "ジョンさんです。私の友達です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "ジョンさんは高校で英語を教えています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですか。ジョンさんはどんな人ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "親切で、おもしろい人です。サッカーがとても上手です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "去年、ジョンさんとサッカーの試合を見に行きました。とても楽しかったです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ。いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "162",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "この人は誰ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "どの人ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "このダニエルさんの隣の人です。髪が長い人……。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "あ、それは私の姉です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "へえ、お姉さんですか。お姉さんは何をしていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "姉は会社員です。旅行の会社で働いています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "お姉さんはどんな人ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "優しくて、料理が上手です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "163",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "ダニエルさん、ペットがいますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい、います。犬が1匹います。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "へえ、名前は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "マックです。マックは茶色くて、足が短くて、体が長い犬です。ここに写真があります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "あ、かわいいですね。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 145
+  },
+  {
+   "id": "ST3",
+   "title": "プレゼント",
+   "items": [
+    {
+     "no": 1,
+     "track": "164",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "マルコさん、もうすぐマリヤムさんの誕生日ですね。マリヤムさんにプレゼントをあげますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "はい。あげたいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "じゃ、一緒にあげませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "いいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "何をあげますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "うーん、マリヤムさんは料理が好きですから、大きいお皿はどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいですね。そうしましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "165",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "ワンさん、そのかばん、いいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "あ、ありがとうございます。誕生日に母にこのかばんをもらいました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "166",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "ダニエルさん、バレンタインデーはどうでしたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "とても楽しかったです。妻と食事をしました。妻が私にこの時計をくれました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "かっこいい時計ですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "167",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "もうすぐパクさんの誕生日ですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "一緒に何かプレゼントをあげませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "いいですね。何をあげますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですねえ。パクさんは何が好きですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ええと、パクさんは甘い物が好きですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "じゃ、ケーキをあげましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "いいですね。どこで買いますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "ひまわりはどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ひまわりもいいですが、オレンジのほうがおいしいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "おれんじ？",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ええ、駅の前のケーキ屋です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですか。じゃ、そうしましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "168",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "もうすぐ佐藤さんの結婚式ですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "そうですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "一緒に何かプレゼントをあげませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "いいですね。何をあげますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "服はどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "服ですか。うーん。佐藤さんの好きな服がわかりませんから。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。あ、ちょっと待ってください。ダニエルさんに電話しますね。⋮",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、もしもし、ダニエルさん？パクです。今いいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい、何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "今度、友達が結婚しますから、友達にプレゼントをあげたいです。ダニエルさんは結婚式に何をもらいましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "えっ？結婚式ですか。そうですねえ、コップやお皿などをもらいました。毎日使いますから、よかったですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "ああ、コップやお皿ですか。わかりました。ありがとうございます。……メアリーさん、コップやお皿などはどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "いいですね。ニコニコショッピングビルの2階にいい店がありますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。じゃ、そこへ買いに行きましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "169",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "マルコさん、おはようございます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "あ、アンナさん、おはようございます。あれ？アンナさん、それは新しいかばんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "あ、はい。恋人にもらいました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。かわいいかばんですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "170",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "本田",
+       "text": "ナタポンさん、昨日の誕生日パーティーはどうでしたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "とても楽しかったです。クラスメイトとカラオケに行きました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "本田",
+       "text": "カラオケですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "はい。マルコさんは歌がとても上手でした。",
+       "register": "polite"
+      },
+      {
+       "speaker": "本田",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "パクさんのケーキも食べました。とてもおいしかったです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "本田",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "あ、このTシャツ、ダニエルさんがくれました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "本田",
+       "text": "かっこいいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "はい、とても好きです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "本田",
+       "text": "よかったですね。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 146
+  }
+ ]
+}

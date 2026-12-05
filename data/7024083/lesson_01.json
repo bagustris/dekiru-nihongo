@@ -1,0 +1,562 @@
+{
+ "book": "7024083",
+ "lesson": 1,
+ "title": "はじめまして",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "私の名前・国・仕事",
+   "items": [
+    {
+     "track": "001",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 30
+    },
+    {
+     "no": 1,
+     "track": "002",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "はじめまして。私はパクです。よろしくお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はじめまして、ダニエルです。こちらこそよろしくお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "はじめまして。よろしくお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "あのう、すみません。お名前は？",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ワンです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "003",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "ダニエルさん、お国はどちらですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "オーストラリアです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "004",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "カルロス",
+       "text": "あのう、山口さん、お仕事は？",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "私は学生です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "そうですか。私は会社員です。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "005",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "カルロス",
+       "text": "メアリーさん、メアリーさんは会社員ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "はい、会社員です。パクさんは、会社員ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいえ、私は会社員じゃありません。学生です。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "track": "006",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "私はあおぞら日本語学校の学生です。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "007",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "メアリー",
+       "text": "はじめまして、こんにちは。私はメアリーです。どうぞよろしくお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "こちらこそ、よろしくお願いします。私はパクです。韓国から来ました。メアリーさん、お国はどちらですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "アメリカです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "パクさん、お仕事は？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "学生です。あおぞら日本語学校の学生です。メアリーさんは？",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "会社員です。ＡＢＥの社員です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "008",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "はじめまして。ワンです。よろしくお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "こちらこそ、よろしくお願いします。私は木村です。ワンさん、お国はどちらですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "中国です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "そうですか。お仕事は？",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "あ、学生です。あおぞら日本語学校の学生です。木村さんは？",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "教師です。さくら高校の教師です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 19
+  },
+  {
+   "id": "ST2",
+   "title": "私の誕生日",
+   "items": [
+    {
+     "no": 1,
+     "track": "009",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "はじめまして。私はパクです。韓国から来ました。あおぞら日本語学校の学生です。26歳です。よろしくお願いします。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "010",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "カルロスさん、誕生日はいつですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "3月21日です。パクさんは？",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "10月4日です。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "011",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "",
+       "text": "はじめまして。私はカルロスです。ブラジルから来ました。ＡＢＥの社員です。28歳です。よろしくお願いします。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "012",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "",
+       "text": "はじめまして。ワンです。中国から来ました。あおぞら日本語学校の学生です。20歳です。よろしくお願いします。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "013",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "",
+       "text": "はじめまして。木村です。さくら高校の教師です。よろしくお願いします。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "014",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "マリヤムさん、誕生日はいつですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "誕生日ですか。6月13日です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "6月……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "13日です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "015",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "アンナさん、誕生日はいつですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "私の誕生日は12月9日です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "12月……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "はい、12月9日です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "016",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "ダニエルさん、誕生日はいつですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "1月8日です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "4日ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "いいえ、8日です。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "017",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "本田",
+       "text": "ナタポンさん、誕生日はいつですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "5月5日です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "本田",
+       "text": "へえ、5月5日ですか。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 22
+  },
+  {
+   "id": "ST3",
+   "title": "私の趣味",
+   "items": [
+    {
+     "no": 1,
+     "track": "018",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "趣味は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "サッカーです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "019",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "パクさんの趣味は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "旅行と映画です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "へえ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "020",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "ワンさんの趣味は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "料理です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "えっ？私の趣味も料理です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "わあ、同じですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "021",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "カルロス",
+       "text": "パクさんの趣味は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "旅行と映画です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "カルロスさんは？",
+       "register": "casual"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "私の趣味も旅行です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ、同じですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "022",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "アンナさんの趣味は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "読書です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "マルコさんの趣味は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "私の趣味はサッカーと音楽です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 27
+  }
+ ]
+}

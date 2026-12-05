@@ -1,0 +1,657 @@
+{
+ "book": "7024084",
+ "lesson": 8,
+ "title": "ありがとう",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "うれしい出来事",
+   "items": [
+    {
+     "track": "109",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 118
+    },
+    {
+     "no": 1,
+     "track": "110",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マリヤム",
+       "text": "アンナさん、週末、何した？",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "木村さんの家へ遊びに行った。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "へえ、何したの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "木村さんに料理を習った。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "どんな料理？",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "肉じゃが。とてもおいしかったよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "へえ、私も食べてみたい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "じゃ、今度作ってあげる。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "うれしい。ありがとう。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "111",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "ワンさん、週末、何した？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ナタポンさんにタイ料理の店へ連れて行ってもらった。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "へえ、どうだった？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "おいしかったよ。サービスもよかったし、値段もそんなに高くなかったよ。今度一緒に行かない？",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "うん、行きたい。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "112",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "パクさん、週末、何した？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "新宿へ映画を見に行った。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ、いいね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "それが、財布をなくしちゃって大変だった。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "えっ？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、でも拾った人が交番に届けてくれた。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "よかったね。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "113",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マリヤム",
+       "text": "ナタポンさん、何食べてるの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "タイのお菓子だよ。マリヤムさんも食べる？",
+       "register": "casual"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "いいの？ありがとう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "どう？",
+       "register": "casual"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "おいしい！もっと食べたい！",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "いいよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "私、このお菓子好き！",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "じゃ、今度の休みに国へ帰るから、買ってきてあげるよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "本当？ありがとう！",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "114",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "あ、ワンさん。おはよう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "あ、アンナさん。おはよう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ワンさん、日曜日、何した？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "日曜日？渋谷へ買い物に行った。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "でも、買い物をしてるときに、急に雨が降ってきて……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ワンさんは傘を持っていなかったの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "うん。でも、お店の人が傘を貸してくれたんだ。だから、全然ぬれなかったよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "よかったね。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "115",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "あ、ワンさん、おはよう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "パクさん、おはよう。パクさん、週末、何した？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "アルバイトをした。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "へえ。今のアルバイトはどう？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "すごく楽しいよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "へえ、よかったね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "うん、お店の人は優しいし、わからないとき、丁寧に教えてくれるよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "それに、私が1人でできないことがあったら、すぐに手伝ってくれるし……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ふーん。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "今度、高尾山という山へ連れて行ってもらうんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "いいね。",
+       "register": "casual"
+      }
+     ]
+    }
+   ],
+   "bookPage": 109
+  },
+  {
+   "id": "ST2",
+   "title": "お世話になりました",
+   "items": [
+    {
+     "no": 1,
+     "track": "116",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "あ、木村さん。こんにちは。",
+       "register": "casual"
+      },
+      {
+       "speaker": "木村",
+       "text": "こんにちは。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "どうぞ、入ってください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "はい、失礼します。わあ、きれいな絵ですね。アンナさんが描いたんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "いいえ、その絵は、西川さんのお母さんにいただきました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "117",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "木村",
+       "text": "わあ、素敵なテーブルですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "このテーブルも西川さんのお母さんがくださいました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "へえ、そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "とても使いやすくて便利です。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "118",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "木村さん、お茶をどうぞ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "木村",
+       "text": "あ、どうもありがとうございます。このお菓子、おいしいですね。アンナさんが作ったんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "はい。西川さんのお母さんに作り方を教えていただきました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "そうですか。本当においしいです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "119",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "あ、西川さん、こんにちは。",
+       "register": "casual"
+      },
+      {
+       "speaker": "西川母",
+       "text": "あ、アンナさん、こんにちは。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "西川さん、この間はお菓子の作り方を教えてくださって、ありがとうございました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川母",
+       "text": "いいえ、どういたしまして。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 0,
+     "track": "120",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ミラ",
+       "text": "あ、中村さん、こんにちは。",
+       "register": "casual"
+      },
+      {
+       "speaker": "中村",
+       "text": "こんにちは。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ミラ",
+       "text": "どうぞ、入ってください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "中村",
+       "text": "あ、ありがとうございます。まあ、楽しそうな写真ですね。どこで撮ったんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ミラ",
+       "text": "ワンダーランドです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "中村",
+       "text": "へえ、ワンダーランドで？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ミラ",
+       "text": "はい、先週、木村さんがワンダーランドへ連れて行ってくださったんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "中村",
+       "text": "よかったですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ミラ",
+       "text": "はい、とても楽しかったです。あ、このクッキー、どうぞ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "中村",
+       "text": "ミラさんが作ったんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ミラ",
+       "text": "あ、木村さんにいただいたんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "中村",
+       "text": "そうですか。おいしそうですね。いただきます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "121",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "あ、西川さん、こんにちは。",
+       "register": "casual"
+      },
+      {
+       "speaker": "西川母",
+       "text": "ああ、パクさん、こんにちは。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、この間は浅草を案内してくださって、どうもありがとうございました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川母",
+       "text": "いいえ、どういたしまして。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いろいろなところへ連れて行ってくださって、楽しかったです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川母",
+       "text": "よかった。私もパクさんと一緒に行けて、楽しかったですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "今度、友達が来るので、浅草に連れて行ってあげようと思っています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川母",
+       "text": "そうですか。それはいいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "122",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "中村さん、今日はどうもありがとうございました。料理、本当においしかったです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "中村",
+       "text": "よかったです。私もいろいろお話ができて、楽しかったです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "今日、教えていただいたお好み焼きを今度自分で作ってみます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "中村",
+       "text": "簡単に作れるから、ぜひ作ってみてください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "中村",
+       "text": "今度はロシアの料理を一緒に作りましょう。また遊びに来てくださいね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "はい。ぜひ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "123",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ミラ",
+       "text": "もしもし、木村さんですか。夏休みのホームステイでお世話になったミラです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "ああ、ミラさん。元気にしてる？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ミラ",
+       "text": "はい、元気にがんばっています。木村さんもお元気ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "ええ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ミラ",
+       "text": "りんごをたくさん送ってくださって、ありがとうございました。りんごが大好きなので、とてもうれしいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "ああ、それはよかった。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ミラ",
+       "text": "あっ、タロー！ホームステイ、とても楽しかったです。またタローにも会いたいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "また遊びに来てくださいね。みんなで待っていますね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ミラ",
+       "text": "はい。ありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "track": "124",
+     "kind": "listen",
+     "textless": true,
+     "lines": []
+    }
+   ],
+   "bookPage": 110
+  }
+ ]
+}

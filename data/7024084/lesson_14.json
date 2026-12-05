@@ -1,0 +1,475 @@
+{
+ "book": "7024084",
+ "lesson": 14,
+ "title": "イベント・行事",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "私の国・町の行事",
+   "items": [
+    {
+     "track": "207",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 200
+    },
+    {
+     "no": 1,
+     "track": "208",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "木村さん、今日は着物を着ている子どもがたくさんいますね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "ああ、七五三ですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "しちごさん？しちごさんって何ですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "209",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "木村",
+       "text": "七五三というのは、神社やお寺へ行って、子どもの健康を祈る行事ですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "へえ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "210",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "でも、どうして七五三っていうんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "女の子は3歳と7歳、男の子は3歳と5歳のときに祝うので、七五三と言われています。あの大きい袋に入っているのは長いあめです。千歳あめと言います。あのあめを食べると、長生きすると言われているんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "おもしろいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "211",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "木村",
+       "text": "ナタポンさんの国にも、七五三のような行事がありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですね。1月にワン・デックという日があります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "わん・でっく？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "はい。日本語で子どもの日という意味で、子どもたちはおもちゃをもらったり、お菓子を食べたりします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "へえ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "212",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "木村",
+       "text": "あ、ナタポンさん、おいしいタイ料理の店を知っていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "あ、ありますよ。わかば駅の近くにあるサワディーです。パッタイがおいしいんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "ぱったい？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "あ、パッタイというのは、焼きそばのような料理で、タイでよく食べます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "そうですか。ぜひ食べてみたいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "今度みんなで行きましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "はい！",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "213",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "Ａ",
+       "text": "あ、あれは何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "あれはユズですよ。今日は冬至ですから。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "とうじ？とうじって何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "冬至というのは、1年で昼の時間がいちばん短くなる日のことです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "ああ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "この日に、ユズを入れたお風呂に入って、カボチャを食べると風邪をひかないと言われています。だから、ユズをたくさん売っているんですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "へえ、そうですか。私の国では、餃子を食べます。でも、今日は私もカボチャを買って家で食べてみます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "214",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "Ａ",
+       "text": "あれ？旅行の準備ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "あ、今週末、長崎へ帰るんです。もうすぐおくんちなんですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "おくんち？おくんちって何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "長崎県の有名なお祭りです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "毎年10月7日から3日間行われています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "どんなことをするんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "町の人が神社で踊ります。それから、山車が……。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "だしって何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "山車は、お祭りのときに使う、大きい車のようなものです。それを町の人が一緒に引いて歩きます。そして、神社の前でその山車を回すんですよ。そのとき、見ている人は大きい声で「もってこーい、もってこい」と言います。毎年、大勢の人が見に来るんですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "楽しそうですね。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 193
+  },
+  {
+   "id": "ST2",
+   "title": "贈り物の習慣",
+   "items": [
+    {
+     "no": 1,
+     "track": "215",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "アンナさんに何をあげようかな。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "216",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "アンナさんの誕生日プレゼント、どうしよう。何にする？",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "そうだね。どうしようか。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、時計なんかどう？",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "217",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "アンナさん、目覚まし時計をほしがっていたよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "そうなんだ。じゃ、目覚まし時計にする？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "えっ？",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "218",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "日本では時計をプレゼントしてもいいの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "うん、中国ではしないの？「終わり」",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "うん。中国語では時計という言葉とという言葉の発音が同じだからだよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "そうなんだ。でも、日本では大丈夫だよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そっか。じゃ、時計にする？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "うん。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "219",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "来週、ワンさんの誕生日だね。プレゼントは何がいいかな。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "イヤホンなんかどう？ワンさん、新しいイヤホンをほしがっていたよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、でも、この間買ったって言ってたよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そっか。じゃ、マフラーはどう？寒くなったし。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "あっ、いいね。じゃ、そうしよう。マフラーは2階にあるって書いてあるから、下に行こう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "わあ、いろいろなマフラーがあるね。パクさんはワンさんが何色が好きか、知ってる？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "何色が好きか聞いたことがないけど、ワンさんはよく明るい色の服を着ているから、このピンク色のマフラーなんかどう？",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "うん。暖かそうだね。ねえねえ、パクさん、あれはどう？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、いいね。ワンさんに合いそう。色もきれいだし、長さもちょうどいいし。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "じゃ、これにしよう。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "220",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "Ａ",
+       "text": "佐藤さんの結婚のお祝い、何がいいと思いますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "そうですねえ。食器なんかどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "あっ、結婚のお祝いに食器は贈らないほうがいいと聞いたことがありますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "えっ、どうしてですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "食器から「割れる」という言葉をイメージするからです。割れるという言葉はいい意味の言葉じゃないので、結婚祝いにはあまり贈らないんですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "そうですか。でも、佐藤さんはお皿をほしがっていましたよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "じゃ、お皿にしましょうか。もらう人がほしいものがいちばんですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "ええ。お皿は毎日使うものですから、きっと喜んでもらえますよ。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "track": "221",
+     "kind": "listen",
+     "textless": true,
+     "lines": []
+    }
+   ],
+   "bookPage": 197
+  }
+ ]
+}

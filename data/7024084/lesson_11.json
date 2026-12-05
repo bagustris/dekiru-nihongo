@@ -1,0 +1,466 @@
+{
+ "book": "7024084",
+ "lesson": 11,
+ "title": "地域社会の中で",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "慣れてくると",
+   "items": [
+    {
+     "track": "163",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 162
+    },
+    {
+     "no": 1,
+     "track": "164",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "佐藤",
+       "text": "ああ、カルロスさん、お帰りなさい。日本の生活にはもう慣れた？",
+       "register": "casual"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "こんにちは。はい、だいたい慣れましたが、料理が大変です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "佐藤",
+       "text": "ああ、自分で作ってるの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "はい。国では作りませんでしたが、日本へ来てからは作るようになりました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "佐藤",
+       "text": "それは大変だね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "そうだ。ちょっとお聞きしたいことがあるんですが、いいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "佐藤",
+       "text": "何？",
+       "register": "casual"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "国ではいろいろなスポーツをしていましたが、日本へ来てからはあまりスポーツをしなくなりました。できれば、サッカーをしたいんですが、どこかご存じですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "佐藤",
+       "text": "うーん。あ、この地域のサッカークラブの人を紹介してあげようか。",
+       "register": "casual"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "本当ですか。ぜひ、お願いします。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "165",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "八百屋",
+       "text": "いらっしゃい。ああ、ワンさん。こんにちは。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "こんにちは。これ、ください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "八百屋",
+       "text": "はいよっ。ワンさん、アルバイトはどう？楽しい？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "うーん、まあまあです。アルバイトを始めたばかりなので、まだ仕事に慣れません。敬語もうまく使えませんし。",
+       "register": "polite"
+      },
+      {
+       "speaker": "八百屋",
+       "text": "ああ、そうなんだ。大変だね。今日も今からアルバイト？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "八百屋",
+       "text": "頑張ってね。いってらっしゃい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "いってきます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "166",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "田中",
+       "text": "ナタポンさん、お帰りなさい。勉強はどう？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "こんにちは。アルバイトをしながら勉強しているので、毎日とても疲れます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "田中",
+       "text": "それは大変だねえ。体に気をつけてね。あ、来週野球の試合だよね。応援に行くね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "はい。ありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "167",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ミラ",
+       "text": "プロイさん、日本へ来てから、何か生活が変わった？",
+       "register": "casual"
+      },
+      {
+       "speaker": "プロイ",
+       "text": "うん。いろいろ変わった。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ミラ",
+       "text": "へえ、どんなこと？",
+       "register": "casual"
+      },
+      {
+       "speaker": "プロイ",
+       "text": "まず、カップラーメンとかをたくさん食べるようになった。国では、母がご飯を作ってくれたんだけど、私は料理が全然できないからいつも簡単に作れるものだけ食べてるんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ミラ",
+       "text": "そっか。大変だね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "プロイ",
+       "text": "うん。でも、野菜をたくさん食べるようになったよ。前はあまり好きじゃなかったんだけど、体のために毎日食べてるんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ミラ",
+       "text": "そうなんだ。プロイさんはよく外で食事をするの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "プロイ",
+       "text": "国にいたときは、よく友達と食べに行ったんだけど、日本へ来てからは行かなくなっちゃった。お金がかかるから。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ミラ",
+       "text": "そうだね。私も同じ。私は料理が好きだから、今度うちで一緒にご飯を食べない？",
+       "register": "casual"
+      },
+      {
+       "speaker": "プロイ",
+       "text": "え、そう？ぜひ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "168",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "プロイ",
+       "text": "ミラさんは、日本へ来たばかりのときはどうだった？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ミラ",
+       "text": "うーん、日本へ来たばかりのときは、休みの日もずっと家にいてどこへも行かなかったの。今はアルバイトを始めて、日本人の友達もできたから、毎週出かけてるんだ。だから楽しいよ。でも、アルバイトが忙しくて、あまり勉強する時間がなくなっちゃった。アルバイトをしながら勉強するのは大変だね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "プロイ",
+       "text": "ははは。勉強も頑張ろう。",
+       "register": "casual"
+      }
+     ]
+    }
+   ],
+   "bookPage": 155
+  },
+  {
+   "id": "ST2",
+   "title": "スポーツチームに入って",
+   "items": [
+    {
+     "no": 1,
+     "track": "169",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "監督",
+       "text": "じゃあ、みんな練習始めるぞ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "みんな",
+       "text": "はーい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "監督",
+       "text": "あれ、佐藤さんは？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "佐藤さんは今日、仕事があるから休むと言っていましたよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "監督",
+       "text": "ああ、そうだったな。よし、じゃあ、始めよう。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "170",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン・応援の人",
+       "text": "ワーワー。走れー！回れ！回れ！",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "171",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "応援の人",
+       "text": "落とすな！",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "172",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "田中さんが見に来ると言っていましたが、来ていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "チームメイト",
+       "text": "ああ、来ているよ。ほら、あそこ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "え、どこですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "チームメイト",
+       "text": "ほら、あそこ。観客席でお弁当を食べながら、ご主人と話しているよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "本当だ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "チームメイト",
+       "text": "あっ、打てー！……やったー走れー！行けー！",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "173",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "コーチ",
+       "text": "あれ。ホセはどこだ？",
+       "register": "casual"
+      },
+      {
+       "speaker": "チームメイト",
+       "text": "あ、コーチ、さっきホセさんから電話があって、寝坊したから少し遅れると言っていました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "コーチ",
+       "text": "そっか。",
+       "register": "casual"
+      },
+      {
+       "speaker": "チームメイト",
+       "text": "あ、コーチ、ホセさんが来ました。ホセさーん。早く、早く。みんな待っていますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ホセ",
+       "text": "はあはあ、遅れてすみません。⋮",
+       "register": "polite"
+      },
+      {
+       "speaker": "審判",
+       "text": "これからフットサルのゲームを始めます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "応援の人",
+       "text": "走れー！走れー！取れ！入るな！",
+       "register": "casual"
+      },
+      {
+       "speaker": "応援の人",
+       "text": "ワーキャーキャーあー。入っちゃった。",
+       "register": "casual"
+      },
+      {
+       "speaker": "監督",
+       "text": "メンバーチェンジ、ホセ！よし、行け。あれ、ホセは？どこだ？",
+       "register": "casual"
+      },
+      {
+       "speaker": "チームメイト",
+       "text": "あ、あそこで、準備運動しながら試合を見ています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "監督",
+       "text": "おーい。ホセ、来い！",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "174",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "プロイ・ロハン",
+       "text": "トムさん、シュート！シュート！打て！入れ！ナイスシュート！",
+       "register": "casual"
+      },
+      {
+       "speaker": "プロイ",
+       "text": "トムさん、バスケットボールが上手だね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ロハン",
+       "text": "あ、パクさんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "プロイ",
+       "text": "えっ？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ロハン",
+       "text": "あそこで電話しながら、歩いている人。バイト先の友達なんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "プロイ",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ロハン",
+       "text": "プロイさん、映画が好きだよね。パクさんも好きだって言っていたから、紹介してあげる！パクさーん。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、ロハンさん、こんにちは。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ロハン",
+       "text": "パクさん、こちらプロイさん。学校の友達。",
+       "register": "casual"
+      },
+      {
+       "speaker": "プロイ",
+       "text": "はじめまして。プロイです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ロハン",
+       "text": "あ、試合が始まる。応援しなくちゃ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "プロイ",
+       "text": "トムさん、頑張れー！",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "track": "175",
+     "kind": "listen",
+     "textless": true,
+     "lines": []
+    }
+   ],
+   "bookPage": 159
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>できる日本語 - Dekiru Nihongo</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#3b5bdb">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="app-header">
+  <button id="btn-settings" type="button" class="icon-btn settings-btn" aria-haspopup="dialog" aria-label="設定 Settings">
+    <span class="hamburger-icon"><span></span><span></span><span></span></span>
+  </button>
+  <h1><button id="btn-home-title" type="button" class="app-title-btn">できる日本語</button></h1>
+</header>
+
+<div id="settings-overlay" class="settings-overlay hidden">
+  <div id="settings-panel" class="settings-panel" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+    <div class="settings-header">
+      <h2 id="settings-title">設定<span>Settings</span></h2>
+      <button id="btn-settings-close" type="button" class="icon-btn" aria-label="閉じる Close">&times;</button>
+    </div>
+
+    <div class="settings-row">
+      <span class="settings-row-label" id="setting-show-alt-label">もう一方の丁寧さ<span>Show the other register (casual ⇄ teineigo)</span></span>
+      <label class="switch">
+        <input type="checkbox" id="setting-show-alt" aria-labelledby="setting-show-alt-label">
+        <span class="switch-slider"></span>
+      </label>
+    </div>
+
+    <div class="settings-row">
+      <span class="settings-row-label" id="setting-show-kansai-label">関西弁<span>Show Kansai-ben version</span></span>
+      <label class="switch">
+        <input type="checkbox" id="setting-show-kansai" aria-labelledby="setting-show-kansai-label">
+        <span class="switch-slider"></span>
+      </label>
+    </div>
+
+    <div class="settings-row">
+      <span class="settings-row-label" id="setting-show-speaker-label">話し手の名前<span>Show speaker names</span></span>
+      <label class="switch">
+        <input type="checkbox" id="setting-show-speaker" aria-labelledby="setting-show-speaker-label">
+        <span class="switch-slider"></span>
+      </label>
+    </div>
+
+    <div class="settings-row">
+      <span class="settings-row-label" id="setting-auto-next-label">自動で次へ<span>Auto-play next track</span></span>
+      <label class="switch">
+        <input type="checkbox" id="setting-auto-next" aria-labelledby="setting-auto-next-label">
+        <span class="switch-slider"></span>
+      </label>
+    </div>
+
+    <div class="settings-row settings-row-column">
+      <span class="settings-row-label">再生速度<span>Playback speed</span></span>
+      <div id="setting-speed" class="settings-segmented" role="radiogroup" aria-label="Playback speed">
+        <button type="button" class="segmented-btn" data-value="0.75">0.75×</button>
+        <button type="button" class="segmented-btn active" data-value="1">1×</button>
+        <button type="button" class="segmented-btn" data-value="1.25">1.25×</button>
+      </div>
+    </div>
+
+    <div class="settings-row settings-row-column">
+      <span class="settings-row-label">アプリとしてインストール<span>Install on PC &amp; smartphone</span></span>
+      <button id="btn-install" type="button" class="settings-install-btn hidden">インストール<span>Install</span></button>
+      <p id="install-hint" class="settings-install-hint hidden"></p>
+    </div>
+
+    <div class="settings-row settings-row-column">
+      <p class="about-app">できる日本語<span id="about-version" class="about-version"></span></p>
+      <a class="about-link" href="CHANGELOG.md" target="_blank" rel="noopener">更新履歴<span>Changelog</span></a>
+    </div>
+  </div>
+</div>
+
+<div id="app" class="app-main"></div>
+<div id="player-bar" class="player-bar hidden" aria-live="polite">
+  <button id="player-toggle" type="button" class="icon-btn" aria-label="Play / pause">▶</button>
+  <span id="player-label" class="player-label"></span>
+  <button id="player-prev" type="button" class="icon-btn" aria-label="Previous">⏮</button>
+  <button id="player-next" type="button" class="icon-btn" aria-label="Next">⏭</button>
+</div>
+
+<script src="js/settings.js"></script>
+<script src="js/player.js"></script>
+<script src="js/app.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js'));
+}
+</script>
+</body>
+</html>

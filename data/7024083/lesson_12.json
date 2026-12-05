@@ -1,0 +1,722 @@
+{
+ "book": "7024083",
+ "lesson": 12,
+ "title": "病気・けが",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "体の調子",
+   "items": [
+    {
+     "track": "231",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 220
+    },
+    {
+     "no": 1,
+     "track": "232",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "パクさん、どうしたんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "頭が痛いんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "大丈夫ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "ええ……。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "233",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "あのう、先生、今日、早く帰ってもいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "本田",
+       "text": "どうしたんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "頭が痛いんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "本田",
+       "text": "それはいけませんね。お大事に。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "234",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "先輩",
+       "text": "あ、パクさん、昨日どうしたんですか。アルバイトに来ませんでしたね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "ええ、すみません。頭が痛かったんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "先輩",
+       "text": "えっ、大丈夫ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい。おかげさまで、もう治りました。昨日、薬を飲んで、たくさん寝ましたから。",
+       "register": "polite"
+      },
+      {
+       "speaker": "先輩",
+       "text": "そうですか。よかったですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 0,
+     "track": "235",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "ワンさん、昨日、パーティーに来ませんでしたね。どうしたんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "熱があったんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "えっ？大丈夫ですか。今日は？",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "今日もまだ熱があるんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。病院へ行きましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "いいえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "一緒に行きましょうか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "あ、ありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "236",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "ダニエルさん、窓を閉めてもいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "ええ、どうぞ。アンナさん、どうしたんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "昨日から頭が痛いんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "えっ？薬を飲みましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "いいえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "薬がありますよ。……この薬、飲んでください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "237",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "あ、カルロスさん、どうしたんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "ちょっと……。おなかが痛いんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "えっ？大丈夫ですか。薬を飲みましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "いいえ、まだ……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "薬を買ってきましょうか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "いいえ、大丈夫です。ありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 209
+  },
+  {
+   "id": "ST2",
+   "title": "アドバイス",
+   "items": [
+    {
+     "no": 1,
+     "track": "238",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "ゴホゴホッ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "どうしたんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "風邪をひいたんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "じゃ、早く帰って、薬を飲んだほうがいいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "でも、今晩、友達と飲みに行きます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですか。でも、風邪のとき、あまりお酒を飲まないほうがいいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "239",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "マルコさん、どうしたんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "私は最近、体の調子がよくないんです。ワンさんは何か体にいいことをしていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですねえ。毎朝、果物を食べています。マルコさんも果物をよく食べていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "いいえ、私は全然食べていません。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。体にいいですから、できるだけ果物を食べたほうがいいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "はい……。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "240",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "コホッ、コホッ、コホッ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "マルコさん、どうしたんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "のどが痛いんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "病院へ行きましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "いいえ、まだ行っていません。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "大丈夫ですか。病院へ行ったほうがいいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "はい……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "……あっ、マルコさん、のどが痛いとき、たばこは吸わないほうがいいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "はい……。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "241",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "マリヤムさん、どうしたんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "私は最近、体の調子がよくないんです。パクさんは何か体にいいことをしていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですねえ。毎朝、運動をしています。マリヤムさんは？",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "いいえ、全然。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。体にいいですから、できるだけ運動したほうがいいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "そうですね。どんな運動がいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "ジョギングはどうですか。朝、気持ちがいいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 213
+  },
+  {
+   "id": "ST3",
+   "title": "病院で",
+   "items": [
+    {
+     "no": 1,
+     "track": "242",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "受付の人",
+       "text": "初めてですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "受付の人",
+       "text": "では、こちらに名前と住所を書いてください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい。⋮",
+       "register": "casual"
+      },
+      {
+       "speaker": "受付の人",
+       "text": "それから、保険証はありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "受付の人",
+       "text": "では、保険証を出してから、あちらで待ってください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "243",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "看護師",
+       "text": "ダニエルさーん、どうぞ、こちらに入ってください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "医者",
+       "text": "どうしましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "頭がとても痛いんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "医者",
+       "text": "いつからですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "昨日の夜、家へ帰ってから、痛くなりました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "医者",
+       "text": "そうですか。よく頭が痛くなりますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい、ときどき……。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "244",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "医者",
+       "text": "何か薬を飲みましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい、昼ご飯を食べる前に飲みました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "医者",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "245",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "薬剤師",
+       "text": "薬は1日に3回、飲んでください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "薬剤師",
+       "text": "薬は2つあります。この薬はご飯を食べる前に飲んでください。この薬はご飯を食べてから、飲んでください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい、わかりました。ありがとうございます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "薬剤師",
+       "text": "お大事に。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "246",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "医者",
+       "text": "ナポタンさんですね。どうしましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナポタン",
+       "text": "おなかが痛いんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "医者",
+       "text": "そうですか。何か食べましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナポタン",
+       "text": "昨日の昼、おすしを食べました。でも、そのときは痛くなかったです。うちへ帰ってから、痛くなりました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "医者",
+       "text": "そうですか。何か薬を飲みましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナポタン",
+       "text": "はい、今朝、飲みました。でも、まだ痛いです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "医者",
+       "text": "そうですか。今日は夜まで何も食べないでください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナポタン",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "医者",
+       "text": "夜は柔らかい物を食べてください。薬を出しますから、薬局でもらってください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナポタン",
+       "text": "はい、わかりました。⋮",
+       "register": "polite"
+      },
+      {
+       "speaker": "薬剤師",
+       "text": "はい、お薬です。こちらのお薬は1日に1回、寝る前に飲んでください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナポタン",
+       "text": "あのう、1回だけですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "薬剤師",
+       "text": "はい、1回だけで大丈夫ですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナポタン",
+       "text": "わかりました。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "247",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "医者",
+       "text": "マリヤムさんですね。どうしましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "朝起きてから、頭が痛いんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "医者",
+       "text": "そうですか。熱はありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "今朝、39度ありました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "医者",
+       "text": "そうですか。熱が高いですね。何か薬を飲みましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "いいえ、何も飲んでいません。",
+       "register": "polite"
+      },
+      {
+       "speaker": "医者",
+       "text": "そうですか。ちょっと口を開けてください。……ああ、のどが赤いですね。薬を出しますね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "はい。⋮",
+       "register": "casual"
+      },
+      {
+       "speaker": "薬剤師",
+       "text": "はい、お薬です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "あのう、この薬はいつ飲みますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "薬剤師",
+       "text": "こちらの薬は、1日に3回、ご飯を食べてから飲んでください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "わかりました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "薬剤師",
+       "text": "お大事に。",
+       "register": "casual"
+      }
+     ]
+    }
+   ],
+   "bookPage": 217
+  }
+ ]
+}

@@ -1,0 +1,629 @@
+{
+ "book": "7024083",
+ "lesson": 4,
+ "title": "私の国・町",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "どこ？",
+   "items": [
+    {
+     "track": "062",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 82
+    },
+    {
+     "no": 1,
+     "track": "063",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "ナタポンさんのお国はどちらですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "タイです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "タイのどこですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "アユタヤです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "アユタヤ？アユタヤはどこですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "アユタヤはタイの真ん中です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "064",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "東京からアユタヤまでどのくらいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですね。東京からバンコクまで6時間くらいです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "065",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "バンコクからアユタヤまでバスで1時間半くらいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 0,
+     "track": "066",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "ワンさん、ワンさんのお国はどちらですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "中国です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "中国のどこですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "北京です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "ぺきん……。北京はどこですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "北京は中国の北です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですか。日本から北京までどのくらいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "3時間半くらいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "へえ。",
+       "register": "casual"
+      }
+     ]
+    }
+   ],
+   "bookPage": 71
+  },
+  {
+   "id": "ST2",
+   "title": "どんなところ？",
+   "items": [
+    {
+     "no": 1,
+     "track": "067",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "これ、私の町の写真です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "へえ。きれいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "はい。私の町は緑が多いです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "068",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "アユタヤは大きいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "いいえ、大きくないです。小さいです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "069",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "これはワット・ケーです。ワット・ケーは古いお寺です。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "070",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "アンナさんの町はどこですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ロシアのモスクワです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "モスクワはどんなところですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "にぎやかなところです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "track": "071",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "モスクワに何がありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "教会があります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "どんな教会ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "大きい教会です。きれいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 6,
+     "track": "072",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "ダニエルさんのお国はどちらですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "オーストラリアです。オーストラリアのパースです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ。パースに何がありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "川があります。スワン川です。スワン川は大きいです。そして、きれいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 7,
+     "track": "073",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "パースは大きい町ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "いいえ、大きくないですが、いい町です。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "074",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "マルコさんの町は大きいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "はい、大きいです。そして、人が多いです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "へえ。何がありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "古い教会があります。きれいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "075",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "パクさん、お国はどちらですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "韓国です。韓国のプサンです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "プサンはどんなところですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "にぎやかなところです。高いビルがあります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "海もあります。緑も多いです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "076",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "山口",
+       "text": "私の町はとても静かです。緑が多いです。高い山ときれいな川があります。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "077",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "木村",
+       "text": "私の町はにぎやかじゃありません。静かなところです。大きい公園があります。そして、古いお寺もあります。東大寺です。東大寺は大きいです。そして、有名です。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 75
+  },
+  {
+   "id": "ST3",
+   "title": "季節・料理",
+   "items": [
+    {
+     "no": 1,
+     "track": "078",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "毎日、暑いですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "079",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "北京は8月、暑いですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "はい、暑いです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "080",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "プサンも8月、暑いですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい。プサンは8月、とても暑いです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "081",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "モスクワはどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "モスクワは8月、あまり暑くないです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "track": "082",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "韓国で、暑い日、何を食べますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "サムゲタンを食べます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "さむげたん？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "サムゲタンは鶏肉のスープです。とてもおいしいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "へえ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "083",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "ダニエルさん、寒いですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですね。日本は12月、寒いですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "パースはどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "私の国は12月、寒くないです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "えっ⁉",
+       "register": "casual"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "パースは12月、夏です。とても暑いです。そして、雨が少ないです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "天気がいい日、公園でバーベキューをします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "084",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "暑いですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "そうですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "イランも8月、暑いですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "はい、とても暑いです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。暑い日、イランで何を飲みますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "うーん、メロンのジュースを飲みます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "メロンのジュースは甘いです。そして、とても冷たいです。おいしいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 79
+  }
+ ]
+}

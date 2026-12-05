@@ -1,0 +1,689 @@
+{
+ "book": "7024083",
+ "lesson": 3,
+ "title": "スケジュール",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "何時までですか",
+   "items": [
+    {
+     "track": "039",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 66
+    },
+    {
+     "no": 1,
+     "track": "040",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "すみません。今、何時ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "寮の人",
+       "text": "3時です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。ありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "041",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "すみません。そちらは何時から何時までですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "図書館の人",
+       "text": "9時から5時までです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "042",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "休みはいつですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "図書館の人",
+       "text": "月曜日です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。ありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "043",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "図書館の人",
+       "text": "はい、さくら図書館です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "すみません、図書館は何時から何時までですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "図書館の人",
+       "text": "午前9時から午後7時までです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですか。日曜日は休みですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "図書館の人",
+       "text": "いいえ、日曜日は休みじゃありません。休みは月曜日です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですか。ありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "044",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "銀行員",
+       "text": "はい、たいよう銀行です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "すみません、銀行は何時までですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "銀行員",
+       "text": "3時までです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "3時までですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "銀行員",
+       "text": "はい。こちらは月曜日から金曜日の午前9時から午後3時までです。土曜日と日曜日は休みです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。わかりました。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "045",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "郵便局員",
+       "text": "はい、さくら郵便局です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "すみません。そちらは何時までですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "郵便局員",
+       "text": "午後5時までです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですか。何時からですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "郵便局員",
+       "text": "午前8時45分からです。土曜日と日曜日は休みです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい、わかりました。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 51
+  },
+  {
+   "id": "ST2",
+   "title": "私のスケジュール",
+   "items": [
+    {
+     "no": 1,
+     "track": "046",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "本田",
+       "text": "これは1年のスケジュールです。5月21日は留学生パーティーです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "パーティー！いいですね。何をしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "本田",
+       "text": "料理を食べます。ビールを飲みます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "わあ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "047",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "あっ！6月24日は「バスりょこう」……。どこへ行きますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "本田",
+       "text": "富士山へ行きます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "048",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "8月2日から8月24日まで夏休みですね。私は夏休み、国へ帰ります。パクさんも夏休み、国へ帰りますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいえ、帰りません。冬休み、帰ります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "049",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "ダニエルさんは、冬休み、何をしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "北海道へ行きます。北海道でスキーをします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 0,
+     "track": "050",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "パクさんは夏休み、どこへ行きますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "私は大阪へ行きます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "大阪？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい。大阪でホームステイをします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ。いつからですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "8月10日から13日までです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "051",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "本田",
+       "text": "これは1年のスケジュールです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "バスりょこう……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "本田",
+       "text": "はい、5月14日はバス旅行です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "どこへ行きますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "本田",
+       "text": "横浜へ行きます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "横浜で何をしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "本田",
+       "text": "公園でお弁当を食べます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "052",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "留学生パーティーはいつですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "10月25日です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですか。何時からですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "午後6時からです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "どこでパーティーをしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "学校の2階です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "何をしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "カレーを食べます。それから、お酒も飲みます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "へえ。",
+       "register": "casual"
+      }
+     ]
+    }
+   ],
+   "bookPage": 56
+  },
+  {
+   "id": "ST3",
+   "title": "どんな毎日？",
+   "items": [
+    {
+     "no": 1,
+     "track": "053",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "パクさん、それは朝ご飯ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい。ダニエルさんは毎日、朝ご飯を食べますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "054",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "何を食べますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "パンや卵などを食べます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "055",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "パクさんは？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "私は朝、うちで何も食べません。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "えっ！",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "056",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "パクさん、朝、何時に起きますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "私は毎日、8時半に起きます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですか……。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "track": "057",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "夜、何をしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "映画を見ます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "へえ。何時から何時まで見ますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "うーん、夜10時から12時まで見ます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 6,
+     "track": "058",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "ナタポンさんはこれから、どこへ行きますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "どこへも行きません。パクさんは？",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "私は喫茶店へ行きます。喫茶店で日本語を勉強します。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "へえ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 0,
+     "track": "059",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "ワンさんは、毎朝、ご飯を食べますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "いいえ、食べません。コーヒーを飲みます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "へえ。毎朝、何時に起きますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "8時半に起きます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "060",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マリヤム",
+       "text": "あっ！100点！すごいですね。毎日、勉強しますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "何時から何時まで勉強しますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "毎晩8時から11時まで勉強します。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "へえ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "061",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "ふあー。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "アンナさんは、毎晩、何時に寝ますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "1時に寝ます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。毎晩、何をしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "映画を見ます。本を読みます。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 63
+  }
+ ]
+}

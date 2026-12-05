@@ -1,0 +1,816 @@
+{
+ "book": "7024083",
+ "lesson": 6,
+ "title": "一緒に！",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "一緒に行きませんか",
+   "items": [
+    {
+     "track": "106",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 116
+    },
+    {
+     "no": 1,
+     "track": "107",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "パクさん、ダニエルさん、今晩、一緒にご飯を食べに行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "いいですね。食べに行きましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "ああ、すみません、今晩はちょっと……。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "108",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "アルバイトがありますから。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ああ、そうですか。じゃ、また今度。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい、すみません。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "109",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "アンナさん、週末、横浜で花火があります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "一緒に見に行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "110",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "マリヤムさんは絵が好きですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。美術館のチケットが2枚あります。一緒に美術館へ行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "わあ、いいですね｡行きましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 0,
+     "track": "111",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "",
+       "text": "例1）パク：山口さん、今日は暑いですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "そうですね。本当に暑いですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "ああ、ビールを飲みたいです。飲みに行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "あっ！いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 0,
+     "track": "112",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "",
+       "text": "例2）ワン：ねえねえ、マリヤムさん、私、カラオケに行きたいです。今晩、一緒に行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "ああ、すみません。今晩はちょっと……。アルバイトがありますから。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "113",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "ナタポンさんはお祭りが好きですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "今晩、浅草でお祭りがありますよ。一緒に行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "いいですね。行きましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "114",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "山口",
+       "text": "メアリーさん、明日は忙しいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "いいえ。暇ですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "じゃ、一緒に海へ行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "すみません、海はちょっと……。水着がありませんから。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "すみません。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "115",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "コンサートのチケットが2枚あります。一緒に聞きに行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "いいですね。誰のコンサートですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "スマイルのコンサートです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "スマイル！行きたいです。私はスマイルがとても好きです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。じゃ、一緒に行きましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "116",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "パクさんは、夏休みに何をしたいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "私は、北海道へ行きたいです。あ、アンナさん、一緒に行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ああ、すみません。夏休み、国へ帰りますから。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "track": "117",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "ワンさん、明日の夜、一緒に映画を見に行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "明日の夜ですか。明日の夜は、友達と約束がありますから。すみません。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。あさっては時間がありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "はい、あります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "じゃ、あさって見に行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "いいですね。行きましょう。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 105
+  },
+  {
+   "id": "ST2",
+   "title": "どちらがいいですか",
+   "items": [
+    {
+     "no": 1,
+     "track": "118",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "ワンさんは映画が好きですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "映画で何がいちばん好きですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "コメディーがいちばん好きです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。私もコメディーが好きです。今度、うちで映画を見ませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "119",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "ナタポンさん、今晩、一緒にご飯を食べに行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "いいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "ナタポンさんは肉と魚とどちらが好きですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "魚のほうが好きです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですか。じゃ、おすしを食べに行きましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "120",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "どこへ食べに行きますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "さくら寿司とみどり寿司がありますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "ナタポンさんはさくら寿司とみどり寿司とどちらがいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですねえ。みどり寿司のほうがいいです。みどり寿司はさくら寿司より安いですから。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "じゃ、そうしましょう。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 106
+  },
+  {
+   "id": "ST3",
+   "title": "約束",
+   "items": [
+    {
+     "no": 0,
+     "track": "121",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "パクさん、一緒にご飯を食べに行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいですね。行きましょう。いつ行きますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "うーん、土曜日と日曜日とどちらがいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "日曜日のほうがいいです。土曜日はアルバイトがありますから。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "じゃ、日曜日に行きましょう。何を食べますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですねえ。アンナさんは、食べ物で何がいちばん好きですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "私はおすしがいちばん好きです。パクさんは？",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "私は焼き肉がいちばん好きです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですか。焼き肉はいくらですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "1,800円です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "高いですね。おすしは？",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "2,200円ですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "おすしも高いですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "うーん、あ、ここにも焼き肉の店がありますよ。この店はその店より安いですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "あ、いいですね。ケーキもありますね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "じゃ、この店に行きましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "122",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "ダニエルさん、今度、一緒にご飯を食べに行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "いいですね。行きましょう。何を食べますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "ダニエルさんはもうお好み焼きを食べましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "いいえ、まだです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "123",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "じゃ、お好み焼きを食べに行きませんか。新宿のお好み焼き屋はとてもおいしいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですか。いいですね。食べに行きましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "124",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "いつ行きますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですねえ。土曜日の夜はどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "すみません。土曜日はちょっと……。日曜日はどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい、大丈夫です。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "125",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "じゃ、日曜日、何時に会いますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "6時ごろはどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "6時ですね。わかりました。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 0,
+     "track": "126",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "パクさん、今晩、一緒に食事をしませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "じゃ、5時に渋谷駅で会いましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "5時に渋谷駅ですね。わかりました。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "127",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "マルコさん、もうお台場へ行きましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "いいえ、まだです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "じゃ、今週の土曜日、一緒に行きませんか。お台場の夜の景色はとてもきれいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "はい、ぜひ行きたいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "じゃ、新宿駅で会いませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "ええ、いいですよ。何時に会いますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですねえ。午後3時はどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "はい。わかりました。じゃ、3時に新宿駅で。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "128",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "メアリーさん、あさって、一緒に買い物に行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "いいですね。どこへ買い物に行きますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "渋谷はどうですか。渋谷のデパートでセールがありますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "へえ、いいですね。パクさん、学校は何時までですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "あさっては1時までです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "じゃ、1時半にさくら駅で会いましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい、1時半にさくら駅ですね。わかりました。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "129",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "もう「キングマン」を見ましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいえ、まだです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "じゃ、一緒に見に行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいですね。いつ行きますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "来週の土曜日はどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "すみません、来週の土曜日はちょっと……。アルバイトがありますから。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですか。じゃ、日曜日はどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい、大丈夫です。来週の日曜日ですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "はい。あ、ニコニコ映画館とふじ映画館とどちらがいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "うーん、どちらが近いですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ニコニコ映画館のほうが近いですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。じゃ、ニコニコ映画館で見ませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "はい、いいですよ。じゃ、来週の日曜日にニコニコ映画館で。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい。",
+       "register": "casual"
+      }
+     ]
+    }
+   ],
+   "bookPage": 113
+  }
+ ]
+}

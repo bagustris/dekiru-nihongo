@@ -1,0 +1,41 @@
+# できる日本語 Reader
+
+A static, installable web app for studying the listening scripts of **できる日本語 第2版**
+(初級, 初中級, 中級).
+
+- **Click any script item to hear its audio track.**
+- **Opposite-register variant** of each line (casual ⇄ teineigo) and a **Kansai-ben** version,
+  shown or hidden in Settings (no audio for these).
+- Listening tracks whose script is only in the book show "see the book, p.N".
+- Works offline once opened; adjustable playback speed; auto-play next track.
+
+The variants are AI-generated study aids and can contain mistakes.
+Kansai-ben in particular is stylised, not authoritative.
+
+## Coverage
+
+| Book | Tracks | Script text |
+|---|---|---|
+| 初級 (7024083) | 300 | 285 (15 listening tracks: book page only) |
+| 初中級 (7024084) | 234 | 204 (30 tracks without text; 15 show the book page) |
+| 中級 (7024085) | 87 (audio only, not in the app yet) | no script PDF available |
+
+## TODO
+
+- Add the 中級 script and the missing transcripts (`tools/transcribe.py` can generate Whisper drafts).
+- Native-speaker review of the Kansai-ben variants.
+
+## Run locally
+
+```bash
+python3 -m http.server 8000   # then open http://localhost:8000
+```
+
+## Rebuild the data
+
+See `CLAUDE.md` for the pipeline (`tools/`). Original PDFs/mp3s live in `raw/` (not committed).
+
+## Credits and copyright
+
+Scripts and audio belong to ALC Press / できる日本語教材開発プロジェクト. This repository is an
+unofficial study aid; please buy the books.

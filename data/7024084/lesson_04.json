@@ -1,0 +1,498 @@
+{
+ "book": "7024084",
+ "lesson": 4,
+ "title": "住んでいる町で",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "生活を楽しむ",
+   "items": [
+    {
+     "track": "055",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 66
+    },
+    {
+     "no": 1,
+     "track": "056",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "ダニエルさん。ちょっと聞いてもいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい、何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "今度バスケットボールをしたいんですが、どこかバスケットボールができるところを知りませんか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "057",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "バスケットボールをするなら、市民運動公園がいいですよ。とても広くて、いろいろなスポーツができますよ。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "058",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。わかりました。市民運動公園へどうやって行ったらいいですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "059",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "あさひ駅の西口からバスが出ているので、バスで行くといいですよ。6番のバスに乗って、さくらセンターで降ります。さくらセンターの近くにありますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "6番のバスに乗って、さくらセンターで降りるんですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "track": "060",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "あ、マルコさん。行く前に、予約が必要ですよ。市役所のホームページでできます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。予約はいつまでにしなければなりませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "1週間前までに予約しなければなりません。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。わかりました。どうもありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "061",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "メアリー",
+       "text": "山口さん。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "あ、メアリーさん。何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "昨日から歯が痛いんですが、いい歯医者を知りませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "歯医者なら、南歯科がいいですよ。先生が優しくて、上手です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "へえ、南歯科ですか。どこにありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "さくら駅の近くにあります。西口から歩いて5分くらいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "あ、行く前に電話して、予約をしたほうがいいですよ。長い時間待たなくてもいいですから。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "わかりました。どうもありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "062",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "西川",
+       "text": "あ、ナタポンさん、何をしているんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "書道を習いたいので、教室を探しています。でも、なかなか見つかりません。どこかいい教室を知りませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "そうですねえ。私はよくわかりませんが、田中さんが書道を習っているので、田中さんに聞いてみたらいいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "わかりました。田中さんに聞いてみます。……もしもし、田中さんですか。ナタポンです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "田中",
+       "text": "あ、ナタポンさん。こんにちは。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "田中さん。今、ちょっと聞きたいことがあるんですが。",
+       "register": "polite"
+      },
+      {
+       "speaker": "田中",
+       "text": "はい、何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "あのう、西川さんに田中さんが書道を習っていると聞いたんですが、どこで書道を習っているんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "田中",
+       "text": "さくらセンターの書道教室で習っていますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "田中",
+       "text": "ナタポンさんも一緒にどうですか。さくらセンターの書道教室の先生は、とても親切で、おもしろいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですか。私もぜひ習ってみたいです。どうやって申し込んだらいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "田中",
+       "text": "さくらセンターに電話して、申し込むといいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "田中",
+       "text": "あ、教室が始まる日の2週間前までに申し込まなければなりませんよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "わかりました。あ、田中さん、さくらセンターの電話番号を教えてもらえませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "田中",
+       "text": "あ、いいですよ。ちょっと待ってください。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 59
+  },
+  {
+   "id": "ST2",
+   "title": "行き方を教える",
+   "items": [
+    {
+     "no": 1,
+     "track": "063",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "今、さくらブックスという本屋の前にいるんですが、ここから市民運動公園までどうやって行ったらいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "ああ、さくらブックスですね。そこから大きい郵便局が見えませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "えっと、あ、ありました。さくら郵便局と書いてあります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "よかった。さくら郵便局まで行って、さくら郵便局の角を左に曲がってください。100メートルくらいまっすぐ行くと、右に市民運動公園がありますよ。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "064",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "さくら郵便局の角を右に曲がるんですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "右じゃなくて、左ですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "あ、左ですね。わかりました。ここからどのくらいかかりますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですねえ。だいたい5分くらいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "はい、わかりました。ありがとうございました。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "065",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "あのう、すみません。わかば公園へ行きたいんですが、どうやって行ったらいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "通行人",
+       "text": "ええと、あさひ駅の西口のバス停から5番のバスに乗って、4つ目で降りてください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "4つ目ですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "通行人",
+       "text": "はい。バスを降りると、左に郵便局があります。郵便局のほうへまっすぐ行ってください。まっすぐ行くと、交差点があります。その交差点を右に曲がって、30メートルくらい行くと、右にわかば公園がありますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "わかりました。どうもありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "066",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "もしもし、ワンさん。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "あ、パクさん。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "すみません。ちょっと聞いてもいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ええ、何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "あのう、道に迷って、今、さくらセンターの前にいるんですが、市役所へどうやって行ったらいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "さくらセンターの前に……あっ、わかりました。さくらセンターの近くに交番がありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい、あります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "交番まで行くと、交差点があります。その交差点を右に曲がってください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "交差点を右ですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ええ。それから、20メートルくらいまっすぐ行くと、右にコンビニがあります。その隣です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "交差点をまっすぐ行くんですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "えっ、まっすぐ行くんじゃなくて、右に曲がるんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、わかりました。どうもありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "067",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "もしもし、ダニエルさん。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい、ダニエルです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "すみません。今、さくら図書館へ行く道がわからないんです。サッカー場の近くにいるんですが、ここからどうやって行ったらいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "マルコさん、近くに何が見えますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "橋が見えます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "あ、わかりました。まず、橋を渡ってください。そして、少し行くと、交差点があります。その交差点を右に曲がると、さくら図書館が左にあります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "交差点を左ですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "いいえ、左じゃなくて右ですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "ああ、わかりました。ここからさくら図書館までどのくらいかかりますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "5分くらいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "5分くらいですね。わかりました。どうもありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "track": "068",
+     "kind": "listen",
+     "textless": true,
+     "lines": []
+    }
+   ],
+   "bookPage": 63
+  }
+ ]
+}

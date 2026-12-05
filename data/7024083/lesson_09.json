@@ -1,0 +1,748 @@
+{
+ "book": "7024083",
+ "lesson": 9,
+ "title": "好きなこと",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "いろいろな趣味",
+   "items": [
+    {
+     "track": "171",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 168
+    },
+    {
+     "no": 1,
+     "track": "172",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "西川",
+       "text": "メアリーさんの趣味は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "趣味は絵を見ることです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "へえ、そうですか。誰の絵が好きですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "ピカソの絵が好きです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "173",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "木村",
+       "text": "アンナさんの趣味は？",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "私の趣味は本を読むことです。特に、小説が好きです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "174",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "西川さんの趣味は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "サッカーです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "へえ。西川さんはよくサッカーをしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "はい、よくします。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "175",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "西川",
+       "text": "マルコさんの趣味は？",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "私の趣味もサッカーです。でも、今、全然しません。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "そうですか。じゃ、今度、一緒にサッカーをしませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "いいですね。しましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "176",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "木村",
+       "text": "パクさんの趣味は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "私の趣味は映画を見ることです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "そうですか。パクさんはよく映画を見ますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい。1週間に2回くらい映画を見ます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 0,
+     "track": "177",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "メアリーさんの趣味は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "絵を見ることです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "特に、ピカソの絵が好きです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。よく美術館へ行きますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "ええ、1か月に1、2回行きます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "178",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "木村さんの趣味は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "私の趣味はお菓子を作ることです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "木村",
+       "text": "週末、いつも作ります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "どんなお菓子を作りますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "そうですねえ。特に、リンゴのケーキをよく作ります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "今度、持って来ますね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "わあ、楽しみです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "179",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "本田",
+       "text": "パクさんの趣味は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "私の趣味は映画を見ることです。特に、アクション映画が好きです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "本田",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "映画館は高いですから、いつも家で映画を見ます。1週間に2、3回見ます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "本田",
+       "text": "そうですか。いちばん好きな映画は何ですか。「キングマン」",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "です。本田先生もよく映画を見ますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "本田",
+       "text": "いいえ、私はあまり見ません。でも、1年に1回くらい、映画館へ行きます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "180",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "山口",
+       "text": "カルロスさんの趣味は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "写真を撮ることです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "休みの日、よく山へ写真を撮りに行きます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "へえ、そうですか。あ、東京に有名な山がありますよ。高尾山です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "えっ？たかおさん？",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "はい、高尾山は天気がいい日、景色がとてもきれいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "ふーん。そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "今度の日曜日、私の友達と一緒に高尾山へ行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "いいですね。行きましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "181",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "メアリー",
+       "text": "山口さんの趣味は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "私の趣味はテニスをすることです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "えっ？そうですか。私もときどきテニスをしますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "そうですか。私は毎週土曜日に、近くの公園でテニスをします。今度、一緒にしませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "いいですね。しましょう。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 157
+  },
+  {
+   "id": "ST2",
+   "title": "できること・できないこと",
+   "items": [
+    {
+     "no": 1,
+     "track": "182",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "メアリー",
+       "text": "わあ、今月もいろいろなイベントがありますね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "本当ですね。あっ、スキー旅行があります。私はこれに参加したいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "えっ？パクさんはスキーができますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "ええ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "すごいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "183",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "メアリー",
+       "text": "あ、書道教室もありますよ。私はここがいいです。私は上手に漢字を書くことができませんから、習いに行きたいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。書道教室もいいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "パクさんも一緒に行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいですね。行きましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "184",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "あ、見て、見て、カルロスさん。沖縄旅行がありますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "え？どれですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "これです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "あ、本当だ。8月2日から5日まで。ダイビングもしますね。私はこれに参加したいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "えっ？カルロスさんはダイビングができますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "ええ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "すごいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "185",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "木村",
+       "text": "メアリーさんは日本で何をしたいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "そうですねえ。私は日本料理を習いたいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "日本料理ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "あ、ここに料理教室があります。土曜日の4時から。私はここへ行きたいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "あ、そこよりここの料理教室のほうがいいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "えっ？",
+       "register": "casual"
+      },
+      {
+       "speaker": "木村",
+       "text": "ほら。ここの先生は、英語で教えることもできますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "あ、本当だ。じゃ、ここへ行きます。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 161
+  },
+  {
+   "id": "ST3",
+   "title": "楽しい週末",
+   "items": [
+    {
+     "no": 1,
+     "track": "186",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "パクさん、週末、何をしましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "買い物をして、食事をして、スマイルのコンサートに行きました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "へえ。パクさんはスマイルが好きですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい。1年に2、3回コンサートに行きます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "187",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "パクさん、私もスマイルのコンサートに行きたいです。でも、チケットの買い方がわかりません。どうやってチケットを買いますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "インターネットでチケットを予約して、コンビニでお金を払います。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "今度、一緒にコンサートに行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "いいですね。行きましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "188",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "",
+       "text": "ナタポンさんは週末、何をしましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ナタポンさんは週末、どこかへ行きましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "はい。友達と新宿へ行きました。新宿で買い物をして、映画を見て、それから、レストランで食事をしました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ、いいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "レストランは53階でしたから、景色がとてもきれいでした。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ！",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "新宿駅から歩いて5分ぐらいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですか。私も行きたいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "じゃ、今度、一緒に行きましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "189",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "",
+       "text": "どうやって本を借りますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "ワンさん、週末、何をしましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "さくら図書館へ行って、本を借りました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "へえ。さくら図書館はどこにありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "さくら駅から歩いて、10分ぐらいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですか。私も本を借りたいです。どうやって借りますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "受付で名前と住所と電話番号を書いて、在留カードを見せて、図書館のカードをもらいます。それから、カードと本を持って、受付へ行きます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですか。ありがとうございます。今度、借りに行きます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "190",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "",
+       "text": "どうやってほしの美術館へ行きますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "マルコさん、週末、何をしましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "ほしの美術館へ行きました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、私も今度の週末、ほしの美術館へ行きたいです。どうやって行きますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "さくら駅で電車に乗って、やなぎ駅で降ります。さくら駅からやなぎ駅まで40分ぐらいです。それから、やなぎ駅でバスに乗って、ほしの美術館前で降ります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。わかりました。どうもありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 165
+  }
+ ]
+}

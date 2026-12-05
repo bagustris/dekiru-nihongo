@@ -1,0 +1,673 @@
+{
+ "book": "7024083",
+ "lesson": 14,
+ "title": "国・町の習慣",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "初めて見た！   初めて聞いた！",
+   "items": [
+    {
+     "track": "262",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 252
+    },
+    {
+     "no": 1,
+     "track": "263",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "店員",
+       "text": "いらっしゃいませ。お客様、食券をお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "しょっけん？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "この店では食べる前に、食べたい料理のチケットを買います。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "この自動販売機で買うことができますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "どうやって買いますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "お金を入れて、食べたい料理のボタンを押します。ボタンを押すと、下から食券が出ますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "264",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "これは何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "カイロです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "かいろ？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい。カイロは冬、使う物です。ポケットにカイロを入れると、暖かくなります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "へえ、そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "265",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "わあ、これ、おいしいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "パクさん、「おいしい」は韓国語で何と言いますか。「マシッソヨ」",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "と言います。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "266",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マリヤム",
+       "text": "これは何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "耳かきですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "みみかき？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "はい。耳を掃除するとき、使う物です。これで掃除すると、耳の中がきれいになります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "でも、たくさん使うと、耳が痛くなりますから、気をつけてくださいね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "267",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "パクさん、これは何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "これは三脚です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "さんきゃく？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "写真を撮るとき、使う物です。この上にスマートフォンを置きます。これを使うと、いい写真を撮ることができますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "へえ、そうですか。便利ですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "268",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "これは何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "七味唐辛子です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "しちみとうがらし？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "はい。辛い調味料です。うどんやそばを食べるとき、少し入れるとおいしくなります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ナタポンさん、使いますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "はい。いただきまーす。……あっ、辛い！",
+       "register": "casual"
+      }
+     ]
+    }
+   ],
+   "bookPage": 241
+  },
+  {
+   "id": "ST2",
+   "title": "ルール・マナー",
+   "items": [
+    {
+     "no": 1,
+     "track": "269",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "はい、もしもし。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "あ、パクさん、電車の中で電話をしてはいけませんよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "えっ？そうなんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "ほら、あれ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、本当だ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "車内放送",
+       "text": "次は、ほしの、ほしの。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "あ、ほしの美術館は次の駅ですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "270",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "すみません、ほしの美術館までお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "運転手",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、ナタポンさん、シートベルト。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "えっ？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "後ろの人もシートベルトをしなければなりませんよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "あ、そうなんですか。知りませんでした。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "271",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "運転手",
+       "text": "はい、ほしの美術館です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク・ナタポン",
+       "text": "ありがとうございます。⋮",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "わあ、きれいなところですね。早く中に入りましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、靴……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "あ、パクさん、ここで靴を脱がなくてもいいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、そうなんですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 0,
+     "track": "272",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "あ、アンナさん、駅の前に自転車を止めてはいけませんよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "えっ、そうなんですか。知りませんでした。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "あそこに駐輪場がありますから、あそこに止めましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "273",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "あっ、猫がいますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "かわいい。あの猫にえさをやりましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "あ、マリヤムさん。だめですよ。ほら、あそこを見てください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "えっ。「猫にえさをやってはいけません」。あ、本当だ。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "274",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "メアリー",
+       "text": "わあ、大きいお風呂ですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "はい。お湯の中に入ると、気持ちがいいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "へえ。早く入りましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "あ、メアリーさん。入る前に、体を洗わなければなりません。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "ここで体を洗ってから、入りましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "はい。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "275",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "みんな同じ服を着ていますね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "あの人たちは高校生ですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "へえ。日本の高校では制服を着なければなりませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "うーん、全部じゃありません。着なくてもいい学校もあります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。木村さんは高校生のとき、制服を着ましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "はい。私の高校では着なければなりませんでしたから。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 245
+  },
+  {
+   "id": "ST3",
+   "title": "私の意見",
+   "items": [
+    {
+     "no": 1,
+     "track": "276",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "ダニエルさんはよく地下鉄に乗りますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい、よく乗ります。アンナさんは？",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "私もよく乗ります。地下鉄は便利ですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですね。でも、少し複雑だと思います。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "277",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "あ、これ見てください。東京のアルバイトは時給が高いですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですね。コンビニやファストフードの店でアルバイトをしている高校生が多いですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですね。ナタポンさんは高校生がアルバイトをすることについてどう思いますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "うーん、いろいろな経験をすることができますから、いいと思います。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "278",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "マルコさんはよく晩ご飯を作りますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "はい、ときどき作ります。でも、忙しいとき、お弁当を買います。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。マルコさんはコンビニとスーパーとどちらが便利だと思いますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですねえ。どちらも便利ですが、コンビニはいつでも買い物ができますから、コンビニのほうが便利だと思います。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "279",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "メアリー",
+       "text": "カルロスさん、日本のテレビ番組についてどう思いますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "うーん、おもしろいと思います。メアリーさんはどう思いますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "おもしろいですが、少しうるさいと思います。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "280",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "パクさんは日本の若い人のファッションについてどう思いますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "おしゃれだと思います。マルコさんはどう思いますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "私もそう思います。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "281",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "木村",
+       "text": "ダニエルさんは田舎と都会とどちらがいいと思いますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "都会のほうがいいと思います。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "どうしてそう思いますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "交通が便利ですから。木村さんはどう思いますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "私は田舎のほうがいいと思います。田舎は食べ物がおいしくて、景色がきれいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですね。でも、私はにぎやかなところが好きですから、都会のほうがいいです。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 249
+  }
+ ]
+}

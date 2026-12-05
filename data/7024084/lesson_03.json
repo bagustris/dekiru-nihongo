@@ -1,0 +1,575 @@
+{
+ "book": "7024084",
+ "lesson": 3,
+ "title": "私の目標",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "これからの計画",
+   "items": [
+    {
+     "track": "040",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 54
+    },
+    {
+     "no": 1,
+     "track": "041",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "もうすぐ夏休みですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "ナタポンさんは、夏休みになったら、何をしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "夏休みになったら、国へ帰ります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "042",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "パクさんは？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "私は専門学校の見学に行こうと思っています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "専門学校ですか。何の専門学校ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "映画の専門学校です。私は映画が好きなので、映画の勉強をしようと思っています。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "043",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "ナタポンさんは卒業したら、どうしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "私は国で父の会社を手伝うつもりです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "それで、今、日本語を一生懸命、勉強しています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "044",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "あ、マリヤムさん、マリヤムさんはこの学校を卒業したら、どうしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "進学しようと思っています。でも、何を勉強するか、迷っています。それで、いろいろな学校を見に行こうと思っています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "track": "045",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "あ、マリヤムさんは夏休み、何をしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "国へ帰りたいです。でも、チケットが高いので、帰るかどうか、今考えています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "046",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "マルコさんは、この学校を卒業したら、どうしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "専門学校に進学するつもりです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。何の専門学校ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "旅行の専門学校に行きたいです。専門学校で旅行の勉強をしようと思っています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。旅行ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "はい。将来は、日本の旅行会社で働きたいと思っています。イタリアから日本へ旅行に来た人を案内したいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "それで、夏休みに、いろいろな専門学校を見に行くつもりです。あ、日本の有名なところへも旅行に行きたいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "047",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "ミラさんはこの学校を卒業したら、どうする？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ミラ",
+       "text": "うーん、まだ迷っている。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そっか。これからのことを決めるのは難しいよね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ミラ",
+       "text": "うん。でも、今の目標はあるよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "へえ、何？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ミラ",
+       "text": "今の私の目標は日本語能力試験に合格すること。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ミラ",
+       "text": "7月に試験があるから、言葉を覚えたり聴解の練習をしたりしている。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そっか。",
+       "register": "casual"
+      }
+     ]
+    }
+   ],
+   "bookPage": 47
+  },
+  {
+   "id": "ST2",
+   "title": "夢に向かって",
+   "items": [
+    {
+     "no": 1,
+     "track": "048",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "パクさんの将来の夢は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "映画を作ることです。私は映画の勉強をするために、日本へ来ました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "この学校を卒業したら専門学校で映画の勉強をしたいので、明日、専門学校のオープンキャンパスに行こうと思っています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "049",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "リン",
+       "text": "はじめまして。リンと申します。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "パクと申します。よろしくお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "リン",
+       "text": "パクさん、こちらへどうぞ。授業で作った映画です。これから始まります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "あのう、この映画はリンさんが撮ったんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "リン",
+       "text": "はい。クラスメイトと一緒に作りました。ゆっくり見てください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "ありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "050",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "リン",
+       "text": "映画はどうでしたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "とてもおもしろかったです。あのう、リンさん、少し質問してもいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "リン",
+       "text": "はい、何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "リンさんは、いつ日本へ来たんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "リン",
+       "text": "去年の4月に来て、日本語学校で1年勉強しました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。私も今、日本語学校で勉強しています。あのう、どうしてこの学校を選んだんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "リン",
+       "text": "そうですねえ。映画の専門学校はいくつかありますが、この学校の体験授業がいちばんおもしろかったんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "051",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "あ、パクさん、専門学校の説明会はどうでしたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "とてもよかったです。先輩からたくさん話が聞けました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですか。よかったですね。あ、それは何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "作文です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "私は作文が苦手ですが、入学試験で作文があるので、書く練習をたくさんしなければならないんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですか。頑張ってくださいね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "052",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "ワンさんの夢は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "私の夢は、日本の本を世界に紹介することです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "おもしろい小説や漫画を中国語に翻訳して、たくさんの中国人に紹介したいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ、すごいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "でも、翻訳の仕事をするために、もっと日本語を勉強しなければなりません。時間があるとき、日本の小説をよく読んでいます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。最近どんな小説を読んだんですか。「白と黒」",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "という小説を読みました。とてもおもしろくて読みやすかったです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。私も読んでみたいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "じゃ、今度、持って来ますね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "053",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "プロイ",
+       "text": "はじめまして。プロイと申します。",
+       "register": "polite"
+      },
+      {
+       "speaker": "イム",
+       "text": "あ、デザイン学部のイムと申します。今日、私がこの学校を案内します。よろしくお願いします。わからないことがあったら、何でも聞いてください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "プロイ",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "イム",
+       "text": "プロイさんは今、日本語学校で勉強しているんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "プロイ",
+       "text": "はい。来年、こちらのデザイン学部に入りたいと思っています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "イム",
+       "text": "そうですか。プロイさんは絵の勉強をしたことがありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "プロイ",
+       "text": "いいえ。でも、絵を描くのが好きなので、よく絵を描いています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "イム",
+       "text": "そうですか。この大学の試験ではデッサンの試験があるので、試験の前に絵を描く練習をしたほうがいいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "プロイ",
+       "text": "そうですか。あのう、イムさんはどのくらい練習したんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "イム",
+       "text": "そうですねえ。1日に3時間くらい練習しました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "プロイ",
+       "text": "3時間！1人で練習したんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "イム",
+       "text": "いいえ、絵の学校へときどき行って、先生に習いました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "プロイ",
+       "text": "そうですか。あのう、よかったら、私も絵を習いたいので、学校を紹介してもらえませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "イム",
+       "text": "いいですよ。あ、この大学でも土曜日に絵の教室があるんですよ。あ、ここにチラシが置いてあります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "プロイ",
+       "text": "へえ。1枚もらってもいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "イム",
+       "text": "どうぞ。……じゃ、この中を見学しましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "track": "054",
+     "kind": "listen",
+     "textless": true,
+     "lines": []
+    }
+   ],
+   "bookPage": 51
+  }
+ ]
+}

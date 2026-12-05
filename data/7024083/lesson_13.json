@@ -1,0 +1,606 @@
+{
+ "book": "7024083",
+ "lesson": 13,
+ "title": "私のおすすめ",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "経験から",
+   "items": [
+    {
+     "track": "248",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 236
+    },
+    {
+     "no": 1,
+     "track": "249",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "木村さん、今ちょっといいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "ええ、何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "来月、国から両親が来ますから、相撲を見に行きたいです。木村さんは相撲を見に行ったことがありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "ええ、ありますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "どうやってチケットを買いましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "インターネットで買いました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "250",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "あ、それから、相撲を見てから、浅草へ行きたいです。木村さんは浅草のおいしいレストランを知っていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "はい、知っています。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "251",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "木村",
+       "text": "すみだというレストランがおいしいですよ。ぜひ行ってください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。ありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "252",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "マルコさん、今度の休み、何をしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "私は国へ帰ります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。いいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "あ、パクさん、国の友達に日本のお土産をあげたいですが、いいお土産を知っていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい。サクラロールというお菓子がいいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "サクラロールですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい。とてもきれいで、おいしいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。どこで買うことができますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "ニコニコショッピングビルで買うことができますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。ありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "253",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "木村さん、私は夏休みに北海道へ行きます。木村さんは北海道へ行ったことがありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "はい、2回行ったことがあります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ。どうでしたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "とても楽しかったです。食べ物がとてもおいしかったです。景色もきれいでしたよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "どこがよかったですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "富良野というところがよかったです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ふらの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "木村",
+       "text": "はい。富良野は夏、花がとてもきれいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですか。北海道へ行ったとき、ぜひ行きたいです。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 225
+  },
+  {
+   "id": "ST2",
+   "title": "おすすめします",
+   "items": [
+    {
+     "no": 1,
+     "track": "254",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "山口",
+       "text": "あ、サンサン！",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "えっ？",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "パクさんはサンサンを知っていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "サンサンは若い人がよく行くデパートですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。私も行きたいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "じゃ、今度、一緒に行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "255",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "メアリー",
+       "text": "あっ、木村ユウト！かっこいいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "えっ？きむらゆうと？どの人ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "あの人です。黒いTシャツを着ている人です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "ああ、あの人ですか。かっこいいですね。メアリーさんは木村ユウトが好きですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "はい、とても好きです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "256",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "メアリー",
+       "text": "西川さん、私は新しいいすを買いたいです。どこかいい店を知っていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "そうですねえ。じゃ、コティはどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "こてぃ？",
+       "register": "casual"
+      },
+      {
+       "speaker": "西川",
+       "text": "コティは若い人に人気がある家具屋です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "へえ、そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "私はコティでいすとテーブルを買いましたよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "西川",
+       "text": "安くて、かっこいい家具が多いですから、おすすめです。お店の人も親切ですよ。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "257",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "カルロス",
+       "text": "パクさん、あの人を知っていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "どの人ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "あの黒いシャツを着ている人です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "ああ、浅川由希ですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "きれいな人ですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "私は浅川由希より田中愛のほうが好きです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "田中愛はどの人ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "大きい帽子をかぶっている人です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "この歌は田中愛が作った歌ですよ。ピアノも上手ですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "へえ。いい音楽ですね。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 229
+  },
+  {
+   "id": "ST3",
+   "title": "教えてください",
+   "items": [
+    {
+     "no": 1,
+     "track": "258",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "ダニエルさん、何をしていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "バーベキューができる公園を探しています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "ああ、来月のバーベキューの場所ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい。パクさん、どこかいい公園を知っていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "うーん、みどり公園はどうですか。駅から歩いて5分くらいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "へえ、いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "259",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "来月、クラスメイトとバーベキューをします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "へえ、いいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "西川さん、安い肉を売っている店はどこにありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "そうですねえ。新宿にありますよ。はなまるという店を知っていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はなまる？",
+       "register": "casual"
+      },
+      {
+       "speaker": "西川",
+       "text": "はい。はなまるは肉や野菜などがとても安いですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "260",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "ワンさん、何をしていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "来月、みんなで飲み会をする店を探しています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、私も一緒に探しましょうか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ありがとうございます。パクさんがよく行く店はどこですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですねえ。新宿のさわき屋です。さわき屋は料理が安くて、おいしいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、渋谷のわいわいという居酒屋もいいですよ。でも、駅からちょっと遠いです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。……わ・い・わ・い。駅から歩いて、15分かあ。ああ、ちょっと遠いですね。じゃ、……さ・わ・き・や。あ、パクさん、さわき屋は今月、飲み放題が980円です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "え、そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "じゃ、ここで飲み会をしましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "261",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "マルコさん、何をしていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "あ、アンナさん。バーベキューができるところを探しています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ああ、来月のバーベキューの場所ですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "はい、どこかいいところを知りませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですねえ。あ、わかば公園はどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "……わかばこうえん……あ、残念です。ここは来月、休みです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですか。じゃ、みどり公園はどうですか。私はみどり公園で友達とバーベキューをしたことがありますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "へえ、そうですか。……みどりこうえん……あ、サッカーもできます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ。じゃ、マルコさんたちはバーベキューをしてから、サッカーができますね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "はい。じゃ、この公園へ行きましょう。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 233
+  }
+ ]
+}

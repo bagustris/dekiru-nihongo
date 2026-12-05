@@ -1,0 +1,554 @@
+{
+ "book": "7024084",
+ "lesson": 12,
+ "title": "私の健康法",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "体調不良",
+   "items": [
+    {
+     "track": "176",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 176
+    },
+    {
+     "no": 1,
+     "track": "177",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "ふう……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "あ、パクさん、おはよう。どうしたの？元気がないね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "うん。頭がガンガンする。昨日、飲みすぎちゃった。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "えっ、そうなんだ。どのくらい飲んだの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "友達とワイン3本ぐらい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "えっ、3本も飲んだの？それじゃ、二日酔いになるよ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "178",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "ふあー、眠い。2時間しか寝ていないんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "え、そうなの？",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "179",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "山口",
+       "text": "まだ8時だから、もうちょっと寝たらどう？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "うん。でも、これから友達と約束があるんだ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "180",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "うっ、気持ちが悪い。胃がムカムカする。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "大丈夫？水、飲む？はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "ありがとう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "今日は、どこへも行かないで、部屋で休んだほうがいいよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうだね。そうするね。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "track": "181",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "山口",
+       "text": "パクさん、もう大丈夫？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "うん、山口さん、ありがとう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "グレープフルーツ切ったけど、食べる？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "ありがとう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "二日酔いのときは、すっぱい物を食べるといいらしいよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "じゃ、いただきます。うーん。すっぱいけど、おいしい。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "よかった。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 6,
+     "track": "182",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "山口さん、コーヒー飲む？",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "ありがとう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、砂糖とミルクは？",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "私は何も入れない。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "えっ？何も入れないで飲むの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "うん。そのほうが好きなんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "183",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "Ａ",
+       "text": "おはよう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "おはよう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "元気ないね。どうしたの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "昨日、2時間しか寝てないんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "えっ、2時間？",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "うん。朝までドラマを見ていたんだ。ああ、フラフラする。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "大丈夫？",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "うーん……。ドラマがとってもおもしろくて、毎晩寝るのが遅くなっちゃうんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "そっか。でも、毎晩睡眠不足は体によくないよ。今日はドラマを見ないで、早く寝たらどう？",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "うん。そうする。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "184",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "Ａ",
+       "text": "ああ、足がパンパン。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "どうしたの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "昨日、道に迷って、1時間くらい歩いたんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "えっ？1時間も？どうして？",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "友達の家に行くとき、降りるバス停を間違えちゃって、道がわからなかったんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "そうだったんだ。あ、足のここを押すと、気持ちいいよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "あ、本当だ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "あ、それから、横になって、足を上げると、足の疲れが取れるらしいよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "夜、寝る前に、やってみたらどう？",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "うん。そうしてみる。",
+       "register": "casual"
+      }
+     ]
+    }
+   ],
+   "bookPage": 169
+  },
+  {
+   "id": "ST2",
+   "title": "毎日、元気に！",
+   "items": [
+    {
+     "no": 1,
+     "track": "185",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "パクさん、それは何？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "これはジューサー。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "じゅーさー？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "うん。野菜ジュースを作るのに使うよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "へえ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "186",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "パクさんは自分で野菜ジュースを作るの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "うん。この頃風邪をひきやすいから、自分で作りたくて。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうなんだ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "187",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "風邪をひきやすいなら、体を温めるといいよ。首や足を温かくすると風邪をひきにくくなるよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ、やってみる。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "188",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "メアリーさんは健康のために何かしている？",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "私はできるだけ毎日運動するようにしているよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "すごいね。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "track": "189",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "ねえ、パクさんも何か運動を始めてみたら？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "うーん。",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "そうだよ。一緒に朝、ジョギングしようよ。気持ちもいいし、体の調子もよくなるし……。ね、一緒に走ろうよ！",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "そっか。そうだね。じゃ、明日から朝、走ることにする！",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "190",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "山口",
+       "text": "パクさん、これは何？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "名前は知らないんだけど、足の疲れを取るのに使う物だよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "へえ、いいね。私も使ってみたい。どうやって使うの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "足で踏むんだよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "わあ、痛いけど、気持ちがいい。私もほしい。どこで売ってるの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "100円ショップで売ってるよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "じゃ、今度行って、見てみる。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "191",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "あ、それ、ワンさん自分で作ったの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "うん。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "おいしそう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ありがとう。できるだけ外で食べないで、自分でご飯を作るようにしてるんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ、すごいね。私は最近全然作ってない。自分で作るのは大変だから。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうだね。私も前はそうだったけど、自分で作ると栄養のバランスもいいし、節約にもなるし、自分で作ることにしたんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "アンナさんも作ってみたらどう？",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "うん、そうする。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "track": "192",
+     "kind": "listen",
+     "textless": true,
+     "lines": []
+    }
+   ],
+   "bookPage": 173
+  }
+ ]
+}

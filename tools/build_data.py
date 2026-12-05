@@ -1,0 +1,76 @@
+#!/usr/bin/env python3
+"""Merge parsed scripts + variants + ASR into the files the reader loads.
+
+data/<book>/lesson_NN.json          parsed script (tools/parse_script.py)
+data/variants/<book>/lesson_NN.json {track: [{alt,kansai}, ...]} (one entry per line)
+data/asr/<book>/<track>.json        whisper segments (tools/transcribe.py)
+  -> data/lessons/<book>/lesson_NN.json   (what the app fetches)
+  -> data/books.json
+"""
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+D = ROOT / "data"
+BOOKS = {
+    "7024083": {"title": "できる日本語 初級", "en": "Beginner (Shokyu)"},
+    "7024084": {"title": "できる日本語 初中級", "en": "Pre-intermediate (Shochukyu)"},
+    "7024085": {"title": "できる日本語 中級", "en": "Intermediate (Chukyu)"},
+}
+
+
+def load(p):
+    return json.load(open(p)) if p.exists() else None
+
+
+def register(text: str) -> str:
+    """polite if any です/ます-type ending occurs (also before か/ね/よ/が/けど)."""
+    return "polite" if re.search(r"(です|ます|ません|ました|でした|でしょう|ください|ございます|ましょう|まして|まして|ますか|ませんか)", text) else "casual"
+
+
+def build_book(book):
+    out = D / "lessons" / book
+    out.mkdir(parents=True, exist_ok=True)
+    meta = []
+    for f in sorted((D / book).glob("lesson_*.json")):
+        les = json.load(open(f))
+        var = load(D / "variants" / book / f.name) or {}
+        n_tracks = n_var = 0
+        for sec in les["sections"]:
+            for it in sec["items"]:
+                for ln in it["lines"]:
+                    ln["register"] = register(ln["text"])
+        for sec in les["sections"]:
+            for it in sec["items"]:
+                it["audio"] = f"audio/{book}/{it['track']}.mp3"
+                if it.get("textless"):
+                    asr = load(D / "asr" / book / f"{it['track']}.json")
+                    if asr:
+                        it["lines"] = [{"speaker": "", "text": s["text"], "register": register(s["text"]), "asr": True}
+                                       for s in asr["segments"] if s["text"].strip()]
+                v = var.get(it["track"], [])
+                for i, ln in enumerate(it["lines"]):
+                    if i < len(v):
+                        ln["alt"] = v[i].get("alt") or None
+                        ln["kansai"] = v[i].get("kansai") or None
+                        n_var += 1
+                n_tracks += 1
+        (out / f.name).write_text(json.dumps(les, ensure_ascii=False, separators=(",", ":")) + "\n")
+        meta.append({"lesson": les["lesson"], "title": les["title"], "tracks": n_tracks, "variants": n_var})
+    return meta
+
+
+def main():
+    books = []
+    for book, info in BOOKS.items():
+        if not (D / book).exists():
+            continue
+        books.append({"id": book, **info, "lessons": build_book(book)})
+    (D / "books.json").write_text(json.dumps(books, ensure_ascii=False, indent=1) + "\n")
+    for b in books:
+        print(b["id"], len(b["lessons"]), "lessons", sum(l["variants"] for l in b["lessons"]), "variant lines")
+
+
+if __name__ == "__main__":
+    main()

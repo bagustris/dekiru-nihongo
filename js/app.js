@@ -1,0 +1,223 @@
+const el = {
+  btnSettings: document.getElementById('btn-settings'),
+  btnSettingsClose: document.getElementById('btn-settings-close'),
+  settingsOverlay: document.getElementById('settings-overlay'),
+  btnHomeTitle: document.getElementById('btn-home-title'),
+  installButton: document.getElementById('btn-install'),
+  installHint: document.getElementById('install-hint'),
+  aboutVersion: document.getElementById('about-version'),
+  app: document.getElementById('app'),
+  playerBar: document.getElementById('player-bar'),
+  playerToggle: document.getElementById('player-toggle'),
+  playerLabel: document.getElementById('player-label'),
+  playerPrev: document.getElementById('player-prev'),
+  playerNext: document.getElementById('player-next'),
+};
+
+function openSettings() { el.settingsOverlay.classList.remove('hidden'); }
+function closeSettings() { el.settingsOverlay.classList.add('hidden'); }
+
+el.btnHomeTitle.addEventListener('click', () => { location.hash = '#/'; });
+
+// --- DOM helper (data is always inserted via textContent, never innerHTML) ---
+function h(tag, attrs, ...kids) {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v === false || v == null) continue;
+    if (k === 'class') node.className = v;
+    else if (k.startsWith('on')) node.addEventListener(k.slice(2), v);
+    else node.setAttribute(k, v === true ? '' : v);
+  }
+  for (const kid of kids.flat()) {
+    if (kid == null || kid === false) continue;
+    node.append(kid.nodeType ? kid : document.createTextNode(kid));
+  }
+  return node;
+}
+
+// --- data ---
+let booksCache = null;
+const lessonCache = new Map();
+
+async function getJSON(path) {
+  const res = await fetch(path);
+  if (!res.ok) throw new Error(`${path}: ${res.status}`);
+  return res.json();
+}
+async function getBooks() {
+  if (!booksCache) booksCache = await getJSON('data/books.json');
+  return booksCache;
+}
+async function getLesson(book, n) {
+  const key = `${book}/${n}`;
+  if (!lessonCache.has(key)) {
+    lessonCache.set(key, await getJSON(`data/lessons/${book}/lesson_${String(n).padStart(2, '0')}.json`));
+  }
+  return lessonCache.get(key);
+}
+
+// --- views ---
+async function renderHome() {
+  Player.setQueue([]);
+  el.app.replaceChildren(h('p', { class: 'muted' }, '読み込み中… Loading'));
+  let books;
+  try { books = await getBooks(); } catch {
+    el.app.replaceChildren(h('p', { class: 'error' }, 'data/books.json を読み込めません。Could not load data.'));
+    return;
+  }
+  el.app.replaceChildren(
+    h('p', { class: 'intro' }, '台本をタップすると音声が流れます。Tap a script to hear its audio.'),
+    books.map((b) => h('section', { class: 'card' },
+      h('h2', {}, b.title, h('span', { class: 'sub' }, b.en)),
+      h('ol', { class: 'lesson-list' }, b.lessons.map((l) =>
+        h('li', {}, h('a', { href: `#/b/${b.id}/${l.lesson}` },
+          `第${l.lesson}課 ${l.title}`, h('span', { class: 'count' }, `${l.tracks}`))))))),
+  );
+}
+
+function variantBlock(kind, label, text) {
+  return h('div', { class: `variant variant-${kind}` }, h('span', { class: 'tag' }, label), text);
+}
+
+function lineEl(ln) {
+  const polite = ln.register === 'polite';
+  return h('div', { class: 'line' },
+    ln.speaker && h('span', { class: 'speaker' }, ln.speaker),
+    h('span', { class: 'jp' }, ln.text),
+    ln.asr && h('span', { class: 'badge' }, 'auto'),
+    ln.alt && variantBlock('alt', polite ? '普通体 casual' : '丁寧体 teineigo', ln.alt),
+    ln.kansai && variantBlock('kansai', '関西弁 Kansai', ln.kansai));
+}
+
+async function renderLesson(book, n) {
+  el.app.replaceChildren(h('p', { class: 'muted' }, '読み込み中… Loading'));
+  let les, books;
+  try { [les, books] = await Promise.all([getLesson(book, n), getBooks()]); } catch {
+    el.app.replaceChildren(h('p', { class: 'error' }, 'レッスンを読み込めません。Could not load lesson.'));
+    return;
+  }
+  const meta = books.find((b) => b.id === book);
+  const queue = [];
+  const sections = les.sections.map((sec) => h('section', { class: 'card' },
+    h('h3', {}, `${sec.id} ${sec.title}`, sec.bookPage ? h('span', { class: 'sub' }, `本冊 p.${sec.bookPage}`) : null),
+    sec.items.map((it) => {
+      const idx = queue.length;
+      const card = h('article', { class: 'item', 'data-i': idx, tabindex: '0', role: 'button',
+        'aria-label': `Play track ${it.track}` },
+        h('div', { class: 'item-head' }, h('span', { class: 'play' }, '▶'), h('span', { class: 'track' }, it.track)),
+        it.lines.length ? it.lines.map(lineEl)
+          : h('p', { class: 'muted' }, it.bookPage ? `スクリプトは本冊 p.${it.bookPage} を見てください。See the book, p.${it.bookPage} (no script text here).` : 'スクリプトなし No script text available (audio only).'));
+      const act = () => Player.playIndex(idx);
+      card.addEventListener('click', act);
+      card.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); act(); } });
+      queue.push({ audio: it.audio, label: `${les.lesson}課 ${sec.id} · ${it.track}`, el: card });
+      return card;
+    })));
+  Player.setQueue(queue);
+  const prev = n > 1 ? h('a', { href: `#/b/${book}/${n - 1}` }, '← 前の課') : h('span');
+  const next = n < meta.lessons.length ? h('a', { href: `#/b/${book}/${n + 1}` }, '次の課 →') : h('span');
+  el.app.replaceChildren(
+    h('p', {}, h('a', { href: '#/' }, '← ' + meta.title)),
+    h('h2', { class: 'lesson-title' }, `第${les.lesson}課 ${les.title}`),
+    h('p', { class: 'notice' }, '丁寧さの違い・関西弁は AI が作成した学習用の例で、正確とは限りません。Register and Kansai-ben variants are AI-generated study aids and may be imperfect; "auto" lines are machine-transcribed.'),
+    sections,
+    h('nav', { class: 'lesson-nav' }, prev, next));
+  window.scrollTo(0, 0);
+}
+
+function route() {
+  const m = location.hash.match(/^#\/b\/(\d+)\/(\d+)$/);
+  if (m) renderLesson(m[1], Number(m[2])); else renderHome();
+}
+window.addEventListener('hashchange', route);
+
+// --- player bar + active highlight ---
+Player.onChange((s) => {
+  document.querySelectorAll('.item.active').forEach((n) => n.classList.remove('active'));
+  const visible = s.item && s.index >= 0;
+  el.playerBar.classList.toggle('hidden', !visible);
+  if (!visible) return;
+  s.item.el.classList.add('active');
+  s.item.el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  el.playerLabel.textContent = s.item.label;
+  el.playerToggle.textContent = s.playing ? '⏸' : '▶';
+});
+el.playerToggle.addEventListener('click', () => Player.toggle());
+el.playerPrev.addEventListener('click', () => Player.prev());
+el.playerNext.addEventListener('click', () => Player.next());
+
+// --- settings ---
+function applySettings() {
+  const s = SettingsManager.load();
+  document.body.classList.toggle('show-alt', !!s.showAlt);
+  document.body.classList.toggle('show-kansai', !!s.showKansai);
+  document.body.classList.toggle('hide-speaker', !s.showSpeaker);
+  Player.setAutoNext(s.autoNext);
+  Player.setRate(Number(s.speed) || 1);
+}
+
+function initSettingsPanel() {
+  const s = SettingsManager.load();
+  const bind = (id, key) => {
+    const input = document.getElementById(id);
+    input.checked = !!s[key];
+    input.addEventListener('change', () => { SettingsManager.set(key, input.checked); applySettings(); });
+  };
+  bind('setting-show-alt', 'showAlt');
+  bind('setting-show-kansai', 'showKansai');
+  bind('setting-show-speaker', 'showSpeaker');
+  bind('setting-auto-next', 'autoNext');
+
+  const seg = document.getElementById('setting-speed');
+  const sync = () => {
+    const cur = String(SettingsManager.get('speed'));
+    seg.querySelectorAll('.segmented-btn').forEach((b) => b.classList.toggle('active', b.dataset.value === cur));
+  };
+  seg.addEventListener('click', (e) => {
+    const b = e.target.closest('.segmented-btn');
+    if (!b) return;
+    SettingsManager.set('speed', Number(b.dataset.value));
+    sync(); applySettings();
+  });
+  sync();
+
+  el.btnSettings.addEventListener('click', openSettings);
+  el.btnSettingsClose.addEventListener('click', closeSettings);
+  el.settingsOverlay.addEventListener('click', (e) => { if (e.target === el.settingsOverlay) closeSettings(); });
+  el.installButton.addEventListener('click', async () => {
+    if (!deferredInstallPrompt) return;
+    deferredInstallPrompt.prompt();
+    await deferredInstallPrompt.userChoice;
+    deferredInstallPrompt = null;
+    renderInstallRow();
+  });
+  renderInstallRow();
+  applySettings();
+}
+
+// --- PWA install prompt ---
+let deferredInstallPrompt = null;
+function renderInstallRow() {
+  const installed = window.matchMedia('(display-mode: standalone)').matches;
+  el.installButton.classList.toggle('hidden', installed || !deferredInstallPrompt);
+}
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredInstallPrompt = e;
+  renderInstallRow();
+});
+window.addEventListener('appinstalled', () => { deferredInstallPrompt = null; renderInstallRow(); });
+
+// Version comes from CHANGELOG.md (single source of truth).
+async function loadAppVersion() {
+  try {
+    const res = await fetch('CHANGELOG.md');
+    if (!res.ok) return;
+    const match = (await res.text()).match(/^##\s*\[(\d+\.\d+\.\d+)\]/m);
+    if (match) el.aboutVersion.textContent = `v${match[1]}`;
+  } catch { /* offline */ }
+}
+
+initSettingsPanel();
+loadAppVersion();
+route();

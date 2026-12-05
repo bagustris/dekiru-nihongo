@@ -1,0 +1,695 @@
+{
+ "book": "7024084",
+ "lesson": 5,
+ "title": "大変な1日",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "困ったな……",
+   "items": [
+    {
+     "track": "069",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 78
+    },
+    {
+     "no": 1,
+     "track": "070",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "あれ？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "パクさん、どうしたんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "財布が……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "えっ？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "財布をなくしてしまいました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "えっ？本当？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "どうしよう。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "071",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "さっき行った喫茶店にあるかもしれませんよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですね。じゃ、ちょっと戻ってみてもいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい、いいですよ。そうしましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "すみません。さっきこちらへ来た者ですが、財布の忘れ物はありませんでしたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "財布ですか。少々お待ちください。……ああ、ちょっとこちらには……。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。わかりました。ありがとうございます。はあ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "じゃ、交番へ行ってみましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "072",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "あのう、すみません。財布をなくしてしまったんですが……。",
+       "register": "polite"
+      },
+      {
+       "speaker": "警官",
+       "text": "そうですか。どの辺でなくしたんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "それが……よくわからないんです。買い物したあとで、駅ビルの近くの喫茶店へ行きました。そのときは確かにあったんですが……。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "073",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "駅に着いたあとで、ないことに気がつきました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "警官",
+       "text": "そうですか。どんな財布ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "黒い財布で、犬の絵が描いてあります。中にお金が2万円くらいとカードが4枚、入っています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "警官",
+       "text": "今、ここにはありませんね。ここに名前と住所、電話番号を書いてください。見つかったら、すぐに連絡します。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい。よろしくお願いします。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "074",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "あのう、すみません。",
+       "register": "polite"
+      },
+      {
+       "speaker": "警官",
+       "text": "はい、どうしましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "財布をなくしてしまったんですが……。",
+       "register": "polite"
+      },
+      {
+       "speaker": "警官",
+       "text": "どんな財布ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "黒い、横長の財布です。大きさはこのくらいで……中にお金が3万円くらいと、私の写真が入っています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "警官",
+       "text": "どの辺でなくしたんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "それが……食事のあとで、デパートへ行って買い物しました。そのときは確かにあったんですが……。",
+       "register": "polite"
+      },
+      {
+       "speaker": "警官",
+       "text": "そうですか。じゃ、見つかったら連絡しますから、ここに名前と住所、電話番号を書いてください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "はい。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "075",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "アンナさん、どうしたんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "カメラをなくしてしまいました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "えっ、カメラ？……あ！さっき行った喫茶店でケーキの写真を撮りましたね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "はい……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "喫茶店にあるかもしれません。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですね。電話してみます。⋮",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "はい、ひまわりです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "あのう、すみません。そちらにカメラを忘れてしまったんですが……。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "えっ？カメラですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "はい。SOMY のピンクのカメラです。黒いケースに入っています。ケースにハートの絵が描いてあります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "どの辺に座っていましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ええと、窓の横のテーブルです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "見てみますね。少々お待ちください。……あ、ありましたよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "あ、よかった。ありがとうございます。今からそちらへ取りに行きます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "わかりました。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "076",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マリヤム",
+       "text": "あっ！",
+       "register": "casual"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "どうしたの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "電車にかばんを忘れちゃった。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "えっ、さっきの電車？",
+       "register": "casual"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "うん。どうしよう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "駅にあるかもしれないよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "そうだね。行ってみる。⋮",
+       "register": "casual"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "あのう、すみません。",
+       "register": "polite"
+      },
+      {
+       "speaker": "駅員",
+       "text": "はい、どうしましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "電車にかばんを忘れてしまったんですが……。",
+       "register": "polite"
+      },
+      {
+       "speaker": "駅員",
+       "text": "どこ行きの電車ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "東京行きの電車です。乗り換えたあとで気がついたんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "駅員",
+       "text": "どんなかばんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "白くて大きいかばんです。花の絵が描いてあって、横にポケットがついています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "駅員",
+       "text": "そうですか。少々お待ちください。……あ、今、隣のさくら駅にありますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "本当ですか。ありがとうございます。行ってみます。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 71
+  },
+  {
+   "id": "ST2",
+   "title": "駅で",
+   "items": [
+    {
+     "no": 1,
+     "track": "077",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "……あのう、すみません。",
+       "register": "polite"
+      },
+      {
+       "speaker": "女の人",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "今のアナウンス、よくわからなかったんですが、何と言ったか教えていただけませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "女の人",
+       "text": "事故で電車が止まっているそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "え？じゃ、しばらく動かないんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "女の人",
+       "text": "そうですね。時間がかかるかもしれませんね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。⋮",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "もしもし、ナタポンさん。実は今、電車が止まってしまったんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "ああ、そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ちょっと遅れますが、いいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "大丈夫ですよ。待っています。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "078",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "遅れてすみません。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "いいえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "電車が止まってしまって、困りました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "駅のアナウンスが速くて、よくわかりませんでした。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "ああ。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "079",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "それから、地下鉄の駅へ行ったら、とても混んでいました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "それは大変でしたね。どこかで少し休みましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "はい。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "080",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "遅れてすみません。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ナタポンさん、どうしたんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "すみません、寝坊してしまって……。起きたら、11時でした。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "昨日、遅かったんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "ええ。アルバイトが12時まであったんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。まだ間に合いますから、急いで映画館へ行きましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "081",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "あっ、わかば駅！……あのう、すみません。この電車はわかば駅には止まらないんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "乗客",
+       "text": "ええ。急行ですから、やまと駅まで止まりませんよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "えっ？やまと駅？どうしよう……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "乗客",
+       "text": "やまと駅で降りて、5番線から青い電車に乗ったら、わかば駅に戻れますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "えっ？すみません。もう1回言っていただけませんか。5番線の……？",
+       "register": "polite"
+      },
+      {
+       "speaker": "乗客",
+       "text": "青い電車です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "青い電車ですね。ありがとうございます。⋮",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "もしもし、西川さん？",
+       "register": "casual"
+      },
+      {
+       "speaker": "西川",
+       "text": "あ、ダニエルさん。今どこですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "やまと駅です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "えっ？やまと駅？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい、すみません。急行に乗ったら、わかば駅に止まらなかったんです。すみませんが、10分くらい待っていてもらえませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "わかりました。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "082",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "ごめん！待った？",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ううん、私も今来たから大丈夫。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "よかった。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "どうしたの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "かばんを電車に忘れて、駅に戻ったの。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ええっ!?見つかった？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "うん、隣の駅にあった。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そっか。よかったね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "うん、でも、たくさん走って、疲れちゃった。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "じゃ、喫茶店へ行って、休む？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "うん。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "track": "083",
+     "kind": "listen",
+     "textless": true,
+     "lines": []
+    }
+   ],
+   "bookPage": 75
+  }
+ ]
+}

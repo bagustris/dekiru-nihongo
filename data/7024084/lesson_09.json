@@ -1,0 +1,534 @@
+{
+ "book": "7024084",
+ "lesson": 9,
+ "title": "アルバイト先で",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "アルバイト先のルール",
+   "items": [
+    {
+     "track": "125",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 134
+    },
+    {
+     "no": 1,
+     "track": "126",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "店長",
+       "text": "パクさん。ちょっといい？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "店長",
+       "text": "来週からここで働いてもらうチンさんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "チン",
+       "text": "はじめまして。チンと申します。よろしくお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "パクです。よろしくお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店長",
+       "text": "パクさん、チンさんにここのルールをいろいろ教えてあげてください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "わかりました。まず、店へ来たときですが、ここでタイムカードを押すことになっています。忘れないでくださいね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "チン",
+       "text": "はい。わかりました。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "127",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "それからこの制服を着てください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "チン",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "他に何か質問がありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "チン",
+       "text": "髪はこれでいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、調理場では髪の毛が料理に入らないように、この帽子をかぶってください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "チン",
+       "text": "はい。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "128",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "シフトの希望は前の月の15日までに出すことになっています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "チン",
+       "text": "あのう、急に用事ができたとき、シフトを変えてもらうことができますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "3日前までに店長に言えば、アルバイトの日を変えてもらえますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "チン",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "129",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "他に何か質問がありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "チン",
+       "text": "いいえ、大丈夫です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。じゃ、何かわからないことがあれば、すぐ聞いてくださいね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "チン",
+       "text": "はい。ありがとうございます。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "130",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "じゃ、一緒に頑張りましょう。お客さんが来たら、大きい声であいさつするようにしてくださいね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "チン",
+       "text": "はい。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 0,
+     "track": "131",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "店長",
+       "text": "マルコさん、ちょっと来て。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "はい、店長。",
+       "register": "casual"
+      },
+      {
+       "speaker": "店長",
+       "text": "今日からここで働いてもらうレイさんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "レイ",
+       "text": "はじめまして。レイと申します。よろしくお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "マルコです。よろしくお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店長",
+       "text": "マルコさん、レイさんにこの店のことをいろいろ教えてあげてください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "はい。わかりました。……店に来たら、まずここでタイムカードを押して、制服に着替えてください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "レイ",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "それから、こっちへ来てください。お弁当はここに並べます。お客様に文字がよく見えるように置いてください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "レイ",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "あ、それから、夜8時になったら、お弁当に割引シールを貼ることになっています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "レイ",
+       "text": "はい。あのう、商品がなくなりそうなとき、どうしたらいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "あ、そのときはこっちに来てください。……ここから運んでください。商品を並べるとき、お客様の邪魔にならないようにしてください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "レイ",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "あそこに掃除の道具があります。雨の日はお客様が滑らないように、床をしっかり拭いてください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "レイ",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "他のことは、マニュアルがありますから、読んでおいてください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "レイ",
+       "text": "あのう、これ、持って帰ってもいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "ええ、1日だけなら、持って帰ってもいいことになっています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "レイ",
+       "text": "ありがとうございます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "他に、何かわからないことがあれば、いつでも聞いてください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "レイ",
+       "text": "はい、よろしくお願いします。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 125
+  },
+  {
+   "id": "ST2",
+   "title": "楽しいアルバイト",
+   "items": [
+    {
+     "no": 1,
+     "track": "132",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "いらっしゃいませ。何名様ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "客",
+       "text": "4人です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "すぐご案内します。こちらでお待ちください。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "133",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "あ、お皿が落ちそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "チン",
+       "text": "あっ！",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "ふう。そのお皿はこっちの棚に置きましょう。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "134",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "チン",
+       "text": "冷蔵庫からビールを出しましょうか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ロハン",
+       "text": "あ、まだ冷蔵庫に入れておいてください。あとで出しますから。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "135",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ロハン",
+       "text": "パクさん、今、お客さんが少ないから、一緒に昼ご飯食べない？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいね。食べよう。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "track": "136",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ロハン",
+       "text": "チンさんも一緒にどう？",
+       "register": "casual"
+      },
+      {
+       "speaker": "チン",
+       "text": "あ、すみません。私はこのお皿を洗ってしまいますから、お先にどうぞ。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 6,
+     "track": "137",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "チン",
+       "text": "あのう、申し訳ないんですが、もしできたら、来週の木曜日のアルバイトを代わってもらえませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "木曜日ですか。すみません、木曜日はちょっと……。家族が日本へ来ることになっているんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "チン",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "138",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "Ａ",
+       "text": "あっ、しょうゆが落ちそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "あっ！本当だ！ふう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "しょうゆ、そこにあると危ないですね。しまいましょうか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "あ、これから料理をするので、まだ出しておいてください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "わかりました。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "139",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "Ａ",
+       "text": "パクさん、そろそろ昼ご飯食べない？今、お客さん、少ないし……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "あ、ジョンさん。このお皿だけ洗っちゃうから、先に食べて。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "えっ？じゃ、手伝おうか。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "ううん、大丈夫。すぐ終わるから。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "じゃ、待ってるね。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "140",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "Ａ",
+       "text": "はあ、疲れたね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "うん、今日はお客さん、多かったね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "帰ろう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "うん。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "これから、一緒にお酒を飲みに行かない？",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "あ、ごめん。今晩、国から荷物が届くことになっているから……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ａ",
+       "text": "そっか。",
+       "register": "casual"
+      },
+      {
+       "speaker": "Ｂ",
+       "text": "また今度ね。",
+       "register": "casual"
+      }
+     ]
+    },
+    {
+     "track": "141",
+     "kind": "listen",
+     "textless": true,
+     "lines": []
+    }
+   ],
+   "bookPage": 131
+  }
+ ]
+}

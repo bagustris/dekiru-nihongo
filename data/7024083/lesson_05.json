@@ -1,0 +1,705 @@
+{
+ "book": "7024083",
+ "lesson": 5,
+ "title": "休みの日",
+ "sections": [
+  {
+   "id": "ST1",
+   "title": "週末",
+   "items": [
+    {
+     "track": "085",
+     "kind": "listen",
+     "textless": true,
+     "lines": [],
+     "bookPage": 100
+    },
+    {
+     "no": 1,
+     "track": "086",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "パクさん、日曜日、何をしましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "公園へ行きました。公園でバーベキューをしました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "087",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "アンナさんはどこかへ行きましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "はい。私は渋谷へ行きました。渋谷で映画を見ました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ、そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "088",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "マルコさんは昨日、何をしましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "私は友達とサッカーをしました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "089",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "ワンさんは何をしましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "私は友達と買い物をしました。それから、レストランで食事をしました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "へえ、そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 0,
+     "track": "090",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "山口さん、日曜日、どこかへ行きましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "はい。新宿へ行きました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "新宿で何をしましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山口",
+       "text": "友達とレストランで食事しました。それから、映画を見ました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "091",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "マルコ",
+       "text": "パクさんは日曜日、どこかへ行きましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい。渋谷へ行きました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "誰と行きましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "友達と行きました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。渋谷で何をしましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "サンサンへ行きました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "さんさん？サンサンは何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "デパートです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "へえ。何を買いましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "Tシャツと靴を買いました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "マルコさんはどこかへ行きましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "はい。友達と公園へ行きました。公園でバーベキューをしました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "092",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "ダニエルさん、日曜日、どこかへ行きましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "いいえ、どこへも行きませんでした。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "部屋を掃除しました。それから、日本語を勉強しました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。どのくらい勉強しましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "2時間くらい勉強しました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "ワンさんはどこかへ行きましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "はい。友達の家へ行きました。友達と料理を作りました。それから、テレビを見ました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 87
+  },
+  {
+   "id": "ST2",
+   "title": "休みの後で",
+   "items": [
+    {
+     "no": 1,
+     "track": "093",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "ナタポンさん、日曜日、どこかへ行きましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "はい、友達と名古屋へ行きました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "そうですか。楽しかったですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "はい、とても楽しかったです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "よかったですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "094",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "名古屋で何をしましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "お城を見ました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "どうでしたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "とてもきれいでした。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "095",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "ダニエルさんは日曜日、どこかへ行きましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "いいえ、私は仕事でした。夜9時まで働きました。忙しかったです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "へえ、そうですか。大変でしたね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "096",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "あ、マリヤムさん。マリヤムさんは日曜日、何をしましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "渋谷のデパートへ行きました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "へえ。何を買いましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "何も買いませんでした。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "どうして買いませんでしたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "高かったですから。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "ああ、そうですか。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "097",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "マルコさん、週末、何をしましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "友達の家へ行きました。友達の誕生日パーティーでした。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "パーティー！いいですね。どうでしたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "とてもにぎやかでした。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "いろいろな国の料理を食べました。料理はおいしかったです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "098",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "あ、マリヤムさん。おはよう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "あ、パクさん。おはよう。あっ、日曜日、買い物に行きましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいえ、行きませんでした。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "えっ、どうしてですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "雨でしたから。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "うちで勉強しました。それから、映画を見ました。あまりおもしろくなかったです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "099",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "アンナさん、日曜日、何をしましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "山に登りました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "へえ、どうでしたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "とても楽しかったです。景色がきれいでした。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "それから、温泉に入りました。温泉は少し熱かったですが、気持ちがよかったです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですか。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 93
+  },
+  {
+   "id": "ST3",
+   "title": "今度の休みに",
+   "items": [
+    {
+     "no": 1,
+     "track": "100",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "パクさん、今度の休みに何をしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "新宿へ行きます。私は新しい靴がほしいですから。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "101",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "ダニエルさんは旅行が好きですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ダニエル",
+       "text": "はい、好きです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "track": "102",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ダニエル",
+       "text": "今度の休みに大阪へ行きます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "大阪ですか。いいですね。私も大阪へ行きたいです。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "track": "103",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "マリヤムさんは今度の休みにどこかへ行きますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マリヤム",
+       "text": "はい、私は渋谷へ映画を見に行きます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "いいですね。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 1,
+     "track": "104",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "アンナさん、今度の休みに何をしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "私は自転車がほしいですから、ニコニコショッピングビルへ行きます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。私は先週、自転車を買いました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ。どこで買いましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ハッピースーパーで買いました。15,000円でした。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですか。じゃ、私もハッピースーパーで買います。",
+       "register": "polite"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "track": "105",
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "マルコさんは今度の休みに何をしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "私は今度の休みに友達と長野へ行きます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "長野？長野で何をしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "長野にきれいな山がありますから、山に登りに行きます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ。いいですね。私も登りたいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "パクさんは山が好きですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい、好きです。去年の夏、国で家族と山に登りました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "マルコさんは富士山に登りましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "いいえ。今年の夏、登りたいです。",
+       "register": "polite"
+      }
+     ]
+    }
+   ],
+   "bookPage": 97
+  }
+ ]
+}

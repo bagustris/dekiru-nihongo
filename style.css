@@ -1,0 +1,407 @@
+/* Shared design system for the jp-pwa-app family.
+   Only --accent / --accent-dark (and the matching <meta name="theme-color">
+   / manifest.json colors) should differ per app — everything else here is
+   copied verbatim so every app in the family looks and behaves the same. */
+
+:root {
+  --bg: #faf7f2;
+  --fg: #2b2b2b;
+  --accent: #3b5bdb;       /* e.g. #c0392b */
+  --accent-dark: #2f49b0;   /* e.g. #962d22 */
+  /* Accent used as foreground text/glyph color (prompt, readings, links,
+     active-state labels) rather than as a background or border — its own
+     token because --accent needs a lighter dark-mode override for text
+     contrast that would look wrong applied to --accent's background/border
+     uses, where white text already sits on top of it at a safe contrast. */
+  --accent-ink: var(--accent);
+  --muted: #6b6357;
+  --card-bg: #ffffff;
+  --border: #e0d8cc;
+  --correct: #2e7d32;
+  --incorrect: #c0392b;
+  --radius: 12px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1a18;
+    --fg: #f0ece4;
+    --card-bg: #2a2622;
+    --border: #443d34;
+    /* Lightened for the dark background — the light-mode values fall under
+       WCAG AA as foreground text there; these clear 5.5:1+ against both
+       --bg and --card-bg. Pick app-specific dark-mode accent-ink here. */
+    --accent-ink: #9db1ff; /* e.g. #e86a5c */
+    --muted: #a89e90;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans JP", system-ui, -apple-system, sans-serif;
+  min-height: 100%;
+}
+
+.app-header {
+  position: relative;
+  max-width: 480px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 1.2rem 1rem 0.6rem;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.4rem;
+  letter-spacing: 0.05em;
+}
+
+/* The h1's text is a real <button> (see index.html) so tapping the title
+   goes home — buttons don't inherit heading typography by default, so this
+   explicitly matches it, then layers on the same hover/focus affordance
+   .icon-btn uses elsewhere in the header. */
+.app-title-btn {
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+}
+
+.app-title-btn:hover,
+.app-title-btn:focus-visible {
+  color: var(--accent-ink);
+}
+
+.app-title-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  color: var(--fg);
+  cursor: pointer;
+  padding: 0.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-btn:hover, .icon-btn:focus-visible {
+  color: var(--accent-ink);
+}
+
+.icon-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.settings-btn {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.8rem;
+}
+
+.hamburger-icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 1.3rem;
+  height: 0.9rem;
+}
+
+.hamburger-icon span {
+  display: block;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+}
+
+/* --- Settings dialog --- */
+
+.settings-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  z-index: 100;
+}
+
+.settings-overlay.hidden { display: none; }
+
+.settings-panel {
+  width: 100%;
+  max-width: 360px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.2rem 1.2rem;
+}
+
+.settings-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.4rem;
+}
+
+.settings-header h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.settings-header h2 span {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: normal;
+  color: var(--muted);
+  margin-top: 0.1rem;
+}
+
+.settings-header .icon-btn {
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.settings-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.settings-row:last-child { border-bottom: none; }
+
+.settings-row-column {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.5rem;
+}
+
+.settings-row-label {
+  font-size: 0.9rem;
+}
+
+.settings-row-label span {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: normal;
+  color: var(--muted);
+  margin-top: 0.1rem;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+  width: 2.6rem;
+  height: 1.5rem;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.switch-slider {
+  position: absolute;
+  inset: 0;
+  background: var(--border);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.switch-slider::before {
+  content: '';
+  position: absolute;
+  width: 1.1rem;
+  height: 1.1rem;
+  left: 0.2rem;
+  top: 0.2rem;
+  background: #fff;
+  border-radius: 50%;
+  transition: transform 0.15s ease;
+}
+
+.switch input:checked + .switch-slider { background: var(--accent); }
+.switch input:checked + .switch-slider::before { transform: translateX(1.1rem); }
+
+.switch input:focus-visible + .switch-slider {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.switch input:disabled + .switch-slider {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.settings-row:has(.switch input:disabled) .settings-row-label {
+  opacity: 0.6;
+}
+
+.settings-segmented {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.segmented-btn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.1rem;
+  padding: 0.5rem 0.3rem;
+  font-size: 0.9rem;
+  font-weight: bold;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--fg);
+  cursor: pointer;
+}
+
+.segmented-btn span {
+  font-size: 0.6rem;
+  font-weight: normal;
+  color: var(--muted);
+}
+
+.segmented-btn:hover, .segmented-btn:focus-visible {
+  border-color: var(--accent);
+}
+
+.segmented-btn.active {
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.settings-install-btn {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  align-self: flex-start;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.9rem;
+  font-weight: bold;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--accent-ink);
+  cursor: pointer;
+}
+
+.settings-install-btn span {
+  font-size: 0.7rem;
+  font-weight: normal;
+  color: var(--muted);
+}
+
+.settings-install-btn:hover, .settings-install-btn:focus-visible {
+  border-color: var(--accent);
+}
+
+.settings-install-btn.hidden { display: none; }
+
+.settings-install-hint {
+  margin: 0;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.settings-install-hint.hidden { display: none; }
+
+/* About section in Settings */
+.about-app {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: bold;
+}
+
+.about-version {
+  margin-left: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: normal;
+  color: var(--muted);
+}
+
+.about-link {
+  align-self: flex-start;
+  margin-top: 0.3rem;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: var(--accent-ink);
+  text-decoration: none;
+}
+
+.about-link span {
+  display: block;
+  margin-top: 0.1rem;
+  font-size: 0.7rem;
+  font-weight: normal;
+  color: var(--muted);
+}
+
+.about-link:hover,
+.about-link:focus-visible {
+  text-decoration: underline;
+}
+
+#app {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 0.5rem 1rem 3rem;
+}
+
+.screen.hidden { display: none; }
+
+/* --- App-specific screens/components go below this line --- */
+
+/* ---- Dekiru Nihongo reader ---- */
+.app-main { max-width: 760px; margin: 0 auto; padding: 1rem 1rem 6rem; }
+.muted { color: var(--muted); }
+.error { color: #c0392b; }
+.sub { margin-left: .6rem; font-size: .75em; font-weight: 400; color: var(--muted); }
+.card { background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem; margin: 1rem 0; }
+.card h2, .card h3 { margin: 0 0 .6rem; font-size: 1.05rem; }
+.lesson-list { margin: 0; padding: 0; list-style: none; display: grid; gap: .25rem; }
+.lesson-list a { display: flex; justify-content: space-between; padding: .45rem .6rem; border-radius: 6px; text-decoration: none; color: var(--fg); }
+.lesson-list a:hover, .lesson-list a:focus-visible { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.count { color: var(--muted); font-size: .85em; }
+.lesson-title { margin: .5rem 0; }
+.notice { font-size: .8rem; color: var(--muted); border-left: 3px solid var(--accent); padding-left: .6rem; }
+.item { border: 1px solid var(--border); border-radius: 8px; padding: .6rem .8rem; margin: .6rem 0; cursor: pointer; }
+.item:hover { border-color: var(--accent); }
+.item.active { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.item-head { display: flex; gap: .5rem; align-items: center; color: var(--muted); font-size: .8rem; margin-bottom: .3rem; }
+.item .play { color: var(--accent); }
+.line { margin: .35rem 0; line-height: 1.7; }
+.speaker { display: inline-block; min-width: 4.5em; margin-right: .4rem; color: var(--muted); font-size: .85em; }
+.speaker::after { content: '：'; }
+.hide-speaker .speaker { display: none; }
+.badge { margin-left: .4rem; font-size: .65rem; padding: 0 .35rem; border: 1px solid var(--border); border-radius: 4px; color: var(--muted); }
+.variant { display: none; margin: .1rem 0 .1rem 1.2rem; font-size: .92em; color: var(--muted); }
+.show-alt .variant-alt, .show-kansai .variant-kansai { display: block; }
+.tag { display: inline-block; margin-right: .5rem; font-size: .68rem; padding: 0 .35rem; border-radius: 4px; background: color-mix(in srgb, var(--accent) 15%, transparent); color: var(--accent-ink, var(--accent)); }
+.lesson-nav { display: flex; justify-content: space-between; margin: 1.5rem 0; }
+.player-bar { position: fixed; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: .5rem; padding: .5rem 1rem; background: var(--card-bg); border-top: 1px solid var(--border); }
+.player-bar.hidden { display: none; }
+.player-label { flex: 1; font-size: .85rem; }
