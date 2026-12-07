@@ -9,6 +9,12 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [0.1.3]
+
+### Changed
+- Settings (three-bar) button moved to the top-left.
+- Responsive layout: content now uses the full width on PC (multi-column lesson sections and book list), single column on mobile.
+
 ## [0.1.2]
 
 ### Fixed

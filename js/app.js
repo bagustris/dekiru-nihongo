@@ -82,11 +82,11 @@ async function renderHome(seq) {
   if (seq !== renderSeq) return;
   el.app.replaceChildren(
     h('p', { class: 'intro' }, '台本をタップすると音声が流れます。Tap a script to hear its audio.'),
-    ...books.map((b) => h('section', { class: 'card' },
+    h('div', { class: 'book-grid' }, books.map((b) => h('section', { class: 'card' },
       h('h2', {}, b.title, h('span', { class: 'sub' }, b.en)),
       h('ol', { class: 'lesson-list' }, b.lessons.map((l) =>
         h('li', {}, h('a', { href: `#/b/${b.id}/${l.lesson}` },
-          `第${l.lesson}課 ${l.title}`, h('span', { class: 'count' }, `${l.tracks}`))))))),
+          `第${l.lesson}課 ${l.title}`, h('span', { class: 'count' }, `${l.tracks}`)))))))),
   );
 }
 
@@ -142,7 +142,7 @@ async function renderLesson(book, n, seq) {
     h('p', {}, h('a', { href: '#/' }, '← ' + meta.title)),
     h('h2', { class: 'lesson-title' }, `第${les.lesson}課 ${les.title}`),
     h('p', { class: 'notice' }, '丁寧さの違い・関西弁は AI が作成した学習用の例で、正確とは限りません。Register and Kansai-ben variants are AI-generated study aids.'),
-    ...sections,
+    h('div', { class: 'section-grid' }, sections),
     h('nav', { class: 'lesson-nav' }, prev, next));
   window.scrollTo(0, 0);
 }

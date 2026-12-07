@@ -109,7 +109,7 @@ html, body {
 .settings-btn {
   position: absolute;
   top: 0.7rem;
-  right: 0.8rem;
+  left: 0.8rem;   /* hamburger sits at the top-left */
 }
 
 .hamburger-icon {
@@ -376,7 +376,14 @@ html, body {
 /* --- App-specific screens/components go below this line --- */
 
 /* ---- Dekiru Nihongo reader ---- */
-.app-main { max-width: 760px; margin: 0 auto; padding: 1rem 1rem 6rem; }
+.app-main { width: 100%; max-width: 1400px; margin: 0 auto; padding: 1rem clamp(1rem, 3vw, 2.5rem) 6rem; }
+.app-header { max-width: 1400px; }
+.book-grid, .section-grid { display: grid; gap: 1rem; align-items: start; }
+.book-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+.section-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); }
+.book-grid > .card, .section-grid > .card { margin: 0; }
+.lesson-title, .notice, .intro { max-width: 70ch; }
+@media (min-width: 1100px) { .item .jp { font-size: 1.05rem; } }
 .muted { color: var(--muted); }
 .error { color: #c0392b; }
 .sub { margin-left: .6rem; font-size: .75em; font-weight: 400; color: var(--muted); }
