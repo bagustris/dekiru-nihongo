@@ -8,6 +8,17 @@ const Player = (() => {
   let autoNext = false;
   let rate = 1;
   const listeners = [];
+  const tickers = [];
+  let raf = 0;
+
+  // currentTime at display rate while playing ('timeupdate' is only ~4 Hz: too coarse for words).
+  function loop() {
+    raf = 0;
+    if (audio.paused || audio.ended) return;
+    tickers.forEach((fn) => fn(audio.currentTime));
+    raf = requestAnimationFrame(loop);
+  }
+  function startLoop() { if (!raf) raf = requestAnimationFrame(loop); }
 
   function emit() { listeners.forEach((fn) => fn(state())); }
   function state() {
@@ -36,7 +47,8 @@ const Player = (() => {
     if (autoNext && index + 1 < queue.length) playIndex(index + 1);
     else emit();
   });
-  audio.addEventListener('play', emit);
+  audio.addEventListener('play', () => { emit(); startLoop(); });
+  audio.addEventListener('seeked', () => tickers.forEach((fn) => fn(audio.currentTime)));
   audio.addEventListener('pause', emit);
   audio.addEventListener('error', emit);
 
@@ -47,6 +59,7 @@ const Player = (() => {
     setAutoNext: (v) => { autoNext = !!v; },
     setRate: (r) => { rate = r; audio.playbackRate = r; },
     onChange: (fn) => listeners.push(fn),
+    onTick: (fn) => tickers.push(fn),
     state,
   };
 })();

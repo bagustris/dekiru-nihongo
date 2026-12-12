@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Re-encode raw/<book>_audioNN/**/*.mp3 -> audio/<book>/<track>.mp3 (mono, 64 kbps).
+# Re-encode raw/<book>_audioNN/**/*.mp3 -> audio/<book>/<track>.mp3 (mono, 16 kHz, 64 kbps).
 # Strips the "_v2" suffix. Aborts on filename collisions.
 set -euo pipefail
 declare -A seen
@@ -12,7 +12,7 @@ for book in 7024083 7024084 7024085; do
     if [ -n "${seen[$out]:-}" ]; then echo "collision: $f and ${seen[$out]} -> $out" >&2; exit 1; fi
     seen[$out]=$f
     [ -e "$out" ] && continue
-    ffmpeg -nostdin -loglevel error -i "$f" -ac 1 -b:a 64k -map_metadata -1 "$out"
+    ffmpeg -nostdin -loglevel error -i "$f" -ar 16000 -ac 1 -b:a 64k -map_metadata -1 "$out"
   done < <(find raw/${book}_audio0*/ -name '*.mp3' | sort)
   echo "$book: $(ls audio/$book | wc -l) files"
 done

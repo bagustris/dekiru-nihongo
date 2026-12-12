@@ -9,6 +9,20 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [0.2.1]
+
+### Added
+- Particles (助詞: は・が・を・に・で・も・か・ね…) are coloured, bold and dotted-underlined in the scripts. Toggle in Settings (助詞の色, on by default). The verb te-form (行って, 読んで) is not treated as a particle. `tools/tag_particles.py` marks them (UniDic POS) and `build_data.py` merges them as `p`.
+
+## [0.2.0]
+
+### Changed
+- Served audio re-encoded to 16 kHz mono (64 kbps); `tools/encode_audio.sh` now emits 16 kHz.
+
+### Added
+- Word highlighting: the word being spoken is highlighted in the script while a track plays, driven by word-level forced alignment (sherox CTC + a Japanese hiragana wav2vec2 model). Tracks without a script (or unaligned words) simply show no highlight.
+- Tools: `resample_16k.sh` (16 kHz mono WAVs for alignment), `fetch_align_model.sh`, `align_words.py` (writes `data/align/`); `build_data.py` merges timings into lessons as `w`.
+
 ## [0.1.5]
 
 ### Fixed
