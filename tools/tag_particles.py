@@ -4,7 +4,7 @@
 Writes data/particles/<book>/lesson_NN.json = {track: [[[c0, c1], ...] per line]}, character
 offsets into the line's `text`. build_data.py merges it into data/lessons/ as `p` on each line.
 Uses the MeCab/UniDic POS tag (pos1 == 助詞): case, binding, adverbial, conjunctive and
-sentence-final particles. (です/ます are 助動詞 and are not marked.) Run with .venv/bin/python.
+sentence-final particles. Not marked: です/ます (助動詞) and the verb te-form て/で. Run with .venv/bin/python.
 """
 import json
 from pathlib import Path
@@ -13,6 +13,9 @@ import fugashi
 
 ROOT = Path(__file__).resolve().parent.parent
 tagger = fugashi.Tagger()
+# UniDic tags the te-form ending (行って, 読んで, はじめまして) as a conjunctive particle; it is part of
+# the verb, not a particle to learn, so it is not marked. から/が/けど/し/と/ば/ながら remain marked.
+VERB_FORM = {"て", "で", "ちゃ", "じゃ"}
 
 
 def particles(text):
@@ -22,7 +25,7 @@ def particles(text):
         if i < 0:
             continue
         pos = i + len(t.surface)
-        if t.feature.pos1 == "助詞":
+        if t.feature.pos1 == "助詞" and not (t.feature.pos2 == "接続助詞" and t.surface in VERB_FORM):
             out.append([i, pos])
     return out
 

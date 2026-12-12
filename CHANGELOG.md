@@ -12,7 +12,7 @@ source of truth for the app version.
 ## [0.2.1]
 
 ### Added
-- Particles (助詞: は・が・を・に・で・も・か・ね…) are coloured, bold and dotted-underlined in the scripts. Toggle in Settings (助詞の色, on by default). `tools/tag_particles.py` marks them (UniDic POS) and `build_data.py` merges them as `p`.
+- Particles (助詞: は・が・を・に・で・も・か・ね…) are coloured, bold and dotted-underlined in the scripts. Toggle in Settings (助詞の色, on by default). The verb te-form (行って, 読んで) is not treated as a particle. `tools/tag_particles.py` marks them (UniDic POS) and `build_data.py` merges them as `p`.
 
 ## [0.2.0]
 
