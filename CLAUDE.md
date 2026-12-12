@@ -20,6 +20,9 @@ python3 tools/parse_script.py 7024083   # raw/<book>_Script_Answer.pdf -> data/<
 python3 tools/check_data.py          # tracks <-> mp3 coverage gate (must be clean)
 tools/encode_audio.sh                # raw mp3 -> audio/<book>/<track>.mp3 (mono 64k)
 .venv/bin/python tools/transcribe.py # Whisper for text-less tracks -> data/asr/
+tools/resample_16k.sh                # audio/ mp3 -> work/16k/ wav (alignment input, git-ignored)
+tools/fetch_align_model.sh           # Japanese hiragana CTC (ONNX, 317 MB) -> work/models/ja-hiragana/
+.venv/bin/python tools/align_words.py   # sherox forced alignment -> data/align/<book>/<track>.json
 python3 tools/build_data.py          # merge -> data/lessons/<book>/ + data/books.json
 ```
 
@@ -28,6 +31,11 @@ python3 tools/build_data.py          # merge -> data/lessons/<book>/ + data/book
 `raw/` (git-ignored: original zips/PDFs/mp3) → `parse_script.py` → `data/<book>/lesson_NN.json`
 (source of truth for text) → variants in `data/variants/<book>/` (`{track: [{alt,kansai}]}`, one entry
 per line, same order) and `data/asr/` → `build_data.py` → `data/lessons/` (what the app loads).
+Word timings: `align_words.py` tokenizes each script line (fugashi, particles glued to the previous word),
+converts to hiragana and aligns with `../sherox` (`sherox.alignment` CTC backend; needs `audiokit` and `rich`
+in `.venv`). Output `[charStart, charEnd, start, end]` per word; `build_data.py` adds it as `w` on each line and
+`app.js` wraps those ranges in `.w` spans, highlighted by `Player.onTick` (rAF). Served audio is 16 kHz mono
+(`encode_audio.sh`), so alignment times match playback. Re-run align after changing script text.
 Never hand-edit `data/lessons/`; edit the inputs and rebuild.
 
 Audio is per **track**, not per line (a track holds several speakers). `聞いてみよう`/`話読聞書`

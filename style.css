@@ -366,9 +366,10 @@ html, body {
 }
 
 #app {
-  max-width: 480px;
+  width: 100%;
+  max-width: 1400px;
   margin: 0 auto;
-  padding: 0.5rem 1rem 3rem;
+  padding: 1rem clamp(1rem, 3vw, 2.5rem) 6rem;
 }
 
 .screen.hidden { display: none; }
@@ -376,7 +377,6 @@ html, body {
 /* --- App-specific screens/components go below this line --- */
 
 /* ---- Dekiru Nihongo reader ---- */
-.app-main { width: 100%; max-width: 1400px; margin: 0 auto; padding: 1rem clamp(1rem, 3vw, 2.5rem) 6rem; }
 .app-header { max-width: 1400px; }
 .book-grid, .section-grid { display: grid; gap: 1rem; align-items: start; }
 .book-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
@@ -414,3 +414,9 @@ html, body {
 .player-bar { position: fixed; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: .5rem; padding: .5rem 1rem; background: var(--card-bg); border-top: 1px solid var(--border); }
 .player-bar.hidden { display: none; }
 .player-label { flex: 1; font-size: .85rem; }
+
+/* Player controls expose disabled end states instead of looking actionable. */
+.player-bar .icon-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}

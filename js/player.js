@@ -22,7 +22,7 @@ const Player = (() => {
 
   function emit() { listeners.forEach((fn) => fn(state())); }
   function state() {
-    return { index, item: queue[index] || null, playing: !audio.paused && !audio.ended };
+    return { index, queueLength: queue.length, item: queue[index] || null, playing: !audio.paused && !audio.ended };
   }
 
   function setQueue(items) { stop(); queue = items; index = -1; }

@@ -11,9 +11,29 @@ source of truth for the app version.
 
 ## [0.2.0]
 
+### Changed
+- Served audio re-encoded to 16 kHz mono (64 kbps); `tools/encode_audio.sh` now emits 16 kHz.
+
 ### Added
 - Word highlighting: the word being spoken is highlighted in the script while a track plays, driven by word-level forced alignment (sherox CTC + a Japanese hiragana wav2vec2 model). Tracks without a script (or unaligned words) simply show no highlight.
 - Tools: `resample_16k.sh` (16 kHz mono WAVs for alignment), `fetch_align_model.sh`, `align_words.py` (writes `data/align/`); `build_data.py` merges timings into lessons as `w`.
+
+## [0.1.5]
+
+### Fixed
+- Active track's `aria-pressed` and accessible name (Play/Pause) now follow actual playback state.
+- `tools/transcribe.py`: validates track IDs and keeps paths inside the repo, writes drafts atomically, lists tracks from both `audio/7024085` and `raw/`, preserves `_vN` suffixes, and continues past per-track failures.
+
+## [0.1.4]
+
+### Fixed
+- Desktop layout now actually expands beyond 480px; the higher-specificity `#app` rule had overridden the responsive v0.1.3 layout.
+- Clicking the currently active track now pauses/resumes it instead of restarting from the beginning.
+- Previous/next player controls expose disabled states at the ends of a lesson, and active track state is reflected with `aria-pressed`.
+
+### Changed
+- `tools/transcribe.py` now works from a fresh clone by preferring committed `audio/` MP3s and falling back to `raw/`.
+- The transcription tool can list pending work, filter by book/track, choose Whisper device/compute settings, and discover 中級 tracks from committed audio.
 
 ## [0.1.3]
 

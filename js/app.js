@@ -144,11 +144,15 @@ async function renderLesson(book, n, seq) {
       const idx = queue.length;
       const words = [];
       const card = h('article', { class: 'item', 'data-i': idx, tabindex: '0', role: 'button',
-        'aria-label': `Play track ${it.track}` },
+        'aria-label': `Play track ${it.track}`, 'aria-pressed': 'false' },
         h('div', { class: 'item-head' }, h('span', { class: 'play' }, '▶'), h('span', { class: 'track' }, it.track)),
         it.lines.length ? it.lines.map((ln) => lineEl(ln, words))
           : h('p', { class: 'muted' }, it.bookPage ? `スクリプトは本冊 p.${it.bookPage} を見てください。See the book, p.${it.bookPage} (no script text here).` : 'スクリプトなし No script text available (audio only).'));
-      const act = () => Player.playIndex(idx);
+      const act = () => {
+        const state = Player.state();
+        if (state.index === idx) Player.toggle();
+        else Player.playIndex(idx);
+      };
       card.addEventListener('click', act);
       card.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); act(); } });
       queue.push({ audio: it.audio, label: `${les.lesson}課 ${sec.id} · ${it.track}`, el: card, words });
@@ -175,11 +179,23 @@ window.addEventListener('hashchange', route);
 
 // --- player bar + active highlight ---
 Player.onChange((s) => {
-  document.querySelectorAll('.item.active').forEach((n) => n.classList.remove('active'));
+  document.querySelectorAll('.item').forEach((n) => {
+    n.classList.remove('active');
+    n.setAttribute('aria-pressed', 'false');
+    n.setAttribute('aria-label', `Play track ${n.querySelector('.track')?.textContent || ''}`);
+    const icon = n.querySelector('.play');
+    if (icon) icon.textContent = '▶';
+  });
   const visible = s.item && s.index >= 0;
   el.playerBar.classList.toggle('hidden', !visible);
+  el.playerPrev.disabled = !visible || s.index <= 0;
+  el.playerNext.disabled = !visible || s.index >= s.queueLength - 1;
   if (!visible) return;
   s.item.el.classList.add('active');
+  s.item.el.setAttribute('aria-pressed', s.playing ? 'true' : 'false');
+  s.item.el.setAttribute('aria-label', `${s.playing ? 'Pause' : 'Play'} track ${s.item.el.querySelector('.track')?.textContent || ''}`);
+  const icon = s.item.el.querySelector('.play');
+  if (icon) icon.textContent = s.playing ? '⏸' : '▶';
   s.item.el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   el.playerLabel.textContent = s.item.label;
   el.playerToggle.textContent = s.playing ? '⏸' : '▶';
