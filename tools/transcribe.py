@@ -18,10 +18,24 @@ labels; build_data.py turns segments into unlabeled lines (asr: true).
 import argparse
 import glob
 import json
+import os
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+TRACK_RE = re.compile(r"[A-Za-z0-9]+(?:_v\d+)?")
+
+
+def valid_track(track):
+    return isinstance(track, str) and TRACK_RE.fullmatch(track) is not None
+
+
+def inside(path, base):
+    try:
+        Path(path).resolve().relative_to(base.resolve())
+        return True
+    except ValueError:
+        return False
 DEFAULT_MODEL = "deepdml/faster-whisper-large-v3-turbo-ct2"
 
 
@@ -32,17 +46,20 @@ def parsed_textless_tracks(book):
         for section in lesson["sections"]:
             for item in section["items"]:
                 if item.get("textless"):
+                    if not valid_track(item.get("track")):
+                        print(f"skipping invalid track id {item.get('track')!r} in {f.name}")
+                        continue
                     yield item["track"]
 
 
 def intermediate_tracks():
-    audio_dir = ROOT / "audio" / "7024085"
-    if audio_dir.exists():
-        for p in sorted(audio_dir.glob("*.mp3")):
-            yield re.sub(r"_v\d+$", "", p.stem)
-        return
-    for p in sorted(glob.glob(str(ROOT / "raw/7024085_audio0*/**/*.mp3"), recursive=True)):
-        yield re.sub(r"_v\d+$", "", Path(p).stem)
+    seen = set()
+    paths = list((ROOT / "audio" / "7024085").glob("*.mp3"))
+    paths += [Path(p) for p in glob.glob(str(ROOT / "raw/7024085_audio0*/**/*.mp3"), recursive=True)]
+    for p in sorted(paths, key=lambda q: q.stem):
+        if p.stem not in seen and valid_track(p.stem):
+            seen.add(p.stem)
+            yield p.stem
 
 
 def wanted(books=None, tracks=None):
@@ -66,8 +83,10 @@ def wanted(books=None, tracks=None):
 
 
 def source(book, track):
+    if not valid_track(track):
+        return None
     encoded = ROOT / "audio" / book / f"{track}.mp3"
-    if encoded.exists():
+    if encoded.exists() and inside(encoded, ROOT / "audio"):
         return encoded
     for p in glob.glob(str(ROOT / f"raw/{book}_audio0*/**/{track}*.mp3"), recursive=True):
         if re.fullmatch(rf"{re.escape(track)}(_v\d+)?", Path(p).stem):
@@ -95,6 +114,8 @@ def main():
     pending = []
     for book, track in jobs:
         out = ROOT / "data" / "asr" / book / f"{track}.json"
+        if not inside(out, ROOT / "data" / "asr"):
+            continue
         src = source(book, track)
         status = "done" if out.exists() and not args.force else ("ready" if src else "no-source")
         if args.list:
@@ -116,20 +137,30 @@ def main():
 
     model = WhisperModel(args.model, device=args.device, compute_type=args.compute_type,
                          cpu_threads=args.cpu_threads)
+    failed = []
     for book, track, src, out in pending:
-        segs, _ = model.transcribe(
-            str(src), language="ja", beam_size=5, vad_filter=True,
-            condition_on_previous_text=False,
-        )
-        data = {
-            "segments": [
-                {"start": round(s.start, 2), "end": round(s.end, 2), "text": s.text.strip()}
-                for s in segs if s.text.strip()
-            ]
-        }
-        out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        try:
+            segs, _ = model.transcribe(
+                str(src), language="ja", beam_size=5, vad_filter=True,
+                condition_on_previous_text=False,
+            )
+            data = {
+                "segments": [
+                    {"start": round(s.start, 2), "end": round(s.end, 2), "text": s.text.strip()}
+                    for s in segs if s.text.strip()
+                ]
+            }
+            out.parent.mkdir(parents=True, exist_ok=True)
+            tmp = out.with_name(out.name + ".tmp")
+            tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            os.replace(tmp, out)
+        except Exception as exc:  # keep going; report at the end
+            failed.append((book, track))
+            print(book, track, f"FAILED: {exc}", flush=True)
+            continue
         print(book, track, len(data["segments"]), flush=True)
+    if failed:
+        raise SystemExit(f"{len(failed)} track(s) failed: " + ", ".join(f"{b}/{t}" for b, t in failed))
 
 
 if __name__ == "__main__":

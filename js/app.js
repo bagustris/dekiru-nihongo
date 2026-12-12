@@ -163,6 +163,7 @@ Player.onChange((s) => {
   document.querySelectorAll('.item').forEach((n) => {
     n.classList.remove('active');
     n.setAttribute('aria-pressed', 'false');
+    n.setAttribute('aria-label', `Play track ${n.querySelector('.track')?.textContent || ''}`);
     const icon = n.querySelector('.play');
     if (icon) icon.textContent = '▶';
   });
@@ -172,7 +173,8 @@ Player.onChange((s) => {
   el.playerNext.disabled = !visible || s.index >= s.queueLength - 1;
   if (!visible) return;
   s.item.el.classList.add('active');
-  s.item.el.setAttribute('aria-pressed', 'true');
+  s.item.el.setAttribute('aria-pressed', s.playing ? 'true' : 'false');
+  s.item.el.setAttribute('aria-label', `${s.playing ? 'Pause' : 'Play'} track ${s.item.el.querySelector('.track')?.textContent || ''}`);
   const icon = s.item.el.querySelector('.play');
   if (icon) icon.textContent = s.playing ? '⏸' : '▶';
   s.item.el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });

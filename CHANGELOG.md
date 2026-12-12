@@ -9,6 +9,12 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [0.1.5]
+
+### Fixed
+- Active track's `aria-pressed` and accessible name (Play/Pause) now follow actual playback state.
+- `tools/transcribe.py`: validates track IDs and keeps paths inside the repo, writes drafts atomically, lists tracks from both `audio/7024085` and `raw/`, preserves `_vN` suffixes, and continues past per-track failures.
+
 ## [0.1.4]
 
 ### Fixed
