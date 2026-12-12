@@ -22,8 +22,22 @@ Kansai-ben in particular is stylised, not authoritative.
 
 ## TODO
 
-- Add the 中級 script and the missing transcripts (`tools/transcribe.py` can generate Whisper drafts).
+- Generate/review the missing transcripts (`python3 tools/transcribe.py --list` shows the queue; Whisper drafts can be generated from the committed MP3s).
+- Add a lesson/section map or official script source for 中級 so its 87 audio tracks and ASR drafts can be surfaced in the reader.
 - Native-speaker review of the Kansai-ben variants.
+
+## Fill missing transcripts
+
+```bash
+python3 tools/transcribe.py --list                    # see pending tracks without loading Whisper
+python3 tools/transcribe.py --book 7024084           # transcribe one book
+python3 tools/transcribe.py --book 7024083 --track 023
+python3 tools/transcribe.py --device cuda --compute-type float16
+python3 tools/build_data.py                           # merge ASR drafts into lesson JSON
+```
+
+The tool prefers the committed `audio/` files, so `raw/` is no longer required for ASR.
+ASR output is an unlabeled draft and should be reviewed against the audio/book before being treated as authoritative.
 
 ## Run locally
 
