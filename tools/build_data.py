@@ -4,6 +4,7 @@
 data/<book>/lesson_NN.json          parsed script (tools/parse_script.py)
 data/variants/<book>/lesson_NN.json {track: [{alt,kansai}, ...]} (one entry per line)
 data/asr/<book>/<track>.json        whisper segments (tools/transcribe.py)
+data/align/<book>/<track>.json      word timings (tools/align_words.py) -> `w` on each line
   -> data/lessons/<book>/lesson_NN.json   (what the app fetches)
   -> data/books.json
 """
@@ -49,6 +50,12 @@ def build_book(book):
                     if asr:
                         it["lines"] = [{"speaker": "", "text": s["text"], "register": register(s["text"]), "asr": True}
                                        for s in asr["segments"] if s["text"].strip()]
+                al = load(D / "align" / book / f"{it['track']}.json")
+                if al and not it.get("textless") and len(al["lines"]) == len(it["lines"]):
+                    for ln, ws in zip(it["lines"], al["lines"]):
+                        # [charStart, charEnd, startSec, endSec]; null times = unaligned word
+                        ln["w"] = [[c0, c1, None if a is None else round(a, 2), None if b is None else round(b, 2)]
+                                   for c0, c1, a, b in ws]
                 v = var.get(it["track"], [])
                 for i, ln in enumerate(it["lines"]):
                     if i < len(v):
