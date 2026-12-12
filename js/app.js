@@ -94,11 +94,29 @@ function variantBlock(kind, label, text) {
   return h('div', { class: `variant variant-${kind}` }, h('span', { class: 'tag' }, label), text);
 }
 
-function lineEl(ln) {
+// Original text split into word spans using the forced-alignment offsets (ln.w).
+// Each span is pushed to `words` with its time range; text is only ever a text node.
+function jpEl(ln, words) {
+  if (!ln.w || !ln.w.length) return h('span', { class: 'jp' }, ln.text);
+  const kids = [];
+  let pos = 0;
+  for (const [c0, c1, s, e] of ln.w) {
+    if (c0 < pos || c1 > ln.text.length) continue;
+    if (c0 > pos) kids.push(ln.text.slice(pos, c0));
+    const span = h('span', { class: 'w' }, ln.text.slice(c0, c1));
+    kids.push(span);
+    if (s != null && e != null) words.push({ el: span, s, e });
+    pos = c1;
+  }
+  if (pos < ln.text.length) kids.push(ln.text.slice(pos));
+  return h('span', { class: 'jp' }, kids);
+}
+
+function lineEl(ln, words) {
   const polite = ln.register === 'polite';
   return h('div', { class: 'line' },
     ln.speaker && h('span', { class: 'speaker' }, ln.speaker),
-    h('span', { class: 'jp' }, ln.text),
+    jpEl(ln, words),
     ln.asr && h('span', { class: 'badge' }, 'auto'),
     ln.alt && variantBlock('alt', polite ? '普通体 casual' : '丁寧体 teineigo', ln.alt),
     ln.kansai && variantBlock('kansai', '関西弁 Kansai', ln.kansai));
@@ -124,15 +142,16 @@ async function renderLesson(book, n, seq) {
     h('h3', {}, `${sec.id} ${sec.title}`, sec.bookPage ? h('span', { class: 'sub' }, `本冊 p.${sec.bookPage}`) : null),
     sec.items.map((it) => {
       const idx = queue.length;
+      const words = [];
       const card = h('article', { class: 'item', 'data-i': idx, tabindex: '0', role: 'button',
         'aria-label': `Play track ${it.track}` },
         h('div', { class: 'item-head' }, h('span', { class: 'play' }, '▶'), h('span', { class: 'track' }, it.track)),
-        it.lines.length ? it.lines.map(lineEl)
+        it.lines.length ? it.lines.map((ln) => lineEl(ln, words))
           : h('p', { class: 'muted' }, it.bookPage ? `スクリプトは本冊 p.${it.bookPage} を見てください。See the book, p.${it.bookPage} (no script text here).` : 'スクリプトなし No script text available (audio only).'));
       const act = () => Player.playIndex(idx);
       card.addEventListener('click', act);
       card.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); act(); } });
-      queue.push({ audio: it.audio, label: `${les.lesson}課 ${sec.id} · ${it.track}`, el: card });
+      queue.push({ audio: it.audio, label: `${les.lesson}課 ${sec.id} · ${it.track}`, el: card, words });
       return card;
     })));
   Player.setQueue(queue);
@@ -164,6 +183,31 @@ Player.onChange((s) => {
   s.item.el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   el.playerLabel.textContent = s.item.label;
   el.playerToggle.textContent = s.playing ? '⏸' : '▶';
+});
+
+// --- word highlight (from forced alignment) ---
+// Current word = last one that has started; cleared after a pause so silence isn't "on" a word.
+let litEl = null;
+function highlightAt(t) {
+  const s = Player.state();
+  const words = s.item ? s.item.words : null;
+  let hit = null;
+  if (words) {
+    for (let i = words.length - 1; i >= 0; i--) {
+      if (words[i].s <= t) { if (t <= words[i].e + 0.35) hit = words[i].el; break; }
+    }
+  }
+  if (hit === litEl) return;
+  if (litEl) litEl.classList.remove('now');
+  litEl = hit;
+  if (litEl) litEl.classList.add('now');
+}
+Player.onTick(highlightAt);
+let lastItem = null;
+Player.onChange((s) => {   // new track (or none): drop the old highlight; pausing keeps it
+  if (s.item === lastItem) return;
+  lastItem = s.item;
+  highlightAt(-1);
 });
 el.playerToggle.addEventListener('click', () => Player.toggle());
 el.playerPrev.addEventListener('click', () => Player.prev());

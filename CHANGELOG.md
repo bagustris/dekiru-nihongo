@@ -9,6 +9,12 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [0.2.0]
+
+### Added
+- Word highlighting: the word being spoken is highlighted in the script while a track plays, driven by word-level forced alignment (sherox CTC + a Japanese hiragana wav2vec2 model). Tracks without a script (or unaligned words) simply show no highlight.
+- Tools: `resample_16k.sh` (16 kHz mono WAVs for alignment), `fetch_align_model.sh`, `align_words.py` (writes `data/align/`); `build_data.py` merges timings into lessons as `w`.
+
 ## [0.1.3]
 
 ### Changed

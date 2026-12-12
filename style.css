@@ -398,6 +398,8 @@ html, body {
 .item { border: 1px solid var(--border); border-radius: 8px; padding: .6rem .8rem; margin: .6rem 0; cursor: pointer; }
 .item:hover { border-color: var(--accent); }
 .item.active { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.item .w { border-radius: 3px; transition: background-color .08s; }
+.item .w.now { background: color-mix(in srgb, var(--accent) 28%, transparent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 28%, transparent); }
 .item-head { display: flex; gap: .5rem; align-items: center; color: var(--muted); font-size: .8rem; margin-bottom: .3rem; }
 .item .play { color: var(--accent); }
 .line { margin: .35rem 0; line-height: 1.7; }
