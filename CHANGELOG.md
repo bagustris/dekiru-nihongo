@@ -9,6 +9,11 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [0.2.1]
+
+### Added
+- Particles (助詞: は・が・を・に・で・も・か・ね…) are coloured, bold and dotted-underlined in the scripts. Toggle in Settings (助詞の色, on by default). `tools/tag_particles.py` marks them (UniDic POS) and `build_data.py` merges them as `p`.
+
 ## [0.2.0]
 
 ### Changed

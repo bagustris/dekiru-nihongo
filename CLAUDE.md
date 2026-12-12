@@ -23,6 +23,7 @@ tools/encode_audio.sh                # raw mp3 -> audio/<book>/<track>.mp3 (mono
 tools/resample_16k.sh                # audio/ mp3 -> work/16k/ wav (alignment input, git-ignored)
 tools/fetch_align_model.sh           # Japanese hiragana CTC (ONNX, 317 MB) -> work/models/ja-hiragana/
 .venv/bin/python tools/align_words.py   # sherox forced alignment -> data/align/<book>/<track>.json
+.venv/bin/python tools/tag_particles.py # 助詞 ranges -> data/particles/ (coloured in the UI, setting showParticles)
 python3 tools/build_data.py          # merge -> data/lessons/<book>/ + data/books.json
 ```
 

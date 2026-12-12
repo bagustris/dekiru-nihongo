@@ -94,21 +94,35 @@ function variantBlock(kind, label, text) {
   return h('div', { class: `variant variant-${kind}` }, h('span', { class: 'tag' }, label), text);
 }
 
+// text[c0,c1) as text nodes, with particle ranges (ln.p) wrapped in <span class="pt">.
+function withParticles(text, c0, c1, ps) {
+  const kids = [];
+  let pos = c0;
+  for (const [p0, p1] of ps || []) {
+    if (p0 < pos || p1 > c1) continue;
+    if (p0 > pos) kids.push(text.slice(pos, p0));
+    kids.push(h('span', { class: 'pt' }, text.slice(p0, p1)));
+    pos = p1;
+  }
+  if (pos < c1) kids.push(text.slice(pos, c1));
+  return kids;
+}
+
 // Original text split into word spans using the forced-alignment offsets (ln.w).
 // Each span is pushed to `words` with its time range; text is only ever a text node.
 function jpEl(ln, words) {
-  if (!ln.w || !ln.w.length) return h('span', { class: 'jp' }, ln.text);
+  if (!ln.w || !ln.w.length) return h('span', { class: 'jp' }, withParticles(ln.text, 0, ln.text.length, ln.p));
   const kids = [];
   let pos = 0;
   for (const [c0, c1, s, e] of ln.w) {
     if (c0 < pos || c1 > ln.text.length) continue;
-    if (c0 > pos) kids.push(ln.text.slice(pos, c0));
-    const span = h('span', { class: 'w' }, ln.text.slice(c0, c1));
+    if (c0 > pos) kids.push(...withParticles(ln.text, pos, c0, ln.p));
+    const span = h('span', { class: 'w' }, withParticles(ln.text, c0, c1, ln.p));
     kids.push(span);
     if (s != null && e != null) words.push({ el: span, s, e });
     pos = c1;
   }
-  if (pos < ln.text.length) kids.push(ln.text.slice(pos));
+  if (pos < ln.text.length) kids.push(...withParticles(ln.text, pos, ln.text.length, ln.p));
   return h('span', { class: 'jp' }, kids);
 }
 
@@ -235,6 +249,7 @@ function applySettings() {
   document.body.classList.toggle('show-alt', !!s.showAlt);
   document.body.classList.toggle('show-kansai', !!s.showKansai);
   document.body.classList.toggle('hide-speaker', !s.showSpeaker);
+  document.body.classList.toggle('show-particles', !!s.showParticles);
   Player.setAutoNext(s.autoNext);
   Player.setRate(Number(s.speed) || 1);
 }
@@ -249,6 +264,7 @@ function initSettingsPanel() {
   bind('setting-show-alt', 'showAlt');
   bind('setting-show-kansai', 'showKansai');
   bind('setting-show-speaker', 'showSpeaker');
+  bind('setting-show-particles', 'showParticles');
   bind('setting-auto-next', 'autoNext');
 
   const seg = document.getElementById('setting-speed');

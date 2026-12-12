@@ -20,6 +20,7 @@
   --correct: #2e7d32;
   --incorrect: #c0392b;
   --radius: 12px;
+  --particle: #c2410c;     /* 助詞 (particle) colour */
 }
 
 @media (prefers-color-scheme: dark) {
@@ -33,6 +34,7 @@
        --bg and --card-bg. Pick app-specific dark-mode accent-ink here. */
     --accent-ink: #9db1ff; /* e.g. #e86a5c */
     --muted: #a89e90;
+    --particle: #fb923c;
   }
 }
 
@@ -420,3 +422,6 @@ html, body {
   opacity: 0.35;
   cursor: default;
 }
+
+/* 助詞 colouring (Settings → 助詞の色) */
+body.show-particles .pt { color: var(--particle); font-weight: 600; text-decoration: underline dotted; text-underline-offset: 3px; }

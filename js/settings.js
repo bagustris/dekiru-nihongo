@@ -8,6 +8,7 @@ const SettingsManager = (() => {
     showAlt: false,
     showKansai: false,
     showSpeaker: true,
+    showParticles: true,
     autoNext: false,
     speed: 1,
   };
