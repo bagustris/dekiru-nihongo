@@ -9,6 +9,23 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [0.1.5]
+
+### Fixed
+- Active track's `aria-pressed` and accessible name (Play/Pause) now follow actual playback state.
+- `tools/transcribe.py`: validates track IDs and keeps paths inside the repo, writes drafts atomically, lists tracks from both `audio/7024085` and `raw/`, preserves `_vN` suffixes, and continues past per-track failures.
+
+## [0.1.4]
+
+### Fixed
+- Desktop layout now actually expands beyond 480px; the higher-specificity `#app` rule had overridden the responsive v0.1.3 layout.
+- Clicking the currently active track now pauses/resumes it instead of restarting from the beginning.
+- Previous/next player controls expose disabled states at the ends of a lesson, and active track state is reflected with `aria-pressed`.
+
+### Changed
+- `tools/transcribe.py` now works from a fresh clone by preferring committed `audio/` MP3s and falling back to `raw/`.
+- The transcription tool can list pending work, filter by book/track, choose Whisper device/compute settings, and discover 中級 tracks from committed audio.
+
 ## [0.1.3]
 
 ### Changed
