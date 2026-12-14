@@ -91,9 +91,13 @@ def units(text):
 
 
 def is_stale(out, per_line):
-    """True if the word offsets stored in `out` differ from those of the current text."""
-    stored = json.loads(out.read_text())["lines"]
-    return [[w[:2] for w in row] for row in stored] != [[[c0, c1] for c0, c1, _ in us] for us in per_line]
+    """True if `out` is unreadable or its word offsets differ from those of the current text."""
+    try:
+        stored = json.loads(out.read_text())["lines"]
+        offsets = [[w[:2] for w in row] for row in stored]
+    except (OSError, ValueError, KeyError, TypeError):
+        return True
+    return offsets != [[[c0, c1] for c0, c1, _ in us] for us in per_line]
 
 
 def read_wav(path):
@@ -124,9 +128,10 @@ def main():
     a = ap.parse_args()
 
     backend = None  # loaded on the first track that needs it
-    total = bad = pending = 0
+    total = bad = pending = matched = failed = 0
     for book, track, lines in tracks(a.books, a.track):
         out = ROOT / "data" / "align" / book / f"{track}.json"
+        matched += 1
         per_line = [units(ln["text"]) for ln in lines]
         state = "missing" if not out.exists() else "stale" if is_stale(out, per_line) else None
         if state is None and not a.force:
@@ -145,6 +150,9 @@ def main():
             assert len(res) == len(flat)
         except Exception as e:  # noqa: BLE001 - keep going, report at the end
             print(f"FAIL {book}/{track}: {e}", file=sys.stderr)
+            failed += 1
+            if state == "stale":  # no highlight is better than one on the wrong characters
+                out.unlink()
             continue
         k, words, miss = 0, [], 0
         for us in per_line:
@@ -161,10 +169,14 @@ def main():
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(json.dumps({"lines": words, "unaligned": miss}, separators=(",", ":")) + "\n")
         print(f"{book}/{track}: {len(flat)} words, {miss} unaligned", flush=True)
+    if a.track and not matched:
+        sys.exit(f"error: no scripted track matches --track {a.track}")
     if a.check:
         print(f"{pending} track(s) need alignment")
         sys.exit(1 if pending else 0)
     print(f"done: {total} words, {bad} unaligned")
+    if failed:
+        sys.exit(f"error: {failed} track(s) failed to align")
 
 
 if __name__ == "__main__":

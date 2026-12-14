@@ -27,7 +27,8 @@ source of truth for the app version.
 
 ### Fixed
 - Tools: `align_words.py` re-aligns a track when its script text no longer matches the
-  stored word offsets (`--check` lists such tracks); `parse_script.py` rejects a
+  stored word offsets (`--check` lists such tracks), drops the old timings if that fails,
+  and exits with an error on a failed or unknown track; `parse_script.py` rejects a
   transcript entry that matches no text-less track.
 
 ## [0.2.1]
