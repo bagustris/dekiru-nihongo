@@ -9,10 +9,139 @@
    "items": [
     {
      "track": "001",
-     "kind": "listen",
-     "textless": true,
-     "lines": [],
-     "bookPage": 28
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "店員",
+       "text": "はい、なごみ屋です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "あのう、アルバイトの雑誌を見て、電話している者ですが、山田さんはいらっしゃいますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山田",
+       "text": "はい、店長の山田です。アルバイト希望の方ですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい、パクと申します。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山田",
+       "text": "それでは、まず、こちらへ履歴書を送ってください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい、ありがとうございます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "あのう、10時に面接の約束をしているパク・ユナと申しますが、山田さんはいらっしゃいますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "あ、パクさんですね。こちらへどうぞ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "失礼します。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山田",
+       "text": "どうぞ。座ってください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい。……よろしくお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山田",
+       "text": "パクさんはいつ日本へいらっしゃいましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "今年の4月に参りました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山田",
+       "text": "日本でアルバイトをしたことがありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい、ファストフードの店でアルバイトをしたことがあります。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山田",
+       "text": "そうですか。パクさんはメニューの日本語が読めますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい、だいたい読めると思います。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山田",
+       "text": "そうですか。それから、日曜日も働けますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい、午後なら大丈夫です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "山田",
+       "text": "わかりました。それでは、明日こちらからお電話します。",
+       "register": "polite"
+      },
+      {
+       "speaker": "先輩",
+       "text": "パクさん、日本の生活にはもう慣れましたか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい、少し慣れました。でも、朝早く起きるのが苦手なので、毎朝大変です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "先輩",
+       "text": "そうですか。パクさん、趣味は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "映画です。映画を見るのが大好きです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "先輩",
+       "text": "へえ。日本の映画も見ますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい、好きです。今はまだ字幕を見ていますが、日本語だけで見られるようになりたいです。",
+       "register": "polite"
+      }
+     ]
     },
     {
      "no": 1,

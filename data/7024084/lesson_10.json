@@ -9,10 +9,144 @@
    "items": [
     {
      "track": "142",
-     "kind": "listen",
-     "textless": true,
-     "lines": [],
-     "bookPage": 150
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "ワンさん、遅いね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "あ、あそこでおばあさんと話しているよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "ワンさーん！",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ごめんね。ちょっと待ってて。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "どうしたの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "あそこでおばあさんにバス乗り場の場所を聞かれたんだ。それで、時間がかかっちゃった。ごめんね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "ううん。じゃ、電車でホテルまで行って、それから、山の上へ行ってみよう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "ロープウエー乗り場はどこ？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "あ、あそこ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "ワンさん、山の上までいくら？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ええと、450円だよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "450円ね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "あれ？500円入れたのに、お釣りが出ない。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "えっ、じゃ、係の人に言いに行こう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "うん。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "お待たせ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "じゃ、行こう。あ、見て見て。ロープウエーが下りてくる。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "本当だ。みんな、早く行こう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "わあ。今日は天気がいいから、遠くまでよく見えるね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "うん、そうだね。あ、あそこに高いタワーがあるけど、あれは何？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ええと、ガイドブックを見てみるね。あれはテレビタワーで、去年建てられたって書いてあるよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "へえ。まだ新しいんだね。あ、あそこ、人がたくさん集まっている。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "本当だ。何かお祭りをしているみたいだね。これからあそこへ行ってみない？",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "うん、いいね。じゃあ、行こう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "あ、ちょうど山を下りるバスが出るところだよ。あれに乗ろう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "うん。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "すみません。乗ります。",
+       "register": "polite"
+      }
+     ]
     },
     {
      "no": 1,

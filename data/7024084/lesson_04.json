@@ -9,10 +9,94 @@
    "items": [
     {
      "track": "055",
-     "kind": "listen",
-     "textless": true,
-     "lines": [],
-     "bookPage": 66
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "西川さん、今度、友達とテニスをしたいんですが、どこかテニスができるところを知りませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "テニスをするなら、市民運動公園はどうですか。無料でラケットとボールが借りられますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。どこにあるんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "さくら中学校の近くです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "さくら中学校？",
+       "register": "casual"
+      },
+      {
+       "speaker": "西川",
+       "text": "ええ。さくら駅東口のバス停から3番のバスに乗って、さくら中学校前で降りると、ありますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "ええと、さくら駅東口のバス停から3番のバスに乗って、さくら中学校前で降りる……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "西川",
+       "text": "ええ、そうです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そこから市民運動公園へどうやって行ったらいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "バス停の近くにスーパーがあります。スーパーの方へ行ってください。1つ目の交差点を右に曲がって、100メートルくらい行くと、左に市民運動公園の入り口がありますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "……1つ目の交差点を左に曲がるんですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "左じゃなくて、右ですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、右ですね。バス停から公園までどのくらいかかりますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "5分くらいです。あ、パクさん、1週間前までに予約が必要です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "予約ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "ええ、市役所のホームページでできますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "はい、ありがとうございます。",
+       "register": "polite"
+      }
+     ]
     },
     {
      "no": 1,

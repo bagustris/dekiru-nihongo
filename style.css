@@ -424,4 +424,4 @@ html, body {
 }
 
 /* 助詞 colouring (Settings → 助詞の色) */
-body.show-particles .pt { color: var(--particle); font-weight: 600; text-decoration: underline dotted; text-underline-offset: 3px; }
+body.show-particles .pt { color: var(--particle); font-weight: 600; }

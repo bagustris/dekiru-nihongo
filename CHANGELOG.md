@@ -9,6 +9,21 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [0.2.2]
+
+### Added
+- 初中級: scripts for the first track of all 15 lessons (もう一度聞こう), typed from
+  scans of the book into `data/transcripts/`, with word highlighting and particle
+  colouring. They have no casual/polite or Kansai variants yet.
+
+### Changed
+- Particles are no longer dotted-underlined; they stay coloured and bold.
+
+### Fixed
+- Tools: `align_words.py` re-aligns a track when its script text no longer matches the
+  stored word offsets (`--check` lists such tracks); `parse_script.py` rejects a
+  transcript entry that matches no text-less track.
+
 ## [0.2.1]
 
 ### Added

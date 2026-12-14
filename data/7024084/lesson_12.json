@@ -9,10 +9,134 @@
    "items": [
     {
      "track": "176",
-     "kind": "listen",
-     "textless": true,
-     "lines": [],
-     "bookPage": 176
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "山口",
+       "text": "あ、メアリーさん、おはよう。どうしたの？元気がないね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "うん。気持ちが悪い。昨日、ケーキの食べ放題で食べすぎちゃった。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "そうなんだ。どのくらい食べたの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "30個くらい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "えっ、30個も食べたの？それなら、今日は何も食べないで、横になっていたらどう？",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "うん。そうする。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "あ、カルロスさん、おはよう。どうしたの？二日酔い？",
+       "register": "casual"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "うん。朝まで友達と飲んでたんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "そっか。あ、グレープフルーツジュース、あるよ。二日酔いのときは、すっぱい物がいいらしいよ。飲んでみる？",
+       "register": "casual"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "そうなんだ。じゃ、もらえる？",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "うん。あ、氷を入れて飲んだほうが飲みやすいかも。ちょっと待ってて。はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "いただきます。……うわ、すっぱい。ごちそうさま。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "メアリーさん、それ何？",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "あ、これ？「まいけん」っていうアプリ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "まいけん？",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "うん、健康管理のアプリで、食事と運動を管理するのに便利だよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "メアリーさん、アプリで食事や運動の管理をしているの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "うん、日本へ来てから運動不足だし、仕事が忙しくて最近疲れやすいから、気をつけているんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ、すごいね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "簡単だよ。食べた食事を写真に撮って送るだけ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうなんだ。何か変わったことはある？",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "うん、食事をするとき、前は栄養のこと、ほとんど気にしていなかったけど、栄養のバランスに気をつけて食べるようになった。バランスのいい食事をしたら、アプリの中のキャラクターが成長するんだ。ゲームみたいで、おもしろいよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうなんだ。パクさんも何かしてる？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "うん。私もできるだけ栄養のバランスに気をつけて食べるようにしているよ。栄養のことを考えて食事をしていたら、風邪をひきにくくなったと思う。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ、2人ともすごい。私もこれからもっと栄養のことを考えて食事することにする！",
+       "register": "casual"
+      }
+     ]
     },
     {
      "no": 1,

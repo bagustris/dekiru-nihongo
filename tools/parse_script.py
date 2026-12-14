@@ -6,7 +6,10 @@ Usage: parse_script.py <book-id> [pdf]      e.g. parse_script.py 7024083
 Only audio-script blocks ("●本冊 N ページスクリプト") are kept; exercise answers
 ("答え例", "会話例", ...) are dropped because they have no audio. Each item is one
 audio track. "聞いてみよう" tracks have no text in the PDF and are emitted as
-`textless` items (filled in later by transcribe.py).
+`textless` items. Those listed in data/transcripts/<book>.json
+({track: [{speaker, text}, ...]}, typed by hand) are filled in here; edit that file,
+not the generated lesson JSON. A transcript key that matches no textless track is an
+error. The rest stay textless (tools/transcribe.py can draft them into data/asr/).
 """
 import json
 import re
@@ -39,6 +42,11 @@ def norm(s: str) -> str:
 def register(text: str) -> str:
     """polite if any です/ます-type ending occurs (also before か/ね/よ/が/けど)."""
     return "polite" if re.search(r"(です|ます|ません|ました|でした|でしょう|ください|ございます|ましょう|まして|まして|ますか|ませんか)", text) else "casual"
+
+
+def clean_text(text: str) -> str:
+    """Drop layout whitespace (kept as single spaces in lines containing Latin words)."""
+    return re.sub(r"\s+", " " if re.search(r"[A-Za-z]{2}", text) else "", text).strip()
 
 
 def parse(pdf: Path, book: str):
@@ -162,16 +170,48 @@ def parse(pdf: Path, book: str):
             sec.pop("st")
             for it in sec["items"]:
                 for ln in it["lines"]:
-                    ln["text"] = re.sub(r"\s+", "", ln["text"]) if not re.search(r"[A-Za-z]{2}", ln["text"]) \
-                        else re.sub(r"\s+", " ", ln["text"])
+                    ln["text"] = clean_text(ln["text"])
                     ln["register"] = register(ln["text"])
     return lessons
+
+
+def load_transcripts(book: str) -> dict:
+    """data/transcripts/<book>.json: {track: [{speaker, text}, ...]}, typed from the book pages."""
+    f = ROOT / "data" / "transcripts" / f"{book}.json"
+    if not f.exists():
+        print(f"note: no {f.relative_to(ROOT)}; textless tracks stay empty", file=sys.stderr)
+        return {}
+    return json.loads(f.read_text())
+
+
+def apply_transcripts(lessons: dict, tr: dict):
+    """Fill textless tracks from the transcripts; exit if a transcript key matches none."""
+    unused = set(tr)
+    for les in lessons.values():
+        for sec in les["sections"]:
+            for it in sec["items"]:
+                if not it.get("textless") or it["track"] not in tr:
+                    continue
+                unused.discard(it["track"])
+                it.pop("textless")
+                it.pop("bookPage", None)
+                it["kind"] = "script"
+                it["lines"] = []
+                for ln in tr[it["track"]]:
+                    # ⋮ is the book's scene-break mark, not speech
+                    text = clean_text(norm(ln["text"].replace("⋮", "")))
+                    if not text:
+                        sys.exit(f"error: empty transcript line in track {it['track']}")
+                    it["lines"].append({**ln, "text": text, "register": register(text)})
+    if unused:
+        sys.exit(f"error: transcript tracks matching no textless track: {', '.join(sorted(unused))}")
 
 
 def main():
     book = sys.argv[1]
     pdf = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / "raw" / f"{book}_Script_Answer.pdf"
     lessons = parse(pdf, book)
+    apply_transcripts(lessons, load_transcripts(book))
     out = ROOT / "data" / book
     out.mkdir(parents=True, exist_ok=True)
     n_items = n_lines = 0

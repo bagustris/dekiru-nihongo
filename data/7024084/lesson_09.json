@@ -9,10 +9,134 @@
    "items": [
     {
      "track": "125",
-     "kind": "listen",
-     "textless": true,
-     "lines": [],
-     "bookPage": 134
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "店長",
+       "text": "パクさん、こちらは来週からここで働いてもらうエレナさんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "エレナ",
+       "text": "はじめまして。エレナと申します。よろしくお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "パクです。よろしくお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店長",
+       "text": "パクさん、エレナさんにここのルールをいろいろ教えてあげてください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "わかりました。店に来たら、最初にここでタイムカードを押すことになっています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "エレナ",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "そのあとで、この制服に着替えてください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "エレナ",
+       "text": "髪はこれでいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、髪の毛が料理に入らないように、この帽子をかぶってください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "エレナ",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、エレナさん！お皿が落ちそうだよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "エレナ",
+       "text": "えっ？あ、本当だ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "気をつけてね。お皿やコップを洗うとき、割らないようにしてね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "エレナ",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "もう仕事は慣れた？",
+       "register": "casual"
+      },
+      {
+       "speaker": "エレナ",
+       "text": "はい、だいたい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "何かわからないことはない？",
+       "register": "casual"
+      },
+      {
+       "speaker": "エレナ",
+       "text": "いいえ、大丈夫です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そう。何かあれば、すぐ聞いてね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "エレナ",
+       "text": "はい。どうもありがとうございます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、エレナさん、今、お客さんが少ないから、昼ご飯を食べよう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "エレナ",
+       "text": "あ、お皿を片付けてしまうので、先に食べていてください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "じゃ、手伝うよ。このお皿を片付けるの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "エレナ",
+       "text": "あ、そのお皿は出しておいてください。こっちのお皿をお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "うん、わかった。",
+       "register": "casual"
+      }
+     ]
     },
     {
      "no": 1,

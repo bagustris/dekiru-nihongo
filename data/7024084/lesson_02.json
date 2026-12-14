@@ -9,10 +9,149 @@
    "items": [
     {
      "track": "019",
-     "kind": "listen",
-     "textless": true,
-     "lines": [],
-     "bookPage": 42
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "店員",
+       "text": "いらっしゃいませ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "すみません。リュックサックの売り場はどこですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "あちらです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "メアリーさん、あれはどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "あ、よさそうですね。……すみません、あのリュックサックを見せてもらえませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "はい、どうぞ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "ああ、ファスナーが固いですね。開けにくいです。でもデザインはいいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですね。いくらですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "いくら……。あっ、これは高すぎます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "こちらの商品も今、大変人気がありますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "店員",
+       "text": "よかったら、背負ってみてください。……いかがですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "軽いですね。開けてみてもいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "はい、どうぞ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "ポケットがたくさんあって物が入れやすそうですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "横のポケットには水筒や折りたたみ傘を入れることができます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "メアリーさん、見て見て、ここにパソコンも入れることができますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "わあ、便利ですね。じゃ、これにします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "あの漢字は何と読みますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "「たべほうだい」と読みます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "えっ、食べ放題！",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "あ、デザートも食べ放題と書いてありますよ。この店にしましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "店員",
+       "text": "いらっしゃいませ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "わあ、おいしそうですね。……えっ？！ナタポンさん、ちょっと取りすぎですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "大丈夫ですよ。全部食べられます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "おいしかったですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですね。でも、ちょっと食べすぎました。",
+       "register": "polite"
+      }
+     ]
     },
     {
      "no": 1,
