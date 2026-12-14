@@ -45,7 +45,9 @@ def register(text: str) -> str:
 
 
 def clean_text(text: str) -> str:
-    """Drop layout whitespace (kept as single spaces in lines containing Latin words)."""
+    """Drop the book's ⋮ scene-break mark (not speech) and layout whitespace
+    (kept as single spaces in lines containing Latin words)."""
+    text = text.replace("⋮", "")
     return re.sub(r"\s+", " " if re.search(r"[A-Za-z]{2}", text) else "", text).strip()
 
 
@@ -198,8 +200,7 @@ def apply_transcripts(lessons: dict, tr: dict):
                 it["kind"] = "script"
                 it["lines"] = []
                 for ln in tr[it["track"]]:
-                    # ⋮ is the book's scene-break mark, not speech
-                    text = clean_text(norm(ln["text"].replace("⋮", "")))
+                    text = clean_text(norm(ln["text"]))
                     if not text:
                         sys.exit(f"error: empty transcript line in track {it['track']}")
                     it["lines"].append({**ln, "text": text, "register": register(text)})

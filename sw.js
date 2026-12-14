@@ -1,4 +1,10 @@
-const CACHE_VERSION = 'dekiru-nihongo-v10';
+const CACHE_VERSION = 'dekiru-nihongo-v11';
+// Audio has its own cache so app updates don't throw away downloads. A cached
+// track played with Range requests is never re-fetched, so bump this whenever
+// existing files under audio/ change.
+const AUDIO_CACHE = 'dekiru-nihongo-audio-1';
+// Other apps share this origin's CacheStorage: only ever delete our own caches.
+const CACHE_PREFIX = 'dekiru-nihongo-';
 
 // Explicit file list, not a glob — must mirror every <script>/<link> in
 // index.html. Bump CACHE_VERSION whenever any of these change, or installed
@@ -23,12 +29,33 @@ self.addEventListener('install', (event) => {
   self.skipWaiting();
 });
 
+const inScope = (url, dir) =>
+  new URL(url).pathname.startsWith(new URL(dir, self.registration.scope).pathname);
+
+// Carry downloaded audio and lessons over from an old cache, without
+// overwriting anything newer. Lessons are refreshed when next opened.
+async function migrate(name) {
+  const old = await caches.open(name);
+  for (const req of await old.keys()) {
+    const target = inScope(req.url, 'audio/') ? AUDIO_CACHE
+      : inScope(req.url, 'data/lessons/') ? CACHE_VERSION : null;
+    if (!target) continue;
+    const cache = await caches.open(target);
+    if (await cache.match(req.url)) continue;
+    const response = await old.match(req);
+    if (response) await cache.put(req.url, response);
+  }
+}
+
 self.addEventListener('activate', (event) => {
-  event.waitUntil(
-    caches.keys().then((keys) =>
-      Promise.all(keys.filter((key) => key !== CACHE_VERSION).map((key) => caches.delete(key)))
-    )
-  );
+  event.waitUntil((async () => {
+    const stale = (await caches.keys()).filter((key) =>
+      key.startsWith(CACHE_PREFIX) && key !== CACHE_VERSION && key !== AUDIO_CACHE);
+    for (const name of stale) {
+      try { await migrate(name); } catch (e) { console.warn('cache migration failed', name, e); }
+      await caches.delete(name);
+    }
+  })());
   self.clients.claim();
 });
 
@@ -87,7 +114,7 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return;
 
   event.respondWith((async () => {
-    const cache = await caches.open(CACHE_VERSION);
+    const cache = await caches.open(inScope(req.url, 'audio/') ? AUDIO_CACHE : CACHE_VERSION);
     const range = req.headers.get('range');
     const cached = await cache.match(req.url);
 
