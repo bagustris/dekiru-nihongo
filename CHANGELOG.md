@@ -9,6 +9,12 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [0.2.3]
+
+### Fixed
+- The book's `⋮` scene-break mark no longer appears in scripts or their casual/polite
+  and Kansai variants, where it also disturbed word highlighting.
+
 ## [0.2.2]
 
 ### Added

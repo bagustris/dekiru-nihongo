@@ -332,7 +332,7 @@
       },
       {
        "speaker": "西川",
-       "text": "じゃ、4階へ行きましょう。⋮",
+       "text": "じゃ、4階へ行きましょう。",
        "register": "polite"
       },
       {
@@ -434,7 +434,7 @@
       },
       {
        "speaker": "Ａ",
-       "text": "そうしましょう。⋮",
+       "text": "そうしましょう。",
        "register": "polite"
       },
       {
@@ -454,7 +454,7 @@
       },
       {
        "speaker": "Ａ",
-       "text": "そうですね。⋮",
+       "text": "そうですね。",
        "register": "polite"
       },
       {
@@ -749,7 +749,7 @@
       },
       {
        "speaker": "ホセ",
-       "text": "いいですね。⋮",
+       "text": "いいですね。",
        "register": "polite"
       },
       {
