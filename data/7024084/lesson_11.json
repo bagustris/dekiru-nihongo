@@ -9,10 +9,89 @@
    "items": [
     {
      "track": "163",
-     "kind": "listen",
-     "textless": true,
-     "lines": [],
-     "bookPage": 162
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "佐藤",
+       "text": "あ、カルロスさん、お帰りなさい。日本の生活はどう？",
+       "register": "casual"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "あ、佐藤さん、こんにちは。そうですねえ……。だいたい慣れましたが、勉強しながら仕事するのは大変です。",
+       "register": "polite"
+      },
+      {
+       "speaker": "佐藤",
+       "text": "そうなんだ。今、食事は自分で作ってるの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "はい。国では作りませんでしたが、日本へ来てから作るようになりました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "佐藤",
+       "text": "そうかあ。頑張ってるんだねえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "あ、そうだ。佐藤さん、ちょっとお聞きしたいことがあるんですが、いいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "佐藤",
+       "text": "何？",
+       "register": "casual"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "国ではいろいろなスポーツをしていたんですが、日本へ来てからは機会がなくて、あまりスポーツをしなくなりました。できれば、サッカーをしたいんですが、どこかご存じですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "佐藤",
+       "text": "うーん。あ、この地域のサッカーチームの人を紹介してあげようか。",
+       "register": "casual"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "本当ですか。ぜひ、お願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "チームメイト1",
+       "text": "カルロスさん、もうチームには慣れた？",
+       "register": "casual"
+      },
+      {
+       "speaker": "カルロス",
+       "text": "はい。でも、チームに入ったばかりなので、まだ皆さんの名前がわかりません。",
+       "register": "polite"
+      },
+      {
+       "speaker": "チームメイト1",
+       "text": "これから覚えれば大丈夫だよ。じゃ、練習始めよう。あれ？高橋君がいないね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "チームメイト2",
+       "text": "今日は遅れて来ると言っていました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "チームメイト1",
+       "text": "ああ、そう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "チームメイト",
+       "text": "あ、取れ！よし、シュート！打て！ああ、急げ！取られるな！",
+       "register": "casual"
+      }
+     ]
     },
     {
      "no": 1,

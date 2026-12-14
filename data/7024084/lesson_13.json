@@ -9,10 +9,94 @@
    "items": [
     {
      "track": "193",
-     "kind": "listen",
-     "textless": true,
-     "lines": [],
-     "bookPage": 188
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ナタポン",
+       "text": "ワンさん、見て。あの子、ファストフードの店で1人でご飯を食べてるよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "本当だ。あの子、まだ小学生ぐらいだよね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "うん。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "この間も子どもがコンビニでお弁当を買っているのをテレビで見たよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうなんだ。子どもには、ちゃんと栄養があるものを食べさせたほうがいいのに。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうだね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "それに、僕が子どものころは食事は家族みんなでしてたよ。いろいろなことを話しながらする食事は、とても楽しかった。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "へえ。でも、最近は日本でもお父さんもお母さんも忙しいみたいだから、仕方がないと思うよ。私も子どものころ、両親が働いてて、祖母と一緒に食事をしてたよ。1人じゃないから、寂しくなかったけど。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "へえ。ワンさんのおばあさんはどんな人だったの？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "うーん、優しかったよ。おもちゃをたくさん買ってくれた。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "ふーん。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "それに、何でも好きなことをさせてくれた。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "へえ。僕は子どものころ、漫画ばかり読んでて、よく叱られたよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうなんだ。私はあまり叱られなかったけど、家事はよく手伝わされたよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "初めは大変だったけど、何でも自分でできるようになったから、よかったと思ってるよ。今、日本で生活するのにもとても役に立ってるよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そっか。",
+       "register": "casual"
+      }
+     ]
     },
     {
      "no": 1,

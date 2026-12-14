@@ -36,11 +36,14 @@ Word timings: `align_words.py` tokenizes each script line (fugashi, particles gl
 converts to hiragana and aligns with `../sherox` (`sherox.alignment` CTC backend; needs `audiokit` and `rich`
 in `.venv`). Output `[charStart, charEnd, start, end]` per word; `build_data.py` adds it as `w` on each line and
 `app.js` wraps those ranges in `.w` spans, highlighted by `Player.onTick` (rAF). Served audio is 16 kHz mono
-(`encode_audio.sh`), so alignment times match playback. Re-run align after changing script text.
+(`encode_audio.sh`), so alignment times match playback. Re-run align after changing script text: it redoes tracks whose line count or word offsets changed
+(`--check` lists them; a same-length character swap needs `--track <book>/<track> --force`).
 Never hand-edit `data/lessons/`; edit the inputs and rebuild.
 
 Audio is per **track**, not per line (a track holds several speakers). `聞いてみよう`/`話読聞書`
-tracks have no text in the PDF (`textless`); the UI shows "see book p.N" (`bookPage`). `tools/transcribe.py`
+tracks have no text in the PDF (`textless`); the UI shows "see book p.N" (`bookPage`). The 15 first tracks of 7024084 (もう一度聞こう) are
+typed from scans of the book into `data/transcripts/7024084.json`; `parse_script.py` merges that
+file, so edit it rather than the lesson JSON. `tools/transcribe.py`
 (optional, Whisper, writes `data/asr/`) can fill them with unlabeled lines (`asr: true`), not run yet.
 The PDF prints track 202 twice in 7024083 L15; `ERRATA` in `parse_script.py` fixes it (299, 300).
 7024085 (中級) has no script PDF and is not in the app yet (audio is encoded in `audio/7024085/`).

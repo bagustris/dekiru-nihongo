@@ -9,10 +9,159 @@
    "items": [
     {
      "track": "095",
-     "kind": "listen",
-     "textless": true,
-     "lines": [],
-     "bookPage": 102
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "西川母",
+       "text": "はーい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン、パク、アンナ",
+       "text": "こんにちは。",
+       "register": "casual"
+      },
+      {
+       "speaker": "西川",
+       "text": "いらっしゃい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン、パク、アンナ",
+       "text": "お邪魔します。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川父",
+       "text": "よくいらっしゃいました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川母",
+       "text": "どうぞ、入って、入って。",
+       "register": "casual"
+      },
+      {
+       "speaker": "西川父",
+       "text": "アンナさん、日本の生活はいかがですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ロシアとはいろいろなことが違って、とてもおもしろいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川父",
+       "text": "そうですか。今は何をなさっているんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "学生です。日本語学校で日本語を勉強しています。お父さんは、お休みの日、どんなことをなさっているんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川父",
+       "text": "私は本を読むのが好きで、本を読んだり、図書館へ行ったりしています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうなんですか。私も好きです！どんな本をお読みになるんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川父",
+       "text": "ミステリーが多いですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、テニスのラケットがありますね。テニスをされるんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川姉",
+       "text": "はい。高校のときからずっと続けています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川母",
+       "text": "料理ができましたよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "あっ、お手伝いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川母",
+       "text": "ありがとう。じゃ、これを持って行ってもらえませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "はい。どこに置きましょうか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川",
+       "text": "あ、ワンさん、こっちにお願い。",
+       "register": "casual"
+      },
+      {
+       "speaker": "西川母",
+       "text": "みんな、遠慮しないで食べてね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "おいしい！この料理の名前は何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川母",
+       "text": "肉じゃがです。簡単ですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "へえ。もしよかったら、作り方を教えてもらえませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川母",
+       "text": "もちろんいいですよ。まず、野菜と肉を好きな大きさに切ります。そして、肉を鍋で炒めます。次に、鍋に水と野菜を入れて煮ます。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "肉を炒めてから、煮るんですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "西川母",
+       "text": "はい。沸騰したら、調味料を入れて、火を弱くして煮ます。だいたい20分ぐらい、野菜がやわらかくなるまで煮たら、できあがりです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ありがとうございます。今度、家で作ってみます！",
+       "register": "polite"
+      }
+     ]
     },
     {
      "no": 1,

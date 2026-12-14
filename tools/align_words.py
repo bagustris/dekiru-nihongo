@@ -1,13 +1,17 @@
 #!/usr/bin/env python3
 """Word-level forced alignment of every scripted track, via sherox (CTC, ONNX).
 
-Usage: align_words.py [book ...] [--track 7024083/002] [--force]
+Usage: align_words.py [book ...] [--track 7024083/002] [--force | --check]
 Needs: work/16k/<book>/<track>.wav (tools/resample_16k.sh), the Japanese hiragana CTC
 model in work/models/ja-hiragana (see tools/fetch_align_model.sh), and ../sherox.
 Writes data/align/<book>/<track>.json:
   {"lines": [[[c0, c1, start, end], ...], ...], "unaligned": n}
 one list per script line (same order as lesson lines); [c0,c1) are character offsets
 into that line's `text`, times are seconds (null when the word could not be aligned).
+Existing files are kept unless --force is given or they are stale, i.e. the line count or
+the word offsets no longer match the script text. --check only lists stale/missing tracks
+(no model needed; exit status 1 if any). A same-length character swap keeps the offsets
+valid and is not detected; use --track ... --force to re-time it.
 Textless tracks are skipped (they have no reference text). build_data.py merges this
 into data/lessons/ as `w` on each line.
 """
@@ -86,6 +90,16 @@ def units(text):
     return out
 
 
+def is_stale(out, per_line):
+    """True if `out` is unreadable or its word offsets differ from those of the current text."""
+    try:
+        stored = json.loads(out.read_text())["lines"]
+        offsets = [[w[:2] for w in row] for row in stored]
+    except (OSError, ValueError, KeyError, TypeError):
+        return True
+    return offsets != [[[c0, c1] for c0, c1, _ in us] for us in per_line]
+
+
 def read_wav(path):
     with wave.open(str(path)) as w:
         assert w.getframerate() == 16000 and w.getnchannels() == 1, f"{path}: need 16 kHz mono"
@@ -108,18 +122,27 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("books", nargs="*", default=["7024083", "7024084"])
     ap.add_argument("--track", help="e.g. 7024083/002")
-    ap.add_argument("--force", action="store_true")
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--force", action="store_true")
+    mode.add_argument("--check", action="store_true", help="only list stale/missing tracks")
     a = ap.parse_args()
 
-    from sherox.alignment import get_backend
-    backend = get_backend("ctc", model_dir=str(MODEL_DIR), num_threads=8, language="ja")
-
-    total = bad = 0
+    backend = None  # loaded on the first track that needs it
+    total = bad = pending = matched = failed = 0
     for book, track, lines in tracks(a.books, a.track):
         out = ROOT / "data" / "align" / book / f"{track}.json"
-        if out.exists() and not a.force:
-            continue
+        matched += 1
         per_line = [units(ln["text"]) for ln in lines]
+        state = "missing" if not out.exists() else "stale" if is_stale(out, per_line) else None
+        if state is None and not a.force:
+            continue
+        if a.check:
+            pending += 1
+            print(f"{state}: {book}/{track}")
+            continue
+        if backend is None:
+            from sherox.alignment import get_backend
+            backend = get_backend("ctc", model_dir=str(MODEL_DIR), num_threads=8, language="ja")
         flat = [u for us in per_line for u in us]
         wav = ROOT / "work" / "16k" / book / f"{track}.wav"
         try:
@@ -127,6 +150,9 @@ def main():
             assert len(res) == len(flat)
         except Exception as e:  # noqa: BLE001 - keep going, report at the end
             print(f"FAIL {book}/{track}: {e}", file=sys.stderr)
+            failed += 1
+            if state == "stale":  # no highlight is better than one on the wrong characters
+                out.unlink()
             continue
         k, words, miss = 0, [], 0
         for us in per_line:
@@ -143,7 +169,14 @@ def main():
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(json.dumps({"lines": words, "unaligned": miss}, separators=(",", ":")) + "\n")
         print(f"{book}/{track}: {len(flat)} words, {miss} unaligned", flush=True)
+    if a.track and not matched:
+        sys.exit(f"error: no scripted track matches --track {a.track}")
+    if a.check:
+        print(f"{pending} track(s) need alignment")
+        sys.exit(1 if pending else 0)
     print(f"done: {total} words, {bad} unaligned")
+    if failed:
+        sys.exit(f"error: {failed} track(s) failed to align")
 
 
 if __name__ == "__main__":

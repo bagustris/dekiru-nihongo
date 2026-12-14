@@ -9,10 +9,124 @@
    "items": [
     {
      "track": "109",
-     "kind": "listen",
-     "textless": true,
-     "lines": [],
-     "bookPage": 118
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン、パク、木村",
+       "text": "アンナさん、こんにちは。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "こんにちは。どうぞ入ってください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "ありがとうございます。素敵な部屋ですね。わあ、かわいいテーブル。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そのテーブル、西川さんのお母さんからいただいたんですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、きれいな絵が飾ってあるね。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "あ、その絵も西川さんのお母さんがくださったんだ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "へえ、いいねえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "アンナさん、これ、中国の料理。今日はパーティーだからいろいろ作って来たよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "わあ、ワンさん、ありがとう。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "アンナさん、私はチヂミを持って来たよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "ちぢみ？",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "韓国のお好み焼き。",
+       "register": "casual"
+      },
+      {
+       "speaker": "木村",
+       "text": "わあ、おいしそうですね。はい、これどうぞ。私はバナナケーキを作って来ました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "あ、ありがとうございます。ああ、いいにおいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "ご飯のあとで食べましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク・ワン",
+       "text": "はーい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "じゃあ、皆さん、乾杯！",
+       "register": "casual"
+      },
+      {
+       "speaker": "みんな",
+       "text": "乾杯！",
+       "register": "casual"
+      },
+      {
+       "speaker": "木村",
+       "text": "わ、おいしい！ワンさんもパクさんも料理が上手ですね。よく作るんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "はい、私は料理が好きなので、いろんな人に作り方を教えてもらって、よく作ります。……パクさん、このチヂミ、おいしい。どうやって作るの？",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "簡単だよ。じゃ、今度教えてあげる。ワンさん、私にもこの料理の作り方、教えて。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "うん、いいよ。",
+       "register": "casual"
+      }
+     ]
     },
     {
      "no": 1,

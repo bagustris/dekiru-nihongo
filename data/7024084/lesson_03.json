@@ -9,10 +9,89 @@
    "items": [
     {
      "track": "040",
-     "kind": "listen",
-     "textless": true,
-     "lines": [],
-     "bookPage": 54
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "アンナ",
+       "text": "ナタポンさんはこの学校を卒業したら、どうしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "私は国の父の会社で通訳の仕事をするつもりです。アンナさんは？",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "専門学校に進学するつもりです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "へえ。何の勉強をしますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "お菓子の勉強をしたいと思っています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "お菓子ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "はい。将来、パティシエになりたいので、お菓子の勉強をするために、専門学校へ行くつもりです。それで今度、見学に行ってみようと思っています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ナタポン",
+       "text": "そうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ジャン",
+       "text": "はじめまして。ケーキコースのジャンと申します。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "アンナと申します。よろしくお願いします。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ジャン",
+       "text": "こちらこそ。これは今日の授業で作ったケーキです。どうぞ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ、すごいですね。いただきます。……わあ！おいしいです。あのう、ジャンさんは、どうしてこの学校を選んだんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ジャン",
+       "text": "そうですねえ。お菓子の学校はいろいろありますが、この学校の体験授業がいちばんおもしろかったんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "へえ、そうなんですか。私もこの学校で勉強をしたいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ジャン",
+       "text": "そうですか。入学試験は10月ですよ。頑張ってください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "10月……。もうすぐですね。すぐ準備を始めなければなりませんね。頑張ります。今日はありがとうございました。",
+       "register": "polite"
+      }
+     ]
     },
     {
      "no": 1,

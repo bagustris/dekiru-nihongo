@@ -9,10 +9,159 @@
    "items": [
     {
      "track": "084",
-     "kind": "listen",
-     "textless": true,
-     "lines": [],
-     "bookPage": 90
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "パク",
+       "text": "今度の夏休みにどこか旅行に行きませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "いいですね。どこへ行きましょうか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "東北はどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "とうほく？",
+       "register": "casual"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "ここですよ。新幹線でも行けますよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "へえ、そうなんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "夏、涼しいし、おいしいものもたくさんあるし、それに、温泉にも入れるそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "へえ、そうなんですか。楽しそうですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "いいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "じゃ、あとでインターネットで調べてみませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうしましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "旅行のパンフレットをたくさんもらって来ましたよ。どのツアーがいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "ドキドキツアーはどうですか。安いですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "あ、でも、キラキラツアーもいいですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "いいですね。どっちがいいですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですねえ、値段が安いのはドキドキツアーですね。でも、部屋が広いのはキラキラツアーですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "うーん、どっちもいいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "じゃ、温泉もあるし、料理もおいしそうだし、ドキドキツアーにしませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですね。ドキドキツアーにしましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうしましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "旅行は何日から行きましょうか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "10日からはどうですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "いいですね。でも、夏休みは混みそうですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "早く予約したほうがいいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "マルコ",
+       "text": "じゃ、私が予約しておきますね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "お願いします。秋田はうどんがおいしいそうなので、私は旅行の前にうどんのおいしい店を探しておきますね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "あ、私はガイドブックを買っておきましょうか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "もう友達から借りてありますから、大丈夫ですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか、どうもありがとう。",
+       "register": "polite"
+      }
+     ]
     },
     {
      "no": 1,

@@ -9,10 +9,109 @@
    "items": [
     {
      "track": "207",
-     "kind": "listen",
-     "textless": true,
-     "lines": [],
-     "bookPage": 200
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "メアリー",
+       "text": "木村さん、あれは何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "ああ、あれは節分の豆ですよ。来週は節分ですから。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "せつぶん？せつぶんって何ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "節分というのは、1年の健康を祈る行事ですよ。昔は、節分の次の日が1年の初めの日でした。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "へえ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "木村",
+       "text": "鬼に豆を投げて、悪いものを外に出します。投げたあとで、年の数だけ豆を食べると病気にならないと言われています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "おもしろいですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "メアリーさんの国にも、節分のような行事がありますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "そうですね。ハロウィンは節分のような行事ですよ。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "え？ハロウィンが？",
+       "register": "casual"
+      },
+      {
+       "speaker": "メアリー",
+       "text": "はい。この日は昔、1年の終わりの日で、悪いものがこの世界に入ってくると言われていました。その悪いものがいなくなるように、ジャック・オ・ランタンというカボチャの提灯を作って飾るんです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "木村",
+       "text": "へえ、ハロウィンってそういう日だったんですね。おもしろいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "パクさんの誕生日プレゼント、どうしよう。何をあげたらいいと思う？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうだね。どうしようか。山口さん、何がいいと思う？",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "ハンカチなんかどう？",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "えっ、ハンカチ？ハンカチはちょっと……。ハンカチは別れをイメージする物だから……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そっか。じゃ、何をあげたらいいかな。",
+       "register": "casual"
+      },
+      {
+       "speaker": "山口",
+       "text": "あ、そうだ。パクさん、お弁当箱をほしがっていたよ。",
+       "register": "casual"
+      },
+      {
+       "speaker": "アンナ",
+       "text": "そうなんだ。じゃ、お弁当箱にする？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "うん、いいね。見に行こう。",
+       "register": "casual"
+      }
+     ]
     },
     {
      "no": 1,

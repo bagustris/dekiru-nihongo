@@ -9,10 +9,124 @@
    "items": [
     {
      "track": "069",
-     "kind": "listen",
-     "textless": true,
-     "lines": [],
-     "bookPage": 78
+     "kind": "script",
+     "lines": [
+      {
+       "speaker": "ワン",
+       "text": "パクさーん！",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "あ、ワンさん、どうしたんですか。遅かったですね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "はい。すみませんでした。電車に乗ったら、すぐ事故で止まってしまって……。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "そうですか。大変でしたね。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "あ、かばん！",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "えっ？",
+       "register": "casual"
+      },
+      {
+       "speaker": "ワン",
+       "text": "電車にかばんを忘れてしまいました。",
+       "register": "polite"
+      },
+      {
+       "speaker": "パク",
+       "text": "さっきの電車ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "はい。どうしよう……。",
+       "register": "casual"
+      },
+      {
+       "speaker": "パク",
+       "text": "どこかの駅にあるかもしれませんよ。あそこの窓口で聞いてみましょう。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "あのう、すみません。電車にかばんを忘れてしまったんですが、今どこにあるか、調べていただけませんか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "駅員",
+       "text": "どの電車ですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "10分前に1番線から出た東京行きの電車です。改札を出たあとで、気がついて……。",
+       "register": "polite"
+      },
+      {
+       "speaker": "駅員",
+       "text": "何号車に乗っていたか、覚えていますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ええと、3号車だと思います。",
+       "register": "polite"
+      },
+      {
+       "speaker": "駅員",
+       "text": "そうですか。どんなかばんですか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "緑の大きいかばんです。右と左にポケットが1つずつ付いていて……、持つところは白です。中に、今日買った服が入っています。",
+       "register": "polite"
+      },
+      {
+       "speaker": "駅員",
+       "text": "そうですか。調べてみますから、少々お待ちください。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "はい。",
+       "register": "casual"
+      },
+      {
+       "speaker": "駅員",
+       "text": "……ありましたよ。今、ふじみ駅の窓口にあるそうです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "ふじみ駅ですか。ここからどのくらいかかりますか。",
+       "register": "polite"
+      },
+      {
+       "speaker": "駅員",
+       "text": "そうですねえ。15分くらいです。",
+       "register": "polite"
+      },
+      {
+       "speaker": "ワン",
+       "text": "そうですか。ありがとうございます。",
+       "register": "polite"
+      }
+     ]
     },
     {
      "no": 1,
