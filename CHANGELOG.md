@@ -14,6 +14,8 @@ source of truth for the app version.
 ### Fixed
 - The book's `⋮` scene-break mark no longer appears in scripts or their casual/polite
   and Kansai variants, where it also disturbed word highlighting.
+- Downloaded audio and lessons are no longer discarded when the app updates, so they
+  stay available offline. Only this app's caches are cleaned up.
 
 ## [0.2.2]
 

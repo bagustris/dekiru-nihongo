@@ -57,6 +57,8 @@ js/player.js     Single shared <audio>, queue, auto-next, speed
 js/app.js        Hash router (#/ , #/b/<book>/<lesson>), rendering via h() (textContent only)
 sw.js            Stale-while-revalidate; CORE_ASSETS mirrors index.html. Audio/lesson data are
                  cached on first fetch by the generic fetch handler.
+                 Audio lives in `AUDIO_CACHE`, which survives updates: bump it only when
+                 existing files under audio/ change. Delete only `dekiru-nihongo-*` caches.
 ```
 
 Variant visibility is CSS-driven (`body.show-alt`, `.show-kansai`, `.hide-speaker`), so toggling
