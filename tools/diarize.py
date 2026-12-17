@@ -45,7 +45,8 @@ MIN_SAMPLES = int(0.3 * SR)             # shorter clips are zero-padded to this 
 # of their neighbours on the typed tracks, so they follow the larger scripted set.
 THR = 0.5         # cosine distance at which average-linkage clusters stop merging
 MIN_DUR = 1.0     # seconds: shorter pieces ('はい') embed poorly; they join the nearest voice afterwards
-KMIN = 2          # every listening track is a conversation: never fewer than two voices
+KMIN = 2          # most listening tracks are conversations: at least two voices, unless the split is weak (SPLIT_H)
+SPLIT_H = 0.4     # a track whose strongest split is below this cosine distance is one speaker (a monologue), see cluster()
 ABSORB = 1.5      # seconds of strong speech: a voice with less is a shard of another and merges into its nearest voice
 
 
@@ -90,7 +91,7 @@ def piece_spans(segs):
     return out
 
 
-def cluster(spans, embs, thr=THR, min_dur=MIN_DUR, kmin=KMIN, absorb=ABSORB):
+def cluster(spans, embs, thr=THR, min_dur=MIN_DUR, kmin=KMIN, absorb=ABSORB, split_h=SPLIT_H):
     """Voice id per span (0-based, numbered by first appearance)."""
     from scipy.cluster.hierarchy import fcluster, linkage
     n = len(spans)
@@ -106,7 +107,7 @@ def cluster(spans, embs, thr=THR, min_dur=MIN_DUR, kmin=KMIN, absorb=ABSORB):
     else:
         z = linkage(e[strong], "average", metric="cosine")
         f = fcluster(z, thr, "distance")
-        if f.max() < kmin <= len(strong):
+        if f.max() < kmin <= len(strong) and z[-1, 2] >= split_h:   # a weak best split is no second speaker
             f = fcluster(z, kmin, "maxclust")
         lab = np.empty(n, dtype=int)
         lab[strong] = f - 1
@@ -173,7 +174,7 @@ def line_data():
                 yield book, t, spk, spans, embs
 
 
-def evaluate(thr, min_dur, kmin, limit=0, absorb=ABSORB):
+def evaluate(thr, min_dur, kmin, limit=0, absorb=ABSORB, split_h=SPLIT_H):
     """Per-line speaker accuracy on scripted tracks, voices matched to true speakers one-to-one (Hungarian), so
     over-splitting a voice costs accuracy. Also the accuracy of alternating A/B per true line, for reference."""
     from scipy.optimize import linear_sum_assignment
@@ -188,7 +189,7 @@ def evaluate(thr, min_dur, kmin, limit=0, absorb=ABSORB):
 
     n = tot = ok = alt = exact = 0
     for _, _, spk, spans, embs in line_data():
-        lab = cluster(spans, embs, thr, min_dur, kmin, absorb)
+        lab = cluster(spans, embs, thr, min_dur, kmin, absorb, split_h)
         ok += hung(spk, lab)
         alt += hung(spk, [i % 2 for i in range(len(spk))])
         exact += len(set(lab)) == len(set(spk))
@@ -206,6 +207,7 @@ def main():
     ap.add_argument("--thr", type=float, default=THR)
     ap.add_argument("--min-dur", type=float, default=MIN_DUR)
     ap.add_argument("--kmin", type=int, default=KMIN, help="fewest voices to return")
+    ap.add_argument("--split-h", type=float, default=SPLIT_H, help="below this cosine distance the best 2-way split is not a second speaker")
     ap.add_argument("--absorb", type=float, default=ABSORB, help="merge voices with less than this many seconds of strong speech")
     ap.add_argument("--limit", type=int, default=0, help="--eval: stop after this many tracks")
     ap.add_argument("-v", "--verbose", action="store_true")
@@ -213,7 +215,7 @@ def main():
     global EMB_MODEL
     EMB_MODEL = MODELS / a.model
     if a.eval:
-        n, ok, alt, tot, exact = evaluate(a.thr, a.min_dur, a.kmin, a.limit, a.absorb)
+        n, ok, alt, tot, exact = evaluate(a.thr, a.min_dur, a.kmin, a.limit, a.absorb, a.split_h)
         print(f"thr={a.thr} min_dur={a.min_dur} kmin={a.kmin}: {n} tracks, line accuracy {ok}/{tot} = {ok / max(tot, 1):.3f}, "
               f"speaker count exact on {exact}/{n}; alternating A/B with true line breaks {alt / max(tot, 1):.3f}")
         return
@@ -236,7 +238,7 @@ def main():
                 segs = [s for s in json.load(open(f))["segments"] if s["text"].strip()]
                 spans = piece_spans(segs)
                 ex = ex or extractor()
-                voices = cluster(spans, embed(ex, audio(book, t), spans), a.thr, a.min_dur, a.kmin, a.absorb)
+                voices = cluster(spans, embed(ex, audio(book, t), spans), a.thr, a.min_dur, a.kmin, a.absorb, a.split_h)
                 out.parent.mkdir(parents=True, exist_ok=True)
                 tmp = out.with_name(out.name + ".tmp")   # atomic, like label_asr.py
                 tmp.write_text(json.dumps({"asr": segs_sha(segs), "pieces": voices}) + "\n")
