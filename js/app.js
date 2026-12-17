@@ -195,9 +195,10 @@ Player.onChange((s) => {
   document.querySelectorAll('.item').forEach((n) => {
     n.classList.remove('active');
     const icon = n.querySelector('.play');
-    icon.setAttribute('aria-pressed', 'false');
-    icon.setAttribute('aria-label', `Play track ${n.querySelector('.track')?.textContent || ''}`);
-    icon.textContent = '▶';
+    if (icon) {
+      icon.setAttribute('aria-pressed', 'false');
+      icon.textContent = '▶';
+    }
   });
   const visible = s.item && s.index >= 0;
   el.playerBar.classList.toggle('hidden', !visible);
@@ -206,9 +207,10 @@ Player.onChange((s) => {
   if (!visible) return;
   s.item.el.classList.add('active');
   const icon = s.item.el.querySelector('.play');
-  icon.setAttribute('aria-pressed', s.playing ? 'true' : 'false');
-  icon.setAttribute('aria-label', `${s.playing ? 'Pause' : 'Play'} track ${s.item.el.querySelector('.track')?.textContent || ''}`);
-  icon.textContent = s.playing ? '⏸' : '▶';
+  if (icon) {   // fixed label + aria-pressed: the state is announced once
+    icon.setAttribute('aria-pressed', s.playing ? 'true' : 'false');
+    icon.textContent = s.playing ? '⏸' : '▶';
+  }
   s.item.el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   el.playerLabel.textContent = s.item.label;
   el.playerToggle.textContent = s.playing ? '⏸' : '▶';
