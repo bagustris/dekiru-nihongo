@@ -397,13 +397,13 @@ html, body {
 .count { color: var(--muted); font-size: .85em; }
 .lesson-title { margin: .5rem 0; }
 .notice { font-size: .8rem; color: var(--muted); border-left: 3px solid var(--accent); padding-left: .6rem; }
-.item { border: 1px solid var(--border); border-radius: 8px; padding: .6rem .8rem; margin: .6rem 0; cursor: pointer; }
-.item:hover { border-color: var(--accent); }
+.item { border: 1px solid var(--border); border-radius: 8px; padding: .6rem .8rem; margin: .6rem 0; }
 .item.active { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
 .item .w { border-radius: 3px; transition: background-color .08s; }
 .item .w.now { background: color-mix(in srgb, var(--accent) 28%, transparent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 28%, transparent); }
 .item-head { display: flex; gap: .5rem; align-items: center; color: var(--muted); font-size: .8rem; margin-bottom: .3rem; }
-.item .play { color: var(--accent); }
+.item .play { color: var(--accent); background: none; border: 0; padding: .1rem .3rem; font: inherit; font-size: 1rem; cursor: pointer; border-radius: 4px; }
+.item .play:hover { background: color-mix(in srgb, var(--accent) 15%, transparent); }
 .line { margin: .35rem 0; line-height: 1.7; }
 .speaker { display: inline-block; min-width: 4.5em; margin-right: .4rem; color: var(--muted); font-size: .85em; }
 .speaker::after { content: '：'; }

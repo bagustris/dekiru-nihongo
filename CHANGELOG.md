@@ -9,6 +9,18 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [0.2.4]
+
+### Changed
+- Audio now plays only when the ▶ button is pressed, not when tapping anywhere on the track card (so text can be selected or tapped freely).
+
+### Fixed
+- The と in the filler ええと is no longer highlighted as a particle.
+- か and も in かもしれない, and in the clipped clause-final かも, are no longer highlighted as particles (fixed expression).
+- Only the real filler ええと/ええっと/えーと loses its と highlight; particles after other interjections stay highlighted.
+- The home-page hint now says to press ▶ (tapping a script no longer plays audio); かも知れない is recognised like かもしれない.
+- The ▶ button keeps a fixed label and announces its state through `aria-pressed` only.
+
 ## [0.2.3]
 
 ### Fixed
