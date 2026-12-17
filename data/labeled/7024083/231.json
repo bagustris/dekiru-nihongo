@@ -1,4 +1,5 @@
 {
+ "sha1": "bbf47cec1cb32ccbe5db29c654b77d648ad90d72",
  "lines": [
   {
    "speaker": "A",
@@ -101,7 +102,7 @@
    "src": "script"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "この赤い薬はご飯を食べる前に",
    "src": "guess"
   },

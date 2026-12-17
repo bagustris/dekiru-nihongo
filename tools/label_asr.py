@@ -9,6 +9,7 @@ lesson's scripted lines; a near-exact match takes that line's speaker (src "scri
 more often than right. data/asr/ is never edited; build_data.py prefers this file. Deterministic.
 Run with .venv/bin/python.
 """
+import hashlib
 import json
 import re
 from difflib import SequenceMatcher
@@ -20,6 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 tagger = fugashi.Tagger()
 MIN_LEN = 6        # normalised chars: shorter pieces are too generic to anchor on a script line
 MIN_RATIO = 0.88
+FAR_LEN = 10       # normalised chars needed to anchor on a line far from the last match
 WINDOW = 14        # how far ahead of the last match (in script lines) to look
 SHOP = re.compile(r"いらっしゃいませ|お待ちください")
 SHOP_ROLES = ("店員", "駅員", "運転手")
@@ -50,10 +52,6 @@ def name_in(text, cast):
     return None
 
 
-def addressee(text, cast):
-    return {n for n in cast if len(n) >= 2 and (n + "さん" in text or n.translate(VOICE)[:1] + n[1:] + "さん" in text)}
-
-
 def scene_lines(lesson, sec_id):
     sec_first = [s for s in lesson["sections"] if s["id"] == sec_id]
     pool = sec_first + [s for s in lesson["sections"] if s["id"] != sec_id]
@@ -73,6 +71,9 @@ def label_track(segs, script, cast):
         ps.extend(parts)
     lab = [None] * len(ps)
     ptr = 0
+    who = {}   # script text -> speakers who say it; generic lines (ありがとうございます) are ambiguous, never anchors
+    for spk, txt in script:
+        who.setdefault(txt, set()).add(spk)
     for i, p in enumerate(ps):
         k = kana(p)
         if len(k) < MIN_LEN:
@@ -80,12 +81,12 @@ def label_track(segs, script, cast):
         best = (0, None)
         for j in range(max(0, ptr - 2), min(len(script), ptr + WINDOW)):
             r = SequenceMatcher(None, k, script[j][1]).ratio()
-            if r > best[0]:
+            if r > best[0] and len(who[script[j][1]]) == 1:
                 best = (r, j)
-        if best[0] < 0.8:   # outside the expected window only a near-exact match counts
+        if best[0] < MIN_RATIO and len(k) >= FAR_LEN:   # outside the expected window: long pieces only
             for j in range(len(script)):
                 r = SequenceMatcher(None, k, script[j][1]).ratio()
-                if r > best[0] and r >= 0.85:
+                if r > best[0] and len(who[script[j][1]]) == 1:
                     best = (r, j)
         if best[1] is not None and best[0] >= MIN_RATIO:
             lab[i] = (script[best[1]][0], "script")
@@ -110,13 +111,17 @@ def label_track(segs, script, cast):
     for i, p in enumerate(ps):
         if lab[i]:
             spk, src = lab[i]
-            if spk in "AB":
-                ab = 1 if spk == "A" else 0
+            ab = 0   # after a named line the guessed A/B alternation restarts at A
         else:
             spk, src = "AB"[ab % 2], "guess"
             ab += 1
         out.append((p, spk, src))
     return out
+
+
+def fingerprint(segs):
+    """Hash of the ASR texts the labels were made from; build_data.py ignores labels once data/asr/ changes."""
+    return hashlib.sha1("\n".join(s["text"] for s in segs if s["text"].strip()).encode()).hexdigest()
 
 
 def main():
@@ -139,7 +144,7 @@ def main():
                         stats[how] += 1
                     out = ROOT / "data" / "labeled" / book / f"{it['track']}.json"
                     out.parent.mkdir(parents=True, exist_ok=True)
-                    out.write_text(json.dumps({"lines": [{"speaker": s, "text": t, "src": h} for t, s, h in rows]},
+                    out.write_text(json.dumps({"sha1": fingerprint(segs), "lines": [{"speaker": s, "text": t, "src": h} for t, s, h in rows]},
                                               ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(stats)
 

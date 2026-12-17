@@ -12,7 +12,7 @@ source of truth for the app version.
 ## [0.2.7]
 
 ### Added
-- Auto-transcribed listening tracks now show speaker labels: a name where a line matches a scripted line of the same lesson or the speaker introduces themselves, otherwise alternating A / B. These are guesses and are often wrong (`tools/label_asr.py` -> `data/labeled/`).
+- Auto-transcribed listening tracks now show speaker labels: a name where a line matches a scripted line of the same lesson or the speaker introduces themselves, otherwise alternating A / B. Guessed A/B labels are shown faded and italic; they are often wrong (`tools/label_asr.py` -> `data/labeled/`).
 
 ## [0.2.6]
 

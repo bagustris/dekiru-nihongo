@@ -1,4 +1,5 @@
 {
+ "sha1": "9599d9aadc7c4f72f625692b6eaa853ac1830548",
  "lines": [
   {
    "speaker": "ダニエル",
@@ -66,89 +67,89 @@
    "src": "guess"
   },
   {
-   "speaker": "アンナ",
+   "speaker": "B",
    "text": "はい、わかりました",
-   "src": "script"
+   "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "ゆっくり前へ行ってください",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "押さないでくださいね",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "見てください、パンダですよ",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "パンダが餌を食べています",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "かわいいですね",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "へー、ヘッツオーが水を飲んでいますよ",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "大きいですね",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "そうですね、あのーすみません",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "ここで写真を撮ってもいいですか?",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "ええ、いいですよ",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "もうすぐ12時になります",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "そろそろ昼ご飯を食べましょう",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "いいですね、私飲み物を買ってきます",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "はい、あのーここでお弁当を食べてもいいですか?",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "ああ、すみません。お弁当はあちらで食べてください。あちらにテーブルがありますから、芝生の中に入らないでくださいね。",
    "src": "guess"
   },
   {
-   "speaker": "アンナ",
+   "speaker": "B",
    "text": "はい、わかりました。",
-   "src": "script"
+   "src": "guess"
   }
  ]
 }

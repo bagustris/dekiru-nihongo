@@ -1,12 +1,13 @@
 {
+ "sha1": "4fb1d2a48e801973b74e1393fcd6bae55f22e745",
  "lines": [
   {
-   "speaker": "パク",
+   "speaker": "A",
    "text": "すみません、堺電機は何階ですか?",
-   "src": "script"
+   "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "4階です",
    "src": "guess"
   },
@@ -21,12 +22,12 @@
    "src": "script"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "あのー、すみません、スマートフォンはどこですか?",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "スマートフォンはあちらです",
    "src": "guess"
   },
@@ -41,17 +42,17 @@
    "src": "script"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "79,800円です",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "そうですか",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "そのスマートフォンはいくらですか?",
    "src": "guess"
   },
@@ -121,17 +122,17 @@
    "src": "guess"
   },
   {
-   "speaker": "店員",
-   "text": "ドイツのビールです",
-   "src": "script"
-  },
-  {
    "speaker": "A",
-   "text": "そうですかじゃあカレーを2つとビールを2つください",
+   "text": "ドイツのビールです",
    "src": "guess"
   },
   {
    "speaker": "B",
+   "text": "そうですかじゃあカレーを2つとビールを2つください",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
    "text": "カレーを2つとビールを2つですね",
    "src": "guess"
   },

@@ -1,4 +1,5 @@
 {
+ "sha1": "440bbbb654da2643dfb05dc6e8f6ee9b93b331a4",
  "lines": [
   {
    "speaker": "A",
@@ -41,112 +42,112 @@
    "src": "script"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "少し難しいですが面白いです",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "週末クラスメイトと一緒に図書館で勉強しています",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "そうですか",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "お待たせ",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "遅かったね",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "ごめんアルバイトがあったから",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "そっか大変だったね",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "西川さんこんばんは",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "こんばんは",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "お腹すいた",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "アンナさん何食べたい",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "はい、メニュー見せて",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "はい、これとこれ、あ、ビールも",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "西川さんは休みの日何をしますか?",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "そうですね、天気がいい時公園へサッカーをしに行きます",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "西川さんはいつサッカーを始めましたか?",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "小学生の時始めました",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "小学生の時テレビでワールドカップを見ました",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "とても面白かったですからサッカーが好きになりました",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "そうですか",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "今度の日曜日試合があります",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "じゃあみんなで試合を見に行きましょう",
    "src": "guess"
   }

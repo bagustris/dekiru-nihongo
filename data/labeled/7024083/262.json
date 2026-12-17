@@ -1,4 +1,5 @@
 {
+ "sha1": "03f06083edda7cf994f56bd2b653d6773ca625d1",
  "lines": [
   {
    "speaker": "A",
@@ -16,47 +17,47 @@
    "src": "guess"
   },
   {
-   "speaker": "パク",
+   "speaker": "B",
    "text": "あ、本当だ",
-   "src": "script"
+   "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "あそこに駐輪場がありますから、止めに行きましょう",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "はい、パクさん、この駐輪場の料金はいくらですか",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "1日150円です。あ、でも最初の2時間は無料ですから、お金を払わなくてもいいですよ",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "へえ、そうなんですか。駅の前に自転車を止めることができませんから、不便ですね",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "そうですね。でも駅の前を歩くとき危なくないですから、いいと思います",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "そうですね",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "いろいろな商品がありますね",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "そうですね",
    "src": "guess"
   },
@@ -66,22 +67,22 @@
    "src": "script"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "ああそれはおにぎりを作るときに使うものですよ",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "へえ",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "この中にご飯を入れてボタンを押すとおいしいおにぎりを作ることができます",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "へえいいですね",
    "src": "guess"
   }

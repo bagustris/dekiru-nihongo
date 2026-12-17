@@ -129,7 +129,7 @@ function jpEl(ln, words) {
 function lineEl(ln, words) {
   const polite = ln.register === 'polite';
   return h('div', { class: 'line' },
-    ln.speaker && h('span', { class: 'speaker' }, ln.speaker),
+    ln.speaker && h('span', { class: ln.guess ? 'speaker guess' : 'speaker' }, ln.speaker),
     jpEl(ln, words),
     ln.alt && variantBlock('alt', polite ? '普通体 casual' : '丁寧体 teineigo', ln.alt),
     ln.kansai && variantBlock('kansai', '関西弁 Kansai', ln.kansai));

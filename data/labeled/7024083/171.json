@@ -1,4 +1,5 @@
 {
+ "sha1": "525036cf3dddc01ed8afa394c03cac360acbbb88",
  "lines": [
   {
    "speaker": "A",
@@ -16,37 +17,37 @@
    "src": "cue"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "パクさんは学生ですか",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "はい日本語学校で日本語を勉強しています",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "へー日本語の勉強はどうですか",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "少し難しいです",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "でもいろいろな国のクラスメイトと日本語で話しますから楽しいです",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "そうですか",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "パクさんの趣味は何ですか",
    "src": "guess"
   },

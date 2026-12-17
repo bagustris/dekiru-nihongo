@@ -9,6 +9,7 @@ data/particles/<book>/lesson_NN.json particle ranges (tools/tag_particles.py) ->
   -> data/lessons/<book>/lesson_NN.json   (what the app fetches)
   -> data/books.json
 """
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -50,8 +51,13 @@ def build_book(book):
                 if it.get("textless"):
                     lab = load(D / "labeled" / book / f"{it['track']}.json")   # tools/label_asr.py: guessed speakers
                     asr = load(D / "asr" / book / f"{it['track']}.json")
+                    sha = asr and hashlib.sha1("\n".join(s["text"] for s in asr["segments"] if s["text"].strip()).encode()).hexdigest()
+                    if lab and asr and lab.get("sha1") != sha:
+                        print(f"warning: data/labeled/{book}/{it['track']}.json is stale (data/asr changed); rerun tools/label_asr.py")
+                        lab = None
                     if lab:
-                        it["lines"] = [{"speaker": s["speaker"], "text": s["text"], "register": register(s["text"]), "asr": True}
+                        it["lines"] = [{"speaker": s["speaker"], "text": s["text"], "register": register(s["text"]), "asr": True,
+                                        **({"guess": True} if s.get("src") == "guess" else {})}
                                        for s in lab["lines"] if s["text"].strip()]
                     elif asr:
                         it["lines"] = [{"speaker": "", "text": s["text"], "register": register(s["text"]), "asr": True}

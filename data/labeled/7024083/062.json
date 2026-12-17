@@ -1,4 +1,5 @@
 {
+ "sha1": "e967627aee055f55d6c534c4ab9cb70f3104b5c8",
  "lines": [
   {
    "speaker": "パク",
@@ -41,32 +42,32 @@
    "src": "script"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "アユタヤ",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "アユタヤはどんなところですか",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "静かなところです",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "そしてきれいです",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "古いお寺や大きい川などがあります",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "お寺は夜とてもきれいです",
    "src": "guess"
   },
@@ -76,32 +77,32 @@
    "src": "script"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "果物もたくさんあります",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "タイの果物はとてもおいしいですよ",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "へー",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "タイは11月から5月まで雨が少ないです",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "ぜひタイへ来てください",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "はい、ありがとうございます",
    "src": "guess"
   }

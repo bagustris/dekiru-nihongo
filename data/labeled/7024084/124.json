@@ -1,4 +1,5 @@
 {
+ "sha1": "d72b0469162328b0456ea9e02053d1e47fbb4ce3",
  "lines": [
   {
    "speaker": "A",
@@ -61,32 +62,32 @@
    "src": "guess"
   },
   {
-   "speaker": "中村",
+   "speaker": "A",
    "text": "よかったですね",
-   "src": "script"
+   "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "はい",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "引っ越しの時も鈴木さんに車で荷物を運んでもらって本当に嬉しかったです",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "そうですか今住んでいる部屋ですか",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "はい明るくていい部屋です",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "ご視聴ありがとうございました",
    "src": "guess"
   }

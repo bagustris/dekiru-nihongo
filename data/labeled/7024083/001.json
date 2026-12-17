@@ -1,4 +1,5 @@
 {
+ "sha1": "542eb354de2913526970844bbad1be974b04a739",
  "lines": [
   {
    "speaker": "A",
@@ -36,37 +37,37 @@
    "src": "cue"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "カルロスさんお国はどちらですか",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "ブラジルです",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "そうですか",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "カルロスさんは学生ですか",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "いいえ学生じゃありません",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "会社員です",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "パクさんは学生ですか",
    "src": "guess"
   },
@@ -91,9 +92,9 @@
    "src": "script"
   },
   {
-   "speaker": "ワン",
+   "speaker": "A",
    "text": "わあ同じですね",
-   "src": "script"
+   "src": "guess"
   }
  ]
 }

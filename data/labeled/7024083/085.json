@@ -1,4 +1,5 @@
 {
+ "sha1": "0ecf758830ab033798c3fe64ed25f51037ab9b6b",
  "lines": [
   {
    "speaker": "アンナ",
@@ -36,47 +37,47 @@
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "ナタポン",
    "text": "マルコさんは日曜日どこかへ行きましたか?",
-   "src": "guess"
+   "src": "script"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "はい、箱根へ行きました。",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "へー、友達と行きましたか?",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "いいえ、一人で行きました",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "友達は仕事でしたから",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "そうですか、箱根で何をしましたか?",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "温泉に入りました、とても気持ちが良かったです",
    "src": "guess"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "マルコさんは温泉が好きですか?",
    "src": "guess"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "はい、また行きたいです",
    "src": "guess"
   }
