@@ -1,15 +1,15 @@
 {
- "sha1": "f1f5a8ce03bd7e533b307645547c81ea8f3ca682",
+ "sha1": "d77c486794925210f4799f01405fe470c8481c1f",
  "lines": [
   {
    "speaker": "A",
    "text": "こんにちは",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "カルロス",
    "text": "あっこんにちは",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "パク",
@@ -17,19 +17,19 @@
    "src": "cue"
   },
   {
-   "speaker": "A",
+   "speaker": "パク",
    "text": "韓国から来ました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "パク",
    "text": "どうぞよろしくお願いします",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "カルロス",
    "text": "こちらこそどうぞよろしくお願いします",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "カルロス",
@@ -39,37 +39,37 @@
   {
    "speaker": "A",
    "text": "カルロスさんお国はどちらですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "カルロス",
    "text": "ブラジルです",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "そうですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "カルロスさんは学生ですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "カルロス",
    "text": "いいえ学生じゃありません",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "カルロス",
    "text": "会社員です",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "カルロス",
    "text": "パクさんは学生ですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "パク",
@@ -77,14 +77,14 @@
    "src": "script"
   },
   {
-   "speaker": "A",
+   "speaker": "カルロス",
    "text": "そうですかパクさんの趣味は何ですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "私の趣味は旅行と映画です",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "カルロス",
@@ -94,7 +94,7 @@
   {
    "speaker": "A",
    "text": "わあ同じですね",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

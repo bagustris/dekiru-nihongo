@@ -1,110 +1,110 @@
 {
- "sha1": "8119ebe812c7f8a1305c36c7618adc7dcff29746",
+ "sha1": "dbc88ab855ae8310e1ed2daec581f01b7c6ffa76",
  "lines": [
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "キムさん、今度韓国へ旅行に行くんだけど、お土産に何を買ったらいいと思う?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "え、いつ行くの?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "今度の休み",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "へえ、そうなんだ。そうだな。クルタレがいいよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "E",
    "text": "え、クルタレ?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "うん。クルタレは昔王様がよく食べたお菓子なんだけど、韓国の人なら誰でも知ってるお菓子だよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "へえ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "このくらいの大きさで白くて丸い形",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "飴を細く伸ばして巻いて作ったお菓子",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "中にくるみやごまが入ってる",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "うんうん",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "冷たくしてお茶と一緒に食べるととても美味しいよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "へーどこで買えるの?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "どこでも買える",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "10個で500円くらい",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "ソウルのインサドンにはくるたれの店がいっぱいあるよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "店の前でくるたれを作っていて",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "それを見るのはとても面白いよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "へー",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "ソウルへ行ったらぜひインサドンへ行ってみて",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "うんそうするありがとう",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

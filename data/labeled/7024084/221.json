@@ -1,80 +1,80 @@
 {
- "sha1": "555d17b825832207ee011f1f5cd4cebb355f1728",
+ "sha1": "b70a284a3241d50b8d296c70f7190afbb827804e",
  "lines": [
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "山本さんは誰か好きな有名人がいますか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "そうですね私が好きなのは井上武彦という人です",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "へーどんな人ですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "スラムダンクという漫画を描いた人です",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "E",
    "text": "ああ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "井上さんは子供の時から絵を描くのが好きで高校生の頃将来は漫画家になろうと思っていたそうです",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "高校生の時バスケットボール部だった井上さんはバスケットボールをメジャーなスポーツにしたいと思ってバスケットボールの漫画を描くことにしました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "そうなんですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "スラムダンクの連載は1990年に始まりました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "漫画は大ヒットしてテレビでも放送されました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "そしてバスケットボールは日本でも人気のあるスポーツになりました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "2006年に井上さんはスラムダンク奨学金を作りました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "プロのバスケットボール選手になりたいと思っている高校生への支援を続けているそうです",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "へーそうですかすごいですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "はいこれからも井上さんの作品や活動を応援したいです",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

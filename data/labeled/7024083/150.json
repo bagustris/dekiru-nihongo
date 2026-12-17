@@ -1,5 +1,5 @@
 {
- "sha1": "56b8e8000ed8b4d5c17b567e9e77b7f0297de8ac",
+ "sha1": "461c170d47f7cf40897055e40c3ebdad614b202f",
  "lines": [
   {
    "speaker": "ワン",
@@ -9,62 +9,62 @@
   {
    "speaker": "A",
    "text": "三鷹に住んでいます",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "へー",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "三鷹はいいところですよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "そうですか、一人で住んでいますか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "いいえ、友達と二人で住んでいます",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "そうですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "あ、写真があります",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "この背が高い人です",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "へー、日本で何をしていますか?",
-   "src": "guess"
-  },
-  {
-   "speaker": "B",
-   "text": "今、大学で経済を勉強しています",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
-   "text": "そうですか",
-   "src": "guess"
+   "text": "今、大学で経済を勉強しています",
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
+   "text": "そうですか",
+   "src": "voice"
+  },
+  {
+   "speaker": "C",
    "text": "ナタポンさん、この人は誰ですか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "ダニエル",
@@ -72,9 +72,9 @@
    "src": "script"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "へー、お姉さんですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "ワン",
@@ -84,37 +84,37 @@
   {
    "speaker": "A",
    "text": "姉は優しくて日本語が上手です",
-   "src": "guess"
-  },
-  {
-   "speaker": "B",
-   "text": "今、バンコクの旅行会社で働いています",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
-   "text": "へー、そうですか",
-   "src": "guess"
+   "text": "今、バンコクの旅行会社で働いています",
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
+   "text": "へー、そうですか",
+   "src": "voice"
+  },
+  {
+   "speaker": "C",
    "text": "すごいですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "パクさん、そのカバン素敵ですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "これですか?誕生日に母にもらいました",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "へー、いいですね",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

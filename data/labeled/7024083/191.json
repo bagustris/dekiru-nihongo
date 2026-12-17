@@ -1,5 +1,5 @@
 {
- "sha1": "8e6289ad849079c52614243c8327d5338d772d22",
+ "sha1": "99bb5ce8c1be3977987a2733957fa723ec5c56ff",
  "lines": [
   {
    "speaker": "ダニエル",
@@ -7,24 +7,24 @@
    "src": "script"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "アンナさんはまだ来ていません",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "アンナさんに電話します",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "もしもしアンナさん今どこにいますか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "え?もしもし?パクさん?よく聞こえません",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "パク",
@@ -32,124 +32,124 @@
    "src": "script"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "あ、私は今駅の近くにいます",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "待ち合わせの場所へどうやって行きますか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "行き方を教えてください",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "前に高いビルが見えますか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "はい",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "ビルの前の道をまっすぐ行って",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "E",
    "text": "左に曲がってください",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "はい、わかりました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "F",
    "text": "ゆっくり前へ行ってください",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "F",
    "text": "押さないでくださいね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "見てください、パンダですよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "パンダが餌を食べています",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "かわいいですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "へー、ヘッツオーが水を飲んでいますよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "G",
    "text": "大きいですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "そうですね、あのーすみません",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "ここで写真を撮ってもいいですか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "H",
    "text": "ええ、いいですよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "もうすぐ12時になります",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "そろそろ昼ご飯を食べましょう",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "E",
    "text": "いいですね、私飲み物を買ってきます",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "はい、あのーここでお弁当を食べてもいいですか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "I",
    "text": "ああ、すみません。お弁当はあちらで食べてください。あちらにテーブルがありますから、芝生の中に入らないでくださいね。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "はい、わかりました。",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

@@ -1,105 +1,105 @@
 {
- "sha1": "6c34fb6fb4d8649115dadaf96b5395a6a63deb78",
+ "sha1": "5b7cca550651eb29a47b56e6d16d31bd3e193c6d",
  "lines": [
   {
    "speaker": "A",
    "text": "パクさん",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "はい、何ですか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "今度の土曜日、時間がありますか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "はい",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "上野でジャズのコンサートがあります。一緒に行きませんか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "ジャズ?ぜひ行きたいです",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "よかった",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "コンサートは何時からですか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "午後2時から4時までですよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "そうですか。じゃあコンサートの日、一緒に晩御飯を食べませんか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "いいですねパクさんは日本の食べ物で何が一番好きですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "お好み焼きが好きです",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "そうですか上野に美味しいお好み焼きの店がありますから一緒に行きませんか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "いいですね何時に会いますか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "一時はどうですか一時に上野駅で",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "はいいいですよ一時に上野駅ですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "あ、アンナさんJRと地下鉄とどちらがいいですか",
-   "src": "guess"
-  },
-  {
-   "speaker": "B",
-   "text": "そうですねJRの方がいいですよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
-   "text": "じゃあJRで行きますコンサート楽しみです",
-   "src": "guess"
+   "text": "そうですねJRの方がいいですよ",
+   "src": "voice"
   },
   {
    "speaker": "B",
+   "text": "じゃあJRで行きますコンサート楽しみです",
+   "src": "voice"
+  },
+  {
+   "speaker": "A",
    "text": "そうですねじゃあ今度の土曜日に",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

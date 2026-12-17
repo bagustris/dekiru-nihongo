@@ -1,110 +1,110 @@
 {
- "sha1": "2813aead9f622ad969150e30f77a93b199fef8e1",
+ "sha1": "3d30207e3129c0bdc2193924dabbbd6e3bc3edb4",
  "lines": [
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "メアリーさん、明日浅草で大きい花火大会があるそうですよ。よかったら一緒に行きませんか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "へー、いいですね。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "あ、パクさん、明日は天気が良くないそうですよ。花火大会は雨が降ってもありますか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "いいえ、雨が降ったら中止だそうです。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "そうですか。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "大丈夫ですよきっと晴れると思います",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "そうですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "あ花火大会の会場は人がとても多いですから店もとても混んでると思います",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "じゃあコンビニで何か食べ物を買って持って行った方がいいですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "そうですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "何時に会いますか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "6時はどうですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "いいですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "じゃあ浅草で6時に会いましょう",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "こんばんは",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "E",
    "text": "雨降りませんでしたね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "F",
    "text": "はいよかったですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "E",
    "text": "あーもう人がたくさん集まっていますね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "F",
    "text": "そろそろ始まりますよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "F",
    "text": "早く行きましょう",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "E",
    "text": "そうですね",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

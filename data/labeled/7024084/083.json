@@ -1,80 +1,80 @@
 {
- "sha1": "072f5613ae895742c404aa9d68dc95b3513c6e00",
+ "sha1": "6ee893cfc251e613b7888e173bf7861944fbc9da",
  "lines": [
   {
    "speaker": "A",
    "text": "先週の金曜日テストの日だったんですが寝坊してしまったんです",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "えーテストは1時からだったので私は早く家を出て学校で勉強するつもりでした",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "でも起きたらもう12時でびっくりしました",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "あらら",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "それから急いで準備をしてバスに乗ったんですが今度はバスを間違えてしまいました",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "ああ",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "気がついてバスを降りたらそこは私の全然知らないところでした",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "それでどうしたんですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "近くにいた人に新宿へはどうやって行ったらいいですかと聞いたんですが",
-   "src": "guess"
-  },
-  {
-   "speaker": "B",
-   "text": "その人の説明は早くてよくわかりませんでした",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
-   "text": "えぇ",
-   "src": "guess"
+   "text": "その人の説明は早くてよくわかりませんでした",
+   "src": "voice"
   },
   {
    "speaker": "B",
+   "text": "えぇ",
+   "src": "voice"
+  },
+  {
+   "speaker": "A",
    "text": "それでタクシーで行きました",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "そこから学校まで5000円くらいかかったんです",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "でもテストはもう終わっていました",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "ありがとうございました",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

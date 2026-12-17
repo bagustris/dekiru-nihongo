@@ -1,100 +1,100 @@
 {
- "sha1": "d5e74dd0115e670aa1f18a4fd0cb42d0baea7d0e",
+ "sha1": "024205d20be3a8e7aadb3658814d7668facbc678",
  "lines": [
   {
    "speaker": "A",
    "text": "今までに誰かに言われた忘れられない言葉がありますか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "そうですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "近所の八百屋のおじさんが教えてくれた",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "若い時の苦労は勝手でもしろという言葉が忘れられません",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "へえ",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "日本へ来たばかりの頃",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "家族も友達もいないし",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "日本語の勉強も大変で何度も帰りたいと思いました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "うーん",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "でも近所の八百屋のおじさんと親しくなって",
-   "src": "guess"
-  },
-  {
-   "speaker": "A",
-   "text": "寂しく亡くなりました",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
-   "text": "そうですか",
-   "src": "guess"
+   "text": "寂しく亡くなりました",
+   "src": "voice"
   },
   {
    "speaker": "A",
+   "text": "そうですか",
+   "src": "voice"
+  },
+  {
+   "speaker": "B",
    "text": "買い物に行くとおじさんはいつも",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "学校はどう?頑張ってねと話しかけてくれました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "アルバイトが大変で国へ帰りたいと言った時",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "おじさんは若い時の苦労は勝手でもしろという言葉を教えてくれました",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "へーそうなんですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "国の父に言われたみたいでとても嬉しかったです",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "いい人に会えてよかったですね。",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

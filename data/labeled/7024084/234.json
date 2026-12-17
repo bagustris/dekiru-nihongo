@@ -1,80 +1,80 @@
 {
- "sha1": "594c5b506eb73d7aedd1084968b88819a3c76330",
+ "sha1": "40327200bd546ee3bc07de18a5e0e39a00bc635e",
  "lines": [
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "ナタポンさんが最近一生懸命頑張ったことはどんなことですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "そうですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "E",
    "text": "私は日本へ来てから交流会に参加するようになったんですが",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "E",
    "text": "この交流会でパーティーをしたり山に登ったりしました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "E",
    "text": "ある日交流会の人に",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "E",
    "text": "今度ナタポンさんの国のことを紹介するイベントをしないと言われました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "E",
    "text": "私は自信があまりなかったのでできるかどうか心配でした",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "E",
    "text": "イベントの前は国のことを紹介するポスターを作って発表したり",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "E",
    "text": "イベントに来た人に食べてもらう料理を準備したりしてとても大変でした",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "E",
    "text": "そうですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "E",
    "text": "でもいろいろな人が手伝ってくれてイベントは大成功でした",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "うわーそれは良かったですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "E",
    "text": "はい日本へ来る前私は人と話すのが苦手だったんですが",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "E",
    "text": "交流会に参加するようになって少し積極的になったと思います",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "そうですかいい経験ができてよかったですね",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

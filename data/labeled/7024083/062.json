@@ -1,5 +1,5 @@
 {
- "sha1": "163296ca5ff4959aa65f5134123085f9d83bf329",
+ "sha1": "117622d71964278e0fc98b135fce277058ee0af5",
  "lines": [
   {
    "speaker": "パク",
@@ -9,27 +9,27 @@
   {
    "speaker": "A",
    "text": "タイです",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "タイですか",
-   "src": "guess"
-  },
-  {
-   "speaker": "A",
-   "text": "タイから日本までどのくらいですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
-   "text": "6時間くらいです",
-   "src": "guess"
+   "text": "タイから日本までどのくらいですか",
+   "src": "voice"
   },
   {
    "speaker": "A",
+   "text": "6時間くらいです",
+   "src": "voice"
+  },
+  {
+   "speaker": "B",
    "text": "そうですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "パク",
@@ -42,34 +42,34 @@
    "src": "script"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "アユタヤ",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "アユタヤはどんなところですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "静かなところです",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "そしてきれいです",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "古いお寺や大きい川などがあります",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "お寺は夜とてもきれいです",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "ワン",
@@ -79,32 +79,32 @@
   {
    "speaker": "A",
    "text": "果物もたくさんあります",
-   "src": "guess"
-  },
-  {
-   "speaker": "B",
-   "text": "タイの果物はとてもおいしいですよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
-   "text": "へー",
-   "src": "guess"
+   "text": "タイの果物はとてもおいしいですよ",
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
+   "text": "へー",
+   "src": "voice"
+  },
+  {
+   "speaker": "A",
    "text": "タイは11月から5月まで雨が少ないです",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "ぜひタイへ来てください",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "はい、ありがとうございます",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

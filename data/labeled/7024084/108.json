@@ -1,45 +1,45 @@
 {
- "sha1": "8518afbbbeebd8212e0f63d2d727ed9f5932ede5",
+ "sha1": "1288bfc9fc06b6babb99c4e03923c3996e433169",
  "lines": [
   {
    "speaker": "A",
    "text": "外国へ行ってびっくりしたことがありますか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "そうですね。台湾へ中国語を勉強しに行ったことがあるんですが",
-   "src": "guess"
-  },
-  {
-   "speaker": "A",
-   "text": "一番驚いたことは、わからないとき、台湾ではは?ということでした",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
-   "text": "は?ですか?",
-   "src": "guess"
+   "text": "一番驚いたことは、わからないとき、台湾ではは?ということでした",
+   "src": "voice"
   },
   {
    "speaker": "A",
+   "text": "は?ですか?",
+   "src": "voice"
+  },
+  {
+   "speaker": "B",
    "text": "はい。日本ではわからないときやもう一度聞きたいとき、え?と言います",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "は?というのは失礼なことなので、私は本当に驚きました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "台湾の友達にこの話をしたら台湾の友達も驚いていました",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "この他にもいろいろな習慣の違いがあって面白いと思いました",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

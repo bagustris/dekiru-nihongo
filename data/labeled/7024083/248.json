@@ -1,130 +1,130 @@
 {
- "sha1": "62b6ca8a8f6279816cfe18087c63f8199bcd67c9",
+ "sha1": "7caf333567011f1e463130b8e0dbbdc1e78c31a0",
  "lines": [
   {
    "speaker": "A",
    "text": "山口さん私は冬休みに初めて北海道へ行きます",
-   "src": "guess"
-  },
-  {
-   "speaker": "B",
-   "text": "山口さんは北海道へ行ったことがありますか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
+   "text": "山口さんは北海道へ行ったことがありますか",
+   "src": "voice"
+  },
+  {
+   "speaker": "B",
    "text": "はいありますよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "3回あります",
-   "src": "guess"
-  },
-  {
-   "speaker": "A",
-   "text": "北海道でスキーをしたり美味しいものを食べたりしました",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
+   "text": "北海道でスキーをしたり美味しいものを食べたりしました",
+   "src": "voice"
+  },
+  {
+   "speaker": "C",
    "text": "そうですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "私は今北海道で泊まるホテルを探しています",
-   "src": "guess"
-  },
-  {
-   "speaker": "B",
-   "text": "どこかいいホテルを知っていますか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
+   "text": "どこかいいホテルを知っていますか",
+   "src": "voice"
+  },
+  {
+   "speaker": "D",
    "text": "そうですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "グレイトはどうですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "E",
    "text": "グレイト",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "駅から近くて部屋から海が見えるホテルです",
-   "src": "guess"
-  },
-  {
-   "speaker": "A",
-   "text": "私は去年友達と泊まりました",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
+   "text": "私は去年友達と泊まりました",
+   "src": "voice"
+  },
+  {
+   "speaker": "D",
    "text": "そうですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "料理はどうでしたか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "とても美味しかったです",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "新鮮な魚料理をたくさん食べました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "へー私もそのホテルに泊まりたいです",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "あこのホテルのちゃんちゃん焼きという料理は美味しいですからぜひ食べてください",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "そうですかわかりました",
-   "src": "guess"
-  },
-  {
-   "speaker": "A",
-   "text": "あインターネットで予約することができますよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
-   "text": "そうですか",
-   "src": "guess"
+   "text": "あインターネットで予約することができますよ",
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
+   "text": "そうですか",
+   "src": "voice"
+  },
+  {
+   "speaker": "B",
    "text": "北海道の冬はとても寒いですから",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "毛糸の帽子や手袋を持って行った方がいいですよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "そうします",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

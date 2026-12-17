@@ -1,90 +1,90 @@
 {
- "sha1": "71e1e38c1ee35db7630a00ba4c733c373cbbaa91",
+ "sha1": "4d162cf1b94f01143eb37c38cb0ee70c0a7d8318",
  "lines": [
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "日本へ来てからどんなものを買いましたか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "えーと、自転車を買いました。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "私のアパートから学校まで歩いて40分で、とても不便でしたから。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "へー、どこで買いましたか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "ハッピースーパーというスーパーで買いました。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "クラスメイトにハッピースーパーで安い自転車が買えると聞きましたから。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "そうですか。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "それで、私は学校が終わってから一人で買いに行きました。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "へー。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "でも安い自転車がなかったので店の人に安い自転車はありませんかと聞きました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "お店の人は自転車のセールは明日ですよと言いました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "うわぁ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "私は少し恥ずかしかったです",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "次の日もう一度スーパーへ行って買いました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "あーよかったですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "今新しい自転車でいろいろなところへ行けるのでとても便利になりました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "ありがとうございました。",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

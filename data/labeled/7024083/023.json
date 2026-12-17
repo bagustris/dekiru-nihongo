@@ -1,15 +1,15 @@
 {
- "sha1": "885983e9247b547481ec4772d0dfbe6b6759335e",
+ "sha1": "785b72c95ccc685a539b5d34e2cbcd8ecb066a86",
  "lines": [
   {
    "speaker": "A",
    "text": "すみません、堺電機は何階ですか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "店員",
    "text": "4階です",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "パク",
@@ -24,12 +24,12 @@
   {
    "speaker": "A",
    "text": "あのー、すみません、スマートフォンはどこですか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "スマートフォンはあちらです",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "客",
@@ -42,19 +42,19 @@
    "src": "script"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "79,800円です",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "そうですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "そのスマートフォンはいくらですか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "店員",
@@ -72,69 +72,69 @@
    "src": "cue"
   },
   {
-   "speaker": "A",
+   "speaker": "店員",
    "text": "どうぞメニューです",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "はいどうもすみません",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "中盤をお願い",
-   "src": "guess"
-  },
-  {
-   "speaker": "B",
-   "text": "何のカレーですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
-   "text": "豚肉のカレーです",
-   "src": "guess"
+   "text": "何のカレーですか",
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "店員",
+   "text": "豚肉のカレーです",
+   "src": "voice"
+  },
+  {
+   "speaker": "E",
    "text": "豚肉",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "豚肉は英語で何ですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "店員",
    "text": "フォークです",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "そうですかじゃあこのカレーとビール",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "F",
    "text": "このビールはどこのビールですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "店員",
    "text": "ドイツのビールです",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "F",
    "text": "そうですかじゃあカレーを2つとビールを2つください",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "店員",
    "text": "カレーを2つとビールを2つですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "店員",

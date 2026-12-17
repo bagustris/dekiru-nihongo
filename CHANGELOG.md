@@ -9,6 +9,11 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [0.2.8]
+
+### Changed
+- Speaker labels on auto-transcribed listening tracks now come from the audio: speech turns are found with the sherox / sherpa-onnx pyannote segmentation model, embedded with CAM++ and clustered into voices, so one letter (A, B, C) means one voice for the whole track instead of alternating per line. A voice with a self-introduction (or 店員 phrase) is named after it throughout; script matches still name only their own line. Measured on 15 hand-typed tracks with known speakers (Whisper large-v3, each track's own script excluded): 69% of lines are attributed to the right voice, up from 42% with alternating A/B. Letters are still faded and can be wrong, mostly where one person's voice is split in two (`tools/diarize.py` -> `data/diar/`, `tools/fetch_diar_model.sh`).
+
 ## [0.2.7]
 
 ### Added

@@ -1,5 +1,5 @@
 {
- "sha1": "585ee4cda694f7b8d8a0075b2b0dede31d8d1b01",
+ "sha1": "d63278bf95753e2a7731834a2064ef451be4d0ec",
  "lines": [
   {
    "speaker": "アンナ",
@@ -9,32 +9,32 @@
   {
    "speaker": "A",
    "text": "寮の友達とバーベキューをしました。",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "へー、どうでしたか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "とても楽しかったです。いろいろな国の料理も食べました。",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "それは良かったですね。",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "人が多かったですから、にぎやかでした。",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "そうですか。",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "ナタポン",
@@ -42,44 +42,44 @@
    "src": "script"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "はい、箱根へ行きました。",
-   "src": "guess"
+   "src": "voice"
+  },
+  {
+   "speaker": "A",
+   "text": "へー、友達と行きましたか?",
+   "src": "voice"
   },
   {
    "speaker": "B",
-   "text": "へー、友達と行きましたか?",
-   "src": "guess"
-  },
-  {
-   "speaker": "A",
    "text": "いいえ、一人で行きました",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "友達は仕事でしたから",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "そうですか、箱根で何をしましたか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "温泉に入りました、とても気持ちが良かったです",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "マルコさんは温泉が好きですか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "はい、また行きたいです",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

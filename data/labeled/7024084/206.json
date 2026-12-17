@@ -1,90 +1,90 @@
 {
- "sha1": "6c7ea4c24b87d21da58d6fe313587a401caebac0",
+ "sha1": "bd31461c539efd11bd04b18b97d31cb0d7b37d6e",
  "lines": [
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "子供を育てるなら、田舎と都会とどちらがいいと思いますか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "そうですね。私は田舎の方がいいと思います。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "E",
    "text": "へー。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "私も子供の頃、田舎に住んでいたんですが、山や川で遊んで体がとても丈夫になりました。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "F",
    "text": "へー。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "木に登ったり魚を釣ったりして、都会ではできないいろいろな経験をすることができました。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "毎日楽しかったです。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "G",
    "text": "いいですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "でも田舎には大きい学校や塾などがあまりありませんが",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "そうですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "確かに進学には少し不利かもしれません",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "でも今は田舎にいてもインターネットを使って新しい情報を手に入れたり",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "一人で勉強したりすることができますから",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "ええ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "田舎は自然がたくさんあるし空気も綺麗なので体にいいです",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "子供の時は自然の中でたくさん遊ばせた方がいいと思います",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "ですから子供を育てるなら田舎の方がいいと思います",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

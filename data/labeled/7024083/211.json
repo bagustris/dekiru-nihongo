@@ -1,20 +1,20 @@
 {
- "sha1": "c818f1a44cddd412397044efdcf9c98a86a5e795",
+ "sha1": "34a9923ccbbdbb108997d70b7a3dc5d93ab31df8",
  "lines": [
   {
    "speaker": "A",
    "text": "パクさん、こんばんは。",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "西川さん、こんばんは。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "こちらはナタポンさんです。",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "ナタポン",
@@ -24,17 +24,17 @@
   {
    "speaker": "A",
    "text": "はじめまして、よろしくお願いします。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "ナタポンさん、日本の生活はどうですか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "ナタポン",
    "text": "はじめは寂しかったですが、今は楽しいです。",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "西川",
@@ -42,114 +42,114 @@
    "src": "script"
   },
   {
-   "speaker": "A",
+   "speaker": "ナタポン",
    "text": "少し難しいですが面白いです",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "ナタポン",
    "text": "週末クラスメイトと一緒に図書館で勉強しています",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "そうですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "お待たせ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "遅かったね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "E",
    "text": "ごめんアルバイトがあったから",
-   "src": "guess"
-  },
-  {
-   "speaker": "A",
-   "text": "そっか大変だったね",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
+   "text": "そっか大変だったね",
+   "src": "voice"
+  },
+  {
+   "speaker": "E",
    "text": "西川さんこんばんは",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "こんばんは",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "F",
    "text": "お腹すいた",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "アンナさん何食べたい",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "E",
    "text": "はい、メニュー見せて",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "E",
    "text": "はい、これとこれ、あ、ビールも",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "E",
    "text": "西川さんは休みの日何をしますか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "そうですね、天気がいい時公園へサッカーをしに行きます",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "ナタポン",
    "text": "西川さんはいつサッカーを始めましたか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "小学生の時始めました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "小学生の時テレビでワールドカップを見ました",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "とても面白かったですからサッカーが好きになりました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "ナタポン",
    "text": "そうですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "今度の日曜日試合があります",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "じゃあみんなで試合を見に行きましょう",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }
