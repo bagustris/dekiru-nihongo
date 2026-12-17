@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'dekiru-nihongo-v16';
+const CACHE_VERSION = 'dekiru-nihongo-v17';
 // Audio has its own cache so app updates don't throw away downloads. A cached
 // track played with Range requests is never re-fetched, so bump this whenever
 // existing files under audio/ change.
@@ -97,14 +97,19 @@ function sliceRange(cached, rangeHeader) {
   });
 }
 
-async function refresh(cache, url) {
+// `opts` goes to fetch(); `timeoutMs` aborts a stalled request. A failed cache write must not
+// discard a good network response, so only fetch failures return null.
+async function refresh(cache, url, opts = {}, timeoutMs = 0) {
+  let response;
   try {
-    const response = await fetch(url);
-    if (response.status === 200) await cache.put(url, response.clone());
-    return response;
+    const ctl = timeoutMs ? new AbortController() : null;
+    const timer = ctl && setTimeout(() => ctl.abort(), timeoutMs);
+    try { response = await fetch(url, { ...opts, signal: ctl?.signal }); } finally { clearTimeout(timer); }
   } catch {
     return null;
   }
+  if (response.status === 200) await cache.put(url, response.clone()).catch(() => {});
+  return response;
 }
 
 self.addEventListener('fetch', (event) => {
@@ -130,7 +135,8 @@ self.addEventListener('fetch', (event) => {
     // Lesson JSON is network-first: a migrated or stale copy must not hide updated data (e.g. particle
     // ranges) for the session, and the app memoizes the first response. Offline falls back to the cache.
     if (cached && inScope(req.url, 'data/lessons/')) {
-      const fresh = await refresh(cache, req.url);
+      // no-cache: revalidate past the browser HTTP cache; 4 s timeout so a stalled network falls back.
+      const fresh = await refresh(cache, req.url, { cache: 'no-cache' }, 4000);
       return fresh && fresh.status === 200 ? fresh : cached;
     }
 

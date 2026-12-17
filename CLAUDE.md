@@ -55,7 +55,7 @@ index.html       Markup + script load order (settings, player, app)
 js/settings.js   SettingsManager (localStorage: dekiru-nihongo-settings)
 js/player.js     Single shared <audio>, queue, auto-next, speed
 js/app.js        Hash router (#/ , #/b/<book>/<lesson>), rendering via h() (textContent only)
-sw.js            Stale-while-revalidate; CORE_ASSETS mirrors index.html. Audio/lesson data are
+sw.js            Stale-while-revalidate (lesson JSON is network-first with a cache fallback); CORE_ASSETS mirrors index.html. Audio/lesson data are
                  cached on first fetch by the generic fetch handler.
                  Audio lives in `AUDIO_CACHE`, which survives updates: bump it only when
                  existing files under audio/ change. Delete only `dekiru-nihongo-*` caches.
