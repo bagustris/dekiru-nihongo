@@ -33,7 +33,7 @@ MIN_LEN = 6        # normalised chars: shorter pieces are too generic to anchor 
 MIN_RATIO = 0.88
 FAR_LEN = 10       # normalised chars needed to anchor on a line far from the last match
 WINDOW = 14        # how far ahead of the last match (in script lines) to look
-SHOP = re.compile(r"いらっしゃいませ|お待ちください")
+SHOP = re.compile(r"いらっしゃいませ")   # a shop greeting; 少々お待ちください is said at stations, counters, phones
 VOICE = str.maketrans("パピプペポバビブベボ", "バビブベボパピプペポ")
 
 

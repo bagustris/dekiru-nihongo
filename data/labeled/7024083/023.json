@@ -7,7 +7,7 @@
    "src": "voice"
   },
   {
-   "speaker": "店員",
+   "speaker": "B",
    "text": "4階です",
    "src": "voice"
   },
@@ -27,7 +27,7 @@
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "店員",
    "text": "スマートフォンはあちらです",
    "src": "voice"
   },
@@ -72,7 +72,7 @@
    "src": "cue"
   },
   {
-   "speaker": "店員",
+   "speaker": "B",
    "text": "どうぞメニューです",
    "src": "voice"
   },
@@ -92,7 +92,7 @@
    "src": "voice"
   },
   {
-   "speaker": "店員",
+   "speaker": "B",
    "text": "豚肉のカレーです",
    "src": "voice"
   },
@@ -107,7 +107,7 @@
    "src": "voice"
   },
   {
-   "speaker": "店員",
+   "speaker": "B",
    "text": "フォークです",
    "src": "voice"
   },
@@ -122,7 +122,7 @@
    "src": "voice"
   },
   {
-   "speaker": "店員",
+   "speaker": "B",
    "text": "ドイツのビールです",
    "src": "voice"
   },
@@ -132,14 +132,14 @@
    "src": "voice"
   },
   {
-   "speaker": "店員",
+   "speaker": "B",
    "text": "カレーを2つとビールを2つですね",
    "src": "voice"
   },
   {
-   "speaker": "店員",
+   "speaker": "B",
    "text": "少々お待ちください",
-   "src": "cue"
+   "src": "voice"
   }
  ]
 }
