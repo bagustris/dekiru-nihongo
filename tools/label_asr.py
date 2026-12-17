@@ -24,7 +24,7 @@ from pathlib import Path
 
 import fugashi
 
-from asr_fingerprint import fingerprint, pieces, segs_sha
+from asr_fingerprint import diar_stale, fingerprint, pieces, read_diar
 from transcribe import inside, valid_track
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -156,7 +156,7 @@ def label_track(segs, script, cast, voices=None):
             lab[i] = (shop, "cue")
     # monologue: nothing matched and one self-introduction -> a single speaker
     known = [x for x in lab if x]
-    one_voice = not voices or Counter(voices).most_common(1)[0][1] >= 0.8 * len(ps)   # not a short exchange between two voices
+    one_voice = not voices or len(set(voices)) == 1   # a short exchange between two voices is not a monologue
     if len(known) == 1 and known[0][1] == "cue" and not any(is_question(p) for p in ps) and len(ps) <= 8 and one_voice:
         return [(p, known[0][0], "cue") for p in ps]
     if voices:
@@ -212,18 +212,17 @@ def main():
                     segs = json.load(open(src))["segments"]
                     dfile = ROOT / "data" / "diar" / book / f"{it['track']}.json"
                     try:
-                        diar = json.load(open(dfile)) if dfile.exists() else None
-                        if diar is not None:
-                            diar["pieces"], diar["asr"]
-                    except (ValueError, KeyError, TypeError):
-                        print(f"warning: data/diar/{book}/{it['track']}.json is unreadable (rerun tools/diarize.py); using A/B guesses")
+                        diar = read_diar(dfile)
+                    except ValueError as e:
+                        print(f"warning: data/diar/{book}/{it['track']}.json is unusable ({e}); using A/B guesses")
                         diar = None
                     script, _ = scene_lines(lesson, sec["id"])
                     segs = [s for s in segs if s["text"].strip()]
+                    why = diar_stale(diar, segs, ROOT / "audio" / book / f"{it['track']}.mp3") if diar else None
+                    if why:
+                        print(f"warning: data/diar/{book}/{it['track']}.json is stale: {why} (rerun tools/diarize.py); using A/B guesses")
+                        diar = None   # and the labels are fingerprinted without it, so re-diarizing marks them stale
                     voices = diar["pieces"] if diar else None
-                    if voices is not None and (diar.get("asr") != segs_sha(segs) or len(voices) != sum(len(pieces(s["text"])) for s in segs)):
-                        print(f"warning: data/diar/{book}/{it['track']}.json is stale: data/asr changed (rerun tools/diarize.py); using A/B guesses")
-                        voices = None
                     rows = label_track(segs, script, cast, voices)
                     for _, _, how in rows:
                         stats[how] += 1

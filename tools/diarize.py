@@ -29,7 +29,7 @@ from pathlib import Path
 
 import numpy as np
 
-from asr_fingerprint import pieces, segs_sha
+from asr_fingerprint import audio_sha, pieces, segs_sha
 
 ROOT = Path(__file__).resolve().parent.parent
 MODELS = ROOT / "work" / "models" / "diar"
@@ -51,9 +51,13 @@ ABSORB = 1.5      # seconds of strong speech: a voice with less is a shard of an
 
 
 def audio(book, track):
-    raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", str(ROOT / "audio" / book / f"{track}.mp3"),
-                          "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
-    return np.frombuffer(raw, dtype=np.float32)
+    """16 kHz mono float32 samples; RuntimeError when ffmpeg cannot decode the file (callers skip that track)."""
+    src = ROOT / "audio" / book / f"{track}.mp3"
+    r = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", str(src), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
+                       capture_output=True)
+    if r.returncode:
+        raise RuntimeError(f"cannot decode {src.relative_to(ROOT)}: {r.stderr.decode(errors='replace').strip()[:200]}")
+    return np.frombuffer(r.stdout, dtype=np.float32)
 
 
 def extractor():
@@ -64,7 +68,9 @@ def extractor():
 
 
 def embed(ex, x, spans):
-    """[n, dim] embeddings of x[a:b] (seconds) for each span."""
+    """[n, dim] embeddings of x[a:b] (seconds) for each span ([0, 0] when there are none)."""
+    if not len(spans):
+        return np.zeros((0, 0), dtype=np.float32)
     out = []
     for a, b in spans:
         c = x[int(max(a, 0) * SR):int(max(b, 0) * SR)]
@@ -168,7 +174,11 @@ def line_data():
                     embs = np.load(cache)["emb"]
                 else:
                     ex = ex or extractor()
-                    embs = embed(ex, audio(book, t), spans)
+                    try:
+                        embs = embed(ex, audio(book, t), spans)
+                    except RuntimeError as e:
+                        print(f"skipping {book}/{t}: {e}")
+                        continue
                     cache.parent.mkdir(parents=True, exist_ok=True)
                     np.savez(cache, key=key, emb=embs)
                 yield book, t, spk, spans, embs
@@ -221,6 +231,7 @@ def main():
         return
     ex = None
     done = 0
+    failed = []
     for book, les in lessons():
         for sec in les["sections"]:
             for it in sec["items"]:
@@ -237,16 +248,24 @@ def main():
                     continue
                 segs = [s for s in json.load(open(f))["segments"] if s["text"].strip()]
                 spans = piece_spans(segs)
-                ex = ex or extractor()
-                voices = cluster(spans, embed(ex, audio(book, t), spans), a.thr, a.min_dur, a.kmin, a.absorb, a.split_h)
+                try:
+                    ex = ex or extractor()
+                    voices = cluster(spans, embed(ex, audio(book, t), spans), a.thr, a.min_dur, a.kmin, a.absorb, a.split_h) if spans else []
+                except RuntimeError as e:   # one undecodable mp3 must not stop the rest of the batch
+                    print(f"FAILED {book}/{t}: {e}")
+                    failed.append(f"{book}/{t}")
+                    continue
                 out.parent.mkdir(parents=True, exist_ok=True)
                 tmp = out.with_name(out.name + ".tmp")   # atomic, like label_asr.py
-                tmp.write_text(json.dumps({"asr": segs_sha(segs), "pieces": voices}) + "\n")
+                tmp.write_text(json.dumps({"asr": segs_sha(segs), "audio": audio_sha(ROOT / "audio" / book / f"{t}.mp3"),
+                                           "pieces": voices}) + "\n")
                 os.replace(tmp, out)
                 done += 1
                 if a.verbose:
                     print(f"{book}/{t}: {len(voices)} pieces, {len(set(voices))} voices")
     print(f"wrote data/diar/ for {done} tracks")
+    if failed:
+        raise SystemExit(f"{len(failed)} track(s) failed: " + ", ".join(failed))
 
 
 if __name__ == "__main__":
