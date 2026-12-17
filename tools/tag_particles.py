@@ -32,7 +32,7 @@ def kamo_units(toks):
         if (toks[k].surface, toks[k + 1].surface) != ("か", "も"):
             continue
         nxt = toks[k + 2] if k + 2 < len(toks) else None
-        if (nxt is None or nxt.surface == "しれ" or nxt.feature.pos1 == "補助記号"
+        if (nxt is None or nxt.surface in ("しれ", "知れ") or nxt.feature.pos1 == "補助記号"
                 or nxt.feature.pos2 == "終助詞"):
             skip.update((k, k + 1))
     return skip

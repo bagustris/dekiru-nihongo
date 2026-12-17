@@ -18,6 +18,7 @@ source of truth for the app version.
 - The と in the filler ええと is no longer highlighted as a particle.
 - か and も in かもしれない, and in the clipped clause-final かも, are no longer highlighted as particles (fixed expression).
 - Only the real filler ええと/ええっと/えーと loses its と highlight; particles after other interjections stay highlighted.
+- The home-page hint now says to press ▶ (tapping a script no longer plays audio); かも知れない is recognised like かもしれない.
 - The ▶ button keeps a fixed label and announces its state through `aria-pressed` only.
 
 ## [0.2.3]

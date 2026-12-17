@@ -81,7 +81,7 @@ async function renderHome(seq) {
   }
   if (seq !== renderSeq) return;
   el.app.replaceChildren(
-    h('p', { class: 'intro' }, '台本をタップすると音声が流れます。Tap a script to hear its audio.'),
+    h('p', { class: 'intro' }, '▶ を押すと音声が流れます。Press ▶ on a track to hear its audio.'),
     h('div', { class: 'book-grid' }, books.map((b) => h('section', { class: 'card' },
       h('h2', {}, b.title, h('span', { class: 'sub' }, b.en)),
       h('ol', { class: 'lesson-list' }, b.lessons.map((l) =>
