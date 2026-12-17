@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'dekiru-nihongo-v11';
+const CACHE_VERSION = 'dekiru-nihongo-v12';
 // Audio has its own cache so app updates don't throw away downloads. A cached
 // track played with Range requests is never re-fetched, so bump this whenever
 // existing files under audio/ change.

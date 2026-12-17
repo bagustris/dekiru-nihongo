@@ -19,12 +19,22 @@ VERB_FORM = {"て", "で", "ちゃ", "じゃ"}
 
 
 def particles(text):
-    out, pos = [], 0
-    for t in tagger(text):
+    out, pos, prev = [], 0, None
+    toks = list(tagger(text))
+    skip = set()  # かもしれない is one fixed modal expression, not か + も + しれない
+    for k in range(len(toks) - 2):
+        if (toks[k].surface, toks[k + 1].surface, toks[k + 2].surface) == ("か", "も", "しれ"):
+            skip.update((k, k + 1))
+    for k, t in enumerate(toks):
+        after_interj = prev == "感動詞"
+        prev = t.feature.pos1
         i = text.find(t.surface, pos)
         if i < 0:
             continue
         pos = i + len(t.surface)
+        # MeCab splits fillers like ええと / あのう into 感動詞 + 助詞; the と is part of the filler.
+        if (after_interj and t.feature.pos1 == "助詞") or k in skip:
+            continue
         if t.feature.pos1 == "助詞" and not (t.feature.pos2 == "接続助詞" and t.surface in VERB_FORM):
             out.append([i, pos])
     return out

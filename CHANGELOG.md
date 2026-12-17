@@ -9,6 +9,12 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [0.2.4]
+
+### Fixed
+- The と in the filler ええと is no longer highlighted as a particle.
+- か and も in かもしれない are no longer highlighted as particles (fixed expression).
+
 ## [0.2.3]
 
 ### Fixed
