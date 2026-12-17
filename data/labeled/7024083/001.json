@@ -9,7 +9,7 @@
   {
    "speaker": "カルロス",
    "text": "あっこんにちは",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "パク",
@@ -19,17 +19,17 @@
   {
    "speaker": "パク",
    "text": "韓国から来ました",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "パク",
    "text": "どうぞよろしくお願いします",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "カルロス",
    "text": "こちらこそどうぞよろしくお願いします",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "カルロス",
@@ -39,57 +39,57 @@
   {
    "speaker": "パク",
    "text": "カルロスさんお国はどちらですか",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "カルロス",
    "text": "ブラジルです",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "パク",
    "text": "そうですか",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "パク",
    "text": "カルロスさんは学生ですか",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "カルロス",
    "text": "いいえ学生じゃありません",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "カルロス",
    "text": "会社員です",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "カルロス",
    "text": "パクさんは学生ですか",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "パク",
    "text": "はい青空日本語学校の学生です",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "カルロス",
    "text": "そうですかパクさんの趣味は何ですか",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "パク",
    "text": "私の趣味は旅行と映画です",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "カルロス",
    "text": "あ私の趣味も旅行です",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "A",

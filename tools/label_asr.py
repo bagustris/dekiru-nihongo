@@ -9,9 +9,10 @@ lesson's scripted lines; a near-exact match takes that line's speaker (src "scri
 more often than right. data/asr/ is never edited; build_data.py prefers this file. Deterministic.
 
 When tools/diarize.py has written data/diar/<book>/<track>.json (one voice id per piece, clustered from the audio),
-the guess comes from the voices instead: each piece takes its voice (src "voice"), script matching is skipped, a voice
-with a self-introduction / 店員 cue is named after it throughout (src "cue" on the cue piece itself), and the other
-voices are lettered A, B, C by first appearance, skipping letters the lesson's cast already uses. Without a diar
+the guess comes from the voices instead: each piece takes its voice, script matching is skipped, a voice with a
+self-introduction / いらっしゃいませ cue is named after it throughout (src "cue" on the cue piece itself, "named" on
+the rest of that voice), and the other voices are lettered A, B, C by first appearance (src "voice"; only these and
+"guess" are shown faded), skipping letters the lesson's cast already uses. Without a diar
 file the script matching and A/B alternation above are the fallback. Run with .venv/bin/python.
 """
 import json
@@ -169,7 +170,7 @@ def label_track(segs, script, cast, voices=None):
             if lab[i]:
                 spk, src = lab[i]
             elif v in named:
-                spk, src = named[v], "voice"
+                spk, src = named[v], "named"
             else:
                 letters.setdefault(v, free[len(letters) % len(free)])
                 spk, src = letters[v], "voice"
@@ -190,7 +191,7 @@ def label_track(segs, script, cast, voices=None):
 
 
 def main():
-    stats = {"script": 0, "cue": 0, "voice": 0, "guess": 0}
+    stats = {"script": 0, "cue": 0, "named": 0, "voice": 0, "guess": 0}
     for book in ("7024083", "7024084"):
         for f in sorted((ROOT / "data" / book).glob("lesson_*.json")):
             lesson = json.load(open(f))

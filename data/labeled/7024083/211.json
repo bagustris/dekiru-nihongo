@@ -34,7 +34,7 @@
   {
    "speaker": "ナタポン",
    "text": "はじめは寂しかったですが、今は楽しいです。",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "A",
@@ -44,12 +44,12 @@
   {
    "speaker": "ナタポン",
    "text": "少し難しいですが面白いです",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "ナタポン",
    "text": "週末クラスメイトと一緒に図書館で勉強しています",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "A",
@@ -119,7 +119,7 @@
   {
    "speaker": "ナタポン",
    "text": "西川さんはいつサッカーを始めましたか?",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "A",
@@ -139,7 +139,7 @@
   {
    "speaker": "ナタポン",
    "text": "そうですか",
-   "src": "voice"
+   "src": "named"
   },
   {
    "speaker": "A",
