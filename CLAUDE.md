@@ -46,7 +46,9 @@ typed from scans of the book into `data/transcripts/7024084.json`; `parse_script
 file, so edit it rather than the lesson JSON. `tools/transcribe.py`
 (Whisper via faster-whisper, writes `data/asr/`) fills them with unlabeled lines (`asr: true`, with an
 "auto-transcribed" note per card); it has been run for every textless track and all of 7024085. Audio is decoded with ffmpeg.
-ASR lines get no particle colouring or word timings (those tools read only the parsed scripts).
+`tools/label_asr.py` (.venv, fugashi) guesses speakers for them -> `data/labeled/` (script match / self-introduction, else alternating A/B),
+which `build_data.py` prefers over `data/asr/`; rerun it after `transcribe.py --force`. ASR lines get no particle colouring or
+word timings (those tools read only the parsed scripts).
 The PDF prints track 202 twice in 7024083 L15; `ERRATA` in `parse_script.py` fixes it (299, 300).
 7024085 (中級) has no script PDF and is not in the app yet (audio is encoded in `audio/7024085/`).
 

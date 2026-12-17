@@ -1,0 +1,109 @@
+{
+ "lines": [
+  {
+   "speaker": "パク",
+   "text": "ナタポンさんのお国はどちらですか",
+   "src": "script"
+  },
+  {
+   "speaker": "A",
+   "text": "タイです",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "タイですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "タイから日本までどのくらいですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "6時間くらいです",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そうですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "パク",
+   "text": "タイのどこですか",
+   "src": "script"
+  },
+  {
+   "speaker": "ナタポン",
+   "text": "アユタヤです",
+   "src": "script"
+  },
+  {
+   "speaker": "B",
+   "text": "アユタヤ",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "アユタヤはどんなところですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "静かなところです",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そしてきれいです",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "古いお寺や大きい川などがあります",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "お寺は夜とてもきれいです",
+   "src": "guess"
+  },
+  {
+   "speaker": "ワン",
+   "text": "そうですか、いいですね",
+   "src": "script"
+  },
+  {
+   "speaker": "B",
+   "text": "果物もたくさんあります",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "タイの果物はとてもおいしいですよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "へー",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "タイは11月から5月まで雨が少ないです",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "ぜひタイへ来てください",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "はい、ありがとうございます",
+   "src": "guess"
+  }
+ ]
+}

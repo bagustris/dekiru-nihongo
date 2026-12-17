@@ -1,0 +1,144 @@
+{
+ "lines": [
+  {
+   "speaker": "パク",
+   "text": "すみません、堺電機は何階ですか?",
+   "src": "script"
+  },
+  {
+   "speaker": "A",
+   "text": "4階です",
+   "src": "guess"
+  },
+  {
+   "speaker": "パク",
+   "text": "そうですか、ありがとうございます",
+   "src": "script"
+  },
+  {
+   "speaker": "店員",
+   "text": "いらっしゃいませ",
+   "src": "script"
+  },
+  {
+   "speaker": "B",
+   "text": "あのー、すみません、スマートフォンはどこですか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "スマートフォンはあちらです",
+   "src": "guess"
+  },
+  {
+   "speaker": "客",
+   "text": "ありがとうございます",
+   "src": "script"
+  },
+  {
+   "speaker": "パク",
+   "text": "すみません、これはいくらですか?",
+   "src": "script"
+  },
+  {
+   "speaker": "B",
+   "text": "79,800円です",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そうですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そのスマートフォンはいくらですか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "店員",
+   "text": "5万8000円です",
+   "src": "script"
+  },
+  {
+   "speaker": "客",
+   "text": "そうですかじゃあそれをください",
+   "src": "script"
+  },
+  {
+   "speaker": "店員",
+   "text": "いらっしゃいませこちらへどうぞ",
+   "src": "cue"
+  },
+  {
+   "speaker": "A",
+   "text": "どうぞメニューです",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "はいどうもすみません",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "中盤をお願い",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "何のカレーですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "豚肉のカレーです",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "豚肉",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "豚肉は英語で何ですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "フォークです",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そうですかじゃあこのカレーとビール",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "このビールはどこのビールですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "店員",
+   "text": "ドイツのビールです",
+   "src": "script"
+  },
+  {
+   "speaker": "A",
+   "text": "そうですかじゃあカレーを2つとビールを2つください",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "カレーを2つとビールを2つですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "店員",
+   "text": "少々お待ちください",
+   "src": "cue"
+  }
+ ]
+}

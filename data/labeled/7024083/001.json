@@ -1,0 +1,99 @@
+{
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "こんにちは",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "あっこんにちは",
+   "src": "guess"
+  },
+  {
+   "speaker": "パク",
+   "text": "はじめまして私はパクです",
+   "src": "cue"
+  },
+  {
+   "speaker": "A",
+   "text": "韓国から来ました",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "どうぞよろしくお願いします",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "こちらこそどうぞよろしくお願いします",
+   "src": "guess"
+  },
+  {
+   "speaker": "カルロス",
+   "text": "私はカルロスです",
+   "src": "cue"
+  },
+  {
+   "speaker": "B",
+   "text": "カルロスさんお国はどちらですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "ブラジルです",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "カルロスさんは学生ですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "いいえ学生じゃありません",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "会社員です",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "パクさんは学生ですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "パク",
+   "text": "はい青空日本語学校の学生です",
+   "src": "script"
+  },
+  {
+   "speaker": "A",
+   "text": "そうですかパクさんの趣味は何ですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "私の趣味は旅行と映画です",
+   "src": "guess"
+  },
+  {
+   "speaker": "カルロス",
+   "text": "あ私の趣味も旅行です",
+   "src": "script"
+  },
+  {
+   "speaker": "ワン",
+   "text": "わあ同じですね",
+   "src": "script"
+  }
+ ]
+}

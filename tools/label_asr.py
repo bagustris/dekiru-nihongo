@@ -1,0 +1,148 @@
+#!/usr/bin/env python3
+"""Guess speaker names for Whisper-transcribed (text-less) tracks -> data/labeled/<book>/<track>.json.
+
+Whisper gives no speakers. The text-less listening tracks replay scenes whose scripts appear in the same
+lesson, so each ASR piece (split at Whisper's spaces) is matched in order, kana-normalised, against the
+lesson's scripted lines; a near-exact match takes that line's speaker (src "script"). A self-introduction
+('私はパクです') or いらっしゃいませ names the speaker too (src "cue"). Everything else alternates A / B
+(src "guess"): the scenes often differ from the scripted ones, so naming guesses after the cast was wrong
+more often than right. data/asr/ is never edited; build_data.py prefers this file. Deterministic.
+Run with .venv/bin/python.
+"""
+import json
+import re
+from difflib import SequenceMatcher
+from pathlib import Path
+
+import fugashi
+
+ROOT = Path(__file__).resolve().parent.parent
+tagger = fugashi.Tagger()
+MIN_LEN = 6        # normalised chars: shorter pieces are too generic to anchor on a script line
+MIN_RATIO = 0.88
+WINDOW = 14        # how far ahead of the last match (in script lines) to look
+SHOP = re.compile(r"いらっしゃいませ|お待ちください")
+SHOP_ROLES = ("店員", "駅員", "運転手")
+VOICE = str.maketrans("パピプペポバビブベボ", "バビブベボパピプペポ")
+
+
+def kana(text):
+    out = []
+    for t in tagger(text):
+        k = getattr(t.feature, "kana", None) or t.surface
+        out.append(k if k != "*" else t.surface)
+    s = "".join(out)
+    s = "".join(chr(ord(c) - 0x60) if "ァ" <= c <= "ヶ" else c for c in s)  # katakana -> hiragana
+    return re.sub(r"[^ぁ-んー0-9一-龥]", "", s)
+
+
+def pieces(text):
+    """Whisper joins some turns with a space ('こんにちは あっこんにちは'); split on it."""
+    return [p for p in re.split(r"[\s　]+", text.strip()) if p]
+
+
+def name_in(text, cast):
+    """Cast member introduced in `text` ('私はパクです', 'ユナと申します'), tolerating voiced/unvoiced mishearing."""
+    for n in sorted(cast, key=len, reverse=True):
+        for v in {n, n[0].translate(VOICE) + n[1:]}:
+            if len(n) >= 2 and re.search(rf"{re.escape(v)}[^、。 ]{{0,3}}(です|と申します|と言います|といいます)|私は{re.escape(v)}", text):
+                return n
+    return None
+
+
+def addressee(text, cast):
+    return {n for n in cast if len(n) >= 2 and (n + "さん" in text or n.translate(VOICE)[:1] + n[1:] + "さん" in text)}
+
+
+def scene_lines(lesson, sec_id):
+    sec_first = [s for s in lesson["sections"] if s["id"] == sec_id]
+    pool = sec_first + [s for s in lesson["sections"] if s["id"] != sec_id]
+    out = []
+    for s in pool:
+        for it in s["items"]:
+            for ln in it["lines"]:
+                if ln["speaker"] and not it.get("textless"):
+                    out.append((ln["speaker"], kana(ln["text"])))
+    return out, len(sec_first[0]["items"]) if sec_first else 0
+
+
+def label_track(segs, script, cast):
+    ps = []
+    for s in segs:
+        parts = pieces(s["text"])
+        ps.extend(parts)
+    lab = [None] * len(ps)
+    ptr = 0
+    for i, p in enumerate(ps):
+        k = kana(p)
+        if len(k) < MIN_LEN:
+            continue
+        best = (0, None)
+        for j in range(max(0, ptr - 2), min(len(script), ptr + WINDOW)):
+            r = SequenceMatcher(None, k, script[j][1]).ratio()
+            if r > best[0]:
+                best = (r, j)
+        if best[0] < 0.8:   # outside the expected window only a near-exact match counts
+            for j in range(len(script)):
+                r = SequenceMatcher(None, k, script[j][1]).ratio()
+                if r > best[0] and r >= 0.85:
+                    best = (r, j)
+        if best[1] is not None and best[0] >= MIN_RATIO:
+            lab[i] = (script[best[1]][0], "script")
+            ptr = best[1] + 1
+    # cues
+    shop = next((r for r in SHOP_ROLES if r in cast), None)
+    for i, p in enumerate(ps):
+        if lab[i]:
+            continue
+        n = name_in(p, cast)
+        if n:
+            lab[i] = (n, "cue")
+        elif shop and SHOP.search(p):
+            lab[i] = (shop, "cue")
+    # monologue: nothing matched and one self-introduction -> a single speaker
+    known = [x for x in lab if x]
+    if len(known) == 1 and known[0][1] == "cue" and not any("?" in p or "？" in p for p in ps) and len(ps) <= 8:
+        return [(p, known[0][0], "cue") for p in ps]
+    # everything else: alternate A / B per piece. Naming a guess after the lesson's cast was wrong more often
+    # than right (scenes differ from the scripted ones), so guesses stay generic.
+    out, ab = [], 0
+    for i, p in enumerate(ps):
+        if lab[i]:
+            spk, src = lab[i]
+            if spk in "AB":
+                ab = 1 if spk == "A" else 0
+        else:
+            spk, src = "AB"[ab % 2], "guess"
+            ab += 1
+        out.append((p, spk, src))
+    return out
+
+
+def main():
+    stats = {"script": 0, "cue": 0, "guess": 0}
+    for book in ("7024083", "7024084"):
+        for f in sorted((ROOT / "data" / book).glob("lesson_*.json")):
+            lesson = json.load(open(f))
+            cast = {ln["speaker"] for s in lesson["sections"] for it in s["items"] for ln in it["lines"] if ln["speaker"]}
+            for sec in lesson["sections"]:
+                for it in sec["items"]:
+                    if not it.get("textless"):
+                        continue
+                    src = ROOT / "data" / "asr" / book / f"{it['track']}.json"
+                    if not src.exists():
+                        continue
+                    segs = json.load(open(src))["segments"]
+                    script, _ = scene_lines(lesson, sec["id"])
+                    rows = label_track([s for s in segs if s["text"].strip()], script, cast)
+                    for _, _, how in rows:
+                        stats[how] += 1
+                    out = ROOT / "data" / "labeled" / book / f"{it['track']}.json"
+                    out.parent.mkdir(parents=True, exist_ok=True)
+                    out.write_text(json.dumps({"lines": [{"speaker": s, "text": t, "src": h} for t, s, h in rows]},
+                                              ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(stats)
+
+
+if __name__ == "__main__":
+    main()

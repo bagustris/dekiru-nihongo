@@ -1,0 +1,89 @@
+{
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "あ、ナタポンさん、そこに自転車を止めてはいけませんよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "え、そうなんですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "ほら、あれ、自転車は駐輪場に止めなければなりません",
+   "src": "guess"
+  },
+  {
+   "speaker": "パク",
+   "text": "あ、本当だ",
+   "src": "script"
+  },
+  {
+   "speaker": "B",
+   "text": "あそこに駐輪場がありますから、止めに行きましょう",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "はい、パクさん、この駐輪場の料金はいくらですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "1日150円です。あ、でも最初の2時間は無料ですから、お金を払わなくてもいいですよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "へえ、そうなんですか。駅の前に自転車を止めることができませんから、不便ですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですね。でも駅の前を歩くとき危なくないですから、いいと思います",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そうですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "いろいろな商品がありますね",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そうですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "マルコ",
+   "text": "パクさんこれは何ですか",
+   "src": "script"
+  },
+  {
+   "speaker": "B",
+   "text": "ああそれはおにぎりを作るときに使うものですよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "へえ",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "この中にご飯を入れてボタンを押すとおいしいおにぎりを作ることができます",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "へえいいですね",
+   "src": "guess"
+  }
+ ]
+}

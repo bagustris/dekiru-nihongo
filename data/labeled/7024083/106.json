@@ -1,0 +1,104 @@
+{
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "パクさん",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "はい、何ですか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "今度の土曜日、時間がありますか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "はい",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "上野でジャズのコンサートがあります。一緒に行きませんか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "ジャズ?ぜひ行きたいです",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "よかった",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "コンサートは何時からですか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "午後2時から4時までですよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですか。じゃあコンサートの日、一緒に晩御飯を食べませんか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "いいですねパクさんは日本の食べ物で何が一番好きですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "お好み焼きが好きです",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そうですか上野に美味しいお好み焼きの店がありますから一緒に行きませんか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "いいですね何時に会いますか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "一時はどうですか一時に上野駅で",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "はいいいですよ一時に上野駅ですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "あ、アンナさんJRと地下鉄とどちらがいいですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですねJRの方がいいですよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "じゃあJRで行きますコンサート楽しみです",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですねじゃあ今度の土曜日に",
+   "src": "guess"
+  }
+ ]
+}

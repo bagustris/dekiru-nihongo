@@ -48,8 +48,12 @@ def build_book(book):
             for it in sec["items"]:
                 it["audio"] = f"audio/{book}/{it['track']}.mp3"
                 if it.get("textless"):
+                    lab = load(D / "labeled" / book / f"{it['track']}.json")   # tools/label_asr.py: guessed speakers
                     asr = load(D / "asr" / book / f"{it['track']}.json")
-                    if asr:
+                    if lab:
+                        it["lines"] = [{"speaker": s["speaker"], "text": s["text"], "register": register(s["text"]), "asr": True}
+                                       for s in lab["lines"] if s["text"].strip()]
+                    elif asr:
                         it["lines"] = [{"speaker": "", "text": s["text"], "register": register(s["text"]), "asr": True}
                                        for s in asr["segments"] if s["text"].strip()]
                 pl = parts.get(it["track"])

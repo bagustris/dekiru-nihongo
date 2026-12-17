@@ -1,0 +1,84 @@
+{
+ "lines": [
+  {
+   "speaker": "アンナ",
+   "text": "パクさん、日曜日何をしましたか?",
+   "src": "script"
+  },
+  {
+   "speaker": "A",
+   "text": "寮の友達とバーベキューをしました。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "へー、どうでしたか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "とても楽しかったです。いろいろな国の料理も食べました。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "それは良かったですね。",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "人が多かったですから、にぎやかでした。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですか。",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "マルコさんは日曜日どこかへ行きましたか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "はい、箱根へ行きました。",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "へー、友達と行きましたか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "いいえ、一人で行きました",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "友達は仕事でしたから",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですか、箱根で何をしましたか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "温泉に入りました、とても気持ちが良かったです",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "マルコさんは温泉が好きですか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "はい、また行きたいです",
+   "src": "guess"
+  }
+ ]
+}

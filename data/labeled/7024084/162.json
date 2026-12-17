@@ -1,0 +1,109 @@
+{
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "キムさん、今度韓国へ旅行に行くんだけど、お土産に何を買ったらいいと思う?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "え、いつ行くの?",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "今度の休み",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "へえ、そうなんだ。そうだな。クルタレがいいよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "え、クルタレ?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "うん。クルタレは昔王様がよく食べたお菓子なんだけど、韓国の人なら誰でも知ってるお菓子だよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "へえ",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "このくらいの大きさで白くて丸い形",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "飴を細く伸ばして巻いて作ったお菓子",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "中にくるみやごまが入ってる",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "うんうん",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "冷たくしてお茶と一緒に食べるととても美味しいよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "へーどこで買えるの?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "どこでも買える",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "10個で500円くらい",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "ソウルのインサドンにはくるたれの店がいっぱいあるよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "店の前でくるたれを作っていて",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "それを見るのはとても面白いよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "へー",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "ソウルへ行ったらぜひインサドンへ行ってみて",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "うんそうするありがとう",
+   "src": "guess"
+  }
+ ]
+}

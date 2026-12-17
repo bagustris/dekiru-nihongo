@@ -1,0 +1,154 @@
+{
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "パクさん、こんばんは。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "西川さん、こんばんは。",
+   "src": "guess"
+  },
+  {
+   "speaker": "ナタポン",
+   "text": "こちらはナタポンさんです。",
+   "src": "cue"
+  },
+  {
+   "speaker": "ナタポン",
+   "text": "はじめまして、ナタポンです。",
+   "src": "cue"
+  },
+  {
+   "speaker": "A",
+   "text": "はじめまして、よろしくお願いします。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "ナタポンさん、日本の生活はどうですか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "はじめは寂しかったですが、今は楽しいです。",
+   "src": "guess"
+  },
+  {
+   "speaker": "西川",
+   "text": "そうですか。日本語の勉強はどうですか?",
+   "src": "script"
+  },
+  {
+   "speaker": "B",
+   "text": "少し難しいですが面白いです",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "週末クラスメイトと一緒に図書館で勉強しています",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "お待たせ",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "遅かったね",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "ごめんアルバイトがあったから",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そっか大変だったね",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "西川さんこんばんは",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "こんばんは",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "お腹すいた",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "アンナさん何食べたい",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "はい、メニュー見せて",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "はい、これとこれ、あ、ビールも",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "西川さんは休みの日何をしますか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですね、天気がいい時公園へサッカーをしに行きます",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "西川さんはいつサッカーを始めましたか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "小学生の時始めました",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "小学生の時テレビでワールドカップを見ました",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "とても面白かったですからサッカーが好きになりました",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そうですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "今度の日曜日試合があります",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "じゃあみんなで試合を見に行きましょう",
+   "src": "guess"
+  }
+ ]
+}
