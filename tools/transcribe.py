@@ -20,6 +20,8 @@ import glob
 import json
 import os
 import re
+import shutil
+import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -94,6 +96,17 @@ def source(book, track):
     return None
 
 
+def load_audio(path):
+    """16 kHz mono float32 samples via ffmpeg.
+
+    faster-whisper's own decoder calls av.open(metadata_errors=...), which PyAV >= 17 rejects."""
+    import numpy as np
+    raw = subprocess.run(
+        ["ffmpeg", "-nostdin", "-v", "error", "-i", str(path), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
+        check=True, capture_output=True).stdout
+    return np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768.0
+
+
 def parse_args():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--book", action="append", choices=("7024083", "7024084", "7024085"),
@@ -130,6 +143,8 @@ def main():
         print("No pending tracks.")
         return
 
+    if shutil.which("ffmpeg") is None:
+        raise SystemExit("ffmpeg is required to decode audio (apt install ffmpeg)")
     try:
         from faster_whisper import WhisperModel
     except ImportError as exc:
@@ -141,7 +156,7 @@ def main():
     for book, track, src, out in pending:
         try:
             segs, _ = model.transcribe(
-                str(src), language="ja", beam_size=5, vad_filter=True,
+                load_audio(src), language="ja", beam_size=5, vad_filter=True,
                 condition_on_previous_text=False,
             )
             data = {

@@ -16,13 +16,13 @@ Kansai-ben in particular is stylised, not authoritative.
 
 | Book | Tracks | Script text |
 |---|---|---|
-| 初級 (7024083) | 300 | 285 (15 listening tracks: book page only) |
-| 初中級 (7024084) | 234 | 219 (15 tracks without text) |
+| 初級 (7024083) | 300 | 285 (15 listening tracks: auto-transcribed by Whisper, unverified) |
+| 初中級 (7024084) | 234 | 219 (15 tracks: auto-transcribed by Whisper, unverified) |
 | 中級 (7024085) | 87 (audio only, not in the app yet) | no script PDF available |
 
 ## TODO
 
-- Generate/review the missing transcripts (`python3 tools/transcribe.py --list` shows the queue; Whisper drafts can be generated from the committed MP3s).
+- Proofread the auto-generated (Whisper) transcripts for the 30 text-less tracks in 初級/初中級; each is flagged "auto-transcribed" in the app.
 - Add a lesson/section map or official script source for 中級 so its 87 audio tracks and ASR drafts can be surfaced in the reader.
 - Native-speaker review of the Kansai-ben variants.
 
