@@ -1,5 +1,5 @@
 {
- "sha1": "440bbbb654da2643dfb05dc6e8f6ee9b93b331a4",
+ "sha1": "c818f1a44cddd412397044efdcf9c98a86a5e795",
  "lines": [
   {
    "speaker": "A",
@@ -12,9 +12,9 @@
    "src": "guess"
   },
   {
-   "speaker": "ナタポン",
+   "speaker": "A",
    "text": "こちらはナタポンさんです。",
-   "src": "cue"
+   "src": "guess"
   },
   {
    "speaker": "ナタポン",

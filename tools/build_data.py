@@ -9,10 +9,11 @@ data/particles/<book>/lesson_NN.json particle ranges (tools/tag_particles.py) ->
   -> data/lessons/<book>/lesson_NN.json   (what the app fetches)
   -> data/books.json
 """
-import hashlib
 import json
 import re
 from pathlib import Path
+
+from asr_fingerprint import fingerprint
 
 ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / "data"
@@ -51,9 +52,8 @@ def build_book(book):
                 if it.get("textless"):
                     lab = load(D / "labeled" / book / f"{it['track']}.json")   # tools/label_asr.py: guessed speakers
                     asr = load(D / "asr" / book / f"{it['track']}.json")
-                    sha = asr and hashlib.sha1("\n".join(s["text"] for s in asr["segments"] if s["text"].strip()).encode()).hexdigest()
-                    if lab and asr and lab.get("sha1") != sha:
-                        print(f"warning: data/labeled/{book}/{it['track']}.json is stale (data/asr changed); rerun tools/label_asr.py")
+                    if lab and (not asr or lab.get("sha1") != fingerprint(asr["segments"], les)):
+                        print(f"warning: data/labeled/{book}/{it['track']}.json is stale (data/asr or the lesson script changed); rerun tools/label_asr.py")
                         lab = None
                     if lab:
                         it["lines"] = [{"speaker": s["speaker"], "text": s["text"], "register": register(s["text"]), "asr": True,

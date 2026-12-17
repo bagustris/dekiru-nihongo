@@ -9,13 +9,16 @@ lesson's scripted lines; a near-exact match takes that line's speaker (src "scri
 more often than right. data/asr/ is never edited; build_data.py prefers this file. Deterministic.
 Run with .venv/bin/python.
 """
-import hashlib
 import json
+import os
 import re
 from difflib import SequenceMatcher
 from pathlib import Path
 
 import fugashi
+
+from asr_fingerprint import fingerprint
+from transcribe import inside, valid_track
 
 ROOT = Path(__file__).resolve().parent.parent
 tagger = fugashi.Tagger()
@@ -24,7 +27,6 @@ MIN_RATIO = 0.88
 FAR_LEN = 10       # normalised chars needed to anchor on a line far from the last match
 WINDOW = 14        # how far ahead of the last match (in script lines) to look
 SHOP = re.compile(r"いらっしゃいませ|お待ちください")
-SHOP_ROLES = ("店員", "駅員", "運転手")
 VOICE = str.maketrans("パピプペポバビブベボ", "バビブベボパピプペポ")
 
 
@@ -38,16 +40,32 @@ def kana(text):
     return re.sub(r"[^ぁ-んー0-9一-龥]", "", s)
 
 
+def is_question(p):
+    """A question mark or a trailing か ('何階ですか'): Whisper often drops the ？."""
+    return bool(re.search(r"[?？]", p) or re.search(r"か[。.!！\s]*$", p))
+
+
 def pieces(text):
     """Whisper joins some turns with a space ('こんにちは あっこんにちは'); split on it."""
     return [p for p in re.split(r"[\s　]+", text.strip()) if p]
 
 
+HONORIFIC = re.compile(r"(さん|くん|君|ちゃん|様|先生)$")
+THIRD = re.compile(r"(こちらは|こちら|この人は|この方は|こちらの方は)$")
+
+
 def name_in(text, cast):
-    """Cast member introduced in `text` ('私はパクです', 'ユナと申します'), tolerating voiced/unvoiced mishearing."""
+    """Cast member who introduces themselves ('私はパクです', 'ユナと申します'), tolerating voiced/unvoiced mishearing.
+
+    Introductions of someone else ('こちらはナタポンさんです') and honorific forms do not count."""
     for n in sorted(cast, key=len, reverse=True):
+        if len(n) < 2:
+            continue
         for v in {n, n[0].translate(VOICE) + n[1:]}:
-            if len(n) >= 2 and re.search(rf"{re.escape(v)}[^、。 ]{{0,3}}(です|と申します|と言います|といいます)|私は{re.escape(v)}", text):
+            for m in re.finditer(re.escape(v) + r"([^、。 ]{0,3}?)(です|と申します|と言います|といいます)|私は" + re.escape(v), text):
+                gap = m.group(1) or ""
+                if HONORIFIC.search(v + gap) or THIRD.search(text[:m.start()]):
+                    continue
                 return n
     return None
 
@@ -92,7 +110,7 @@ def label_track(segs, script, cast):
             lab[i] = (script[best[1]][0], "script")
             ptr = best[1] + 1
     # cues
-    shop = next((r for r in SHOP_ROLES if r in cast), None)
+    shop = "店員" if "店員" in cast else None
     for i, p in enumerate(ps):
         if lab[i]:
             continue
@@ -103,7 +121,7 @@ def label_track(segs, script, cast):
             lab[i] = (shop, "cue")
     # monologue: nothing matched and one self-introduction -> a single speaker
     known = [x for x in lab if x]
-    if len(known) == 1 and known[0][1] == "cue" and not any("?" in p or "？" in p for p in ps) and len(ps) <= 8:
+    if len(known) == 1 and known[0][1] == "cue" and not any(is_question(p) for p in ps) and len(ps) <= 8:
         return [(p, known[0][0], "cue") for p in ps]
     # everything else: alternate A / B per piece. Naming a guess after the lesson's cast was wrong more often
     # than right (scenes differ from the scripted ones), so guesses stay generic.
@@ -119,11 +137,6 @@ def label_track(segs, script, cast):
     return out
 
 
-def fingerprint(segs):
-    """Hash of the ASR texts the labels were made from; build_data.py ignores labels once data/asr/ changes."""
-    return hashlib.sha1("\n".join(s["text"] for s in segs if s["text"].strip()).encode()).hexdigest()
-
-
 def main():
     stats = {"script": 0, "cue": 0, "guess": 0}
     for book in ("7024083", "7024084"):
@@ -134,18 +147,27 @@ def main():
                 for it in sec["items"]:
                     if not it.get("textless"):
                         continue
+                    if not valid_track(it["track"]):
+                        print(f"skipping invalid track id {it['track']!r}")
+                        continue
                     src = ROOT / "data" / "asr" / book / f"{it['track']}.json"
+                    out = ROOT / "data" / "labeled" / book / f"{it['track']}.json"
+                    if not (inside(src, ROOT / "data" / "asr") and inside(out, ROOT / "data" / "labeled")):
+                        continue
                     if not src.exists():
+                        out.unlink(missing_ok=True)   # no transcript any more: drop its orphaned labels
                         continue
                     segs = json.load(open(src))["segments"]
                     script, _ = scene_lines(lesson, sec["id"])
                     rows = label_track([s for s in segs if s["text"].strip()], script, cast)
                     for _, _, how in rows:
                         stats[how] += 1
-                    out = ROOT / "data" / "labeled" / book / f"{it['track']}.json"
                     out.parent.mkdir(parents=True, exist_ok=True)
-                    out.write_text(json.dumps({"sha1": fingerprint(segs), "lines": [{"speaker": s, "text": t, "src": h} for t, s, h in rows]},
+                    tmp = out.with_name(out.name + ".tmp")   # atomic: build_data.py never sees a half-written file
+                    tmp.write_text(json.dumps({"sha1": fingerprint(segs, lesson),
+                                               "lines": [{"speaker": s, "text": t, "src": h} for t, s, h in rows]},
                                               ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+                    os.replace(tmp, out)
     print(stats)
 
 

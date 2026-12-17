@@ -46,7 +46,7 @@ typed from scans of the book into `data/transcripts/7024084.json`; `parse_script
 file, so edit it rather than the lesson JSON. `tools/transcribe.py`
 (Whisper via faster-whisper, writes `data/asr/`) fills them with unlabeled lines (`asr: true`, with an
 "auto-transcribed" note per card); it has been run for every textless track and all of 7024085. Audio is decoded with ffmpeg.
-`tools/label_asr.py` (.venv, fugashi) guesses speakers for them -> `data/labeled/` (script match / self-introduction, else alternating A/B),
+`tools/label_asr.py` (.venv, fugashi) guesses speakers for them -> `data/labeled/` (script match / self-introduction / 店員 service phrase, else alternating A/B),
 which `build_data.py` prefers over `data/asr/`; `build_data.py` warns and falls back to the raw ASR when `data/asr/` changed (rerun it). It overwrites
 `data/labeled/`, so correct transcript text in `data/asr/`, then rerun. ASR lines get no particle colouring or
 word timings (those tools read only the parsed scripts).
