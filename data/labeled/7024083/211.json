@@ -1,5 +1,5 @@
 {
- "sha1": "34a9923ccbbdbb108997d70b7a3dc5d93ab31df8",
+ "sha1": "0747d74bf6e5433575c9eac0da04c23f65592acd",
  "lines": [
   {
    "speaker": "A",
@@ -37,9 +37,9 @@
    "src": "voice"
   },
   {
-   "speaker": "西川",
+   "speaker": "A",
    "text": "そうですか。日本語の勉強はどうですか?",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "ナタポン",
@@ -67,7 +67,7 @@
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "D",
    "text": "ごめんアルバイトがあったから",
    "src": "voice"
   },
@@ -77,7 +77,7 @@
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "D",
    "text": "西川さんこんばんは",
    "src": "voice"
   },
@@ -87,7 +87,7 @@
    "src": "voice"
   },
   {
-   "speaker": "F",
+   "speaker": "D",
    "text": "お腹すいた",
    "src": "voice"
   },
@@ -97,17 +97,17 @@
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "D",
    "text": "はい、メニュー見せて",
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "D",
    "text": "はい、これとこれ、あ、ビールも",
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "D",
    "text": "西川さんは休みの日何をしますか?",
    "src": "voice"
   },

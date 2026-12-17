@@ -1,5 +1,5 @@
 {
- "sha1": "2df94141854e86ef6a78c53e451e023479fd98e5",
+ "sha1": "50daab6320e643d87b529907edf8e8597cda6564",
  "lines": [
   {
    "speaker": "A",
@@ -17,52 +17,52 @@
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "パクさんは夏休み何をしますか",
    "src": "voice"
   },
   {
-   "speaker": "C",
+   "speaker": "B",
    "text": "私は国へ帰ります",
    "src": "voice"
   },
   {
-   "speaker": "C",
+   "speaker": "B",
    "text": "ダニエルさんも国へ帰りますか",
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "いいえ帰りません",
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "北海道へ行きます",
    "src": "voice"
   },
   {
-   "speaker": "C",
+   "speaker": "B",
    "text": "そうですかいいですね",
    "src": "voice"
   },
   {
-   "speaker": "アンナ",
+   "speaker": "B",
    "text": "あのすみません図書館は何時から何時までですか",
-   "src": "script"
-  },
-  {
-   "speaker": "図書館の人",
-   "text": "午前9時から午後5時までです",
-   "src": "script"
-  },
-  {
-   "speaker": "C",
-   "text": "そうですか休みはいつですか月曜日です",
    "src": "voice"
   },
   {
    "speaker": "C",
+   "text": "午前9時から午後5時までです",
+   "src": "voice"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですか休みはいつですか月曜日です",
+   "src": "voice"
+  },
+  {
+   "speaker": "B",
    "text": "そうですかありがとうございます",
    "src": "voice"
   },
@@ -72,7 +72,7 @@
    "src": "voice"
   },
   {
-   "speaker": "D",
+   "speaker": "B",
    "text": "図書館へ行きます。あ、私も行きます。",
    "src": "voice"
   }

@@ -159,7 +159,7 @@ async function renderLesson(book, n, seq) {
       const btn = h('button', { class: 'play', type: 'button', 'aria-label': `Play track ${it.track}`, 'aria-pressed': 'false' }, '▶');
       const card = h('article', { class: 'item', 'data-i': idx },
         h('div', { class: 'item-head' }, btn, h('span', { class: 'track' }, it.track)),
-        it.lines.some((ln) => ln.asr) ? h('p', { class: 'asr-note' }, '自動文字起こし Auto-transcribed (Whisper): may contain errors. Speaker names are matched from the lesson scripts where possible; letters (A, B, …) mark voices detected from the audio and can be wrong. No word highlighting.') : null,
+        it.lines.some((ln) => ln.asr) ? h('p', { class: 'asr-note' }, '自動文字起こし Auto-transcribed (Whisper): may contain errors. Names come from self-introductions where possible; letters (A, B, …) mark voices detected from the audio and can be wrong. No word highlighting.') : null,
         it.lines.length ? it.lines.map((ln) => lineEl(ln, words))
           : h('p', { class: 'muted' }, it.bookPage ? `スクリプトは本冊 p.${it.bookPage} を見てください。See the book, p.${it.bookPage} (no script text here).` : 'スクリプトなし No script text available (audio only).'));
       const act = () => {

@@ -1,5 +1,5 @@
 {
- "sha1": "6ee893cfc251e613b7888e173bf7861944fbc9da",
+ "sha1": "d09b6a992e56edef6405d698d203068d0e2724b5",
  "lines": [
   {
    "speaker": "A",
@@ -37,7 +37,7 @@
    "src": "voice"
   },
   {
-   "speaker": "C",
+   "speaker": "B",
    "text": "それでどうしたんですか",
    "src": "voice"
   },
@@ -72,7 +72,7 @@
    "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "ありがとうございました",
    "src": "voice"
   }

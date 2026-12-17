@@ -1,5 +1,5 @@
 {
- "sha1": "cee48929b823303198feca6bc5dde5368fa5ecca",
+ "sha1": "89e7c14569410456dba42cd179b3bef235d020bd",
  "lines": [
   {
    "speaker": "A",
@@ -62,7 +62,7 @@
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "へー",
    "src": "voice"
   },
@@ -77,9 +77,9 @@
    "src": "voice"
   },
   {
-   "speaker": "パク",
+   "speaker": "A",
    "text": "ありがとうございます",
-   "src": "script"
+   "src": "voice"
   }
  ]
 }

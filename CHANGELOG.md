@@ -12,7 +12,10 @@ source of truth for the app version.
 ## [0.2.8]
 
 ### Changed
-- Speaker labels on auto-transcribed listening tracks now come from the audio: speech turns are found with the sherox / sherpa-onnx pyannote segmentation model, embedded with CAM++ and clustered into voices, so one letter (A, B, C) means one voice for the whole track instead of alternating per line. A voice with a self-introduction (or 店員 phrase) is named after it throughout; script matches still name only their own line. Measured on 15 hand-typed tracks with known speakers (Whisper large-v3, each track's own script excluded): 69% of lines are attributed to the right voice, up from 42% with alternating A/B. Letters are still faded and can be wrong, mostly where one person's voice is split in two (`tools/diarize.py` -> `data/diar/`, `tools/fetch_diar_model.sh`).
+- Speaker labels on auto-transcribed listening tracks now come from the audio. Each transcript piece (Whisper's spaces split a line into turns) is cut out of the audio, embedded with a speaker-embedding model (CAM++, via sherox / sherpa-onnx) and the pieces are clustered into voices, so one letter (A, B, C) means one voice for the whole track instead of alternating per line. A voice with a self-introduction (「私はパクです」) or a 店員 phrase is named after it throughout; script matching is no longer used once voices are known, because it was right only about 40% of the time on tracks with known speakers and overrode the voice. Measured on 15 hand-typed tracks with known speakers (Whisper large-v3-turbo, each track's own script excluded): 84% of lines are attributed to the right voice, up from 42% with alternating A/B, and 85% of the names shown are right, up from 52%. On the 485 scripted tracks, clustering the true line spans gets 92% of lines right. Letters are still faded and can be wrong, mostly where one person's voice is split in two or two voices are merged (`tools/diarize.py` -> `data/diar/`, `tools/fetch_diar_model.sh`).
+
+### Fixed
+- `tools/label_asr.py` could pick a different cast name from run to run when a line mentions two names of equal length (it iterated a set); ties are now broken by name.
 
 ## [0.2.7]
 

@@ -1,5 +1,5 @@
 {
- "sha1": "7caf333567011f1e463130b8e0dbbdc1e78c31a0",
+ "sha1": "af59c02a3a7e6f553a274fa8e9497ea520aae666",
  "lines": [
   {
    "speaker": "A",
@@ -12,22 +12,22 @@
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "はいありますよ",
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "3回あります",
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "北海道でスキーをしたり美味しいものを食べたりしました",
    "src": "voice"
   },
   {
-   "speaker": "C",
+   "speaker": "B",
    "text": "そうですか",
    "src": "voice"
   },
@@ -42,32 +42,32 @@
    "src": "voice"
   },
   {
-   "speaker": "D",
+   "speaker": "A",
    "text": "そうですね",
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "グレイトはどうですか",
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "A",
    "text": "グレイト",
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "駅から近くて部屋から海が見えるホテルです",
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "私は去年友達と泊まりました",
    "src": "voice"
   },
   {
-   "speaker": "D",
+   "speaker": "A",
    "text": "そうですか",
    "src": "voice"
   },
@@ -77,12 +77,12 @@
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "とても美味しかったです",
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "新鮮な魚料理をたくさん食べました",
    "src": "voice"
   },
@@ -92,32 +92,32 @@
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "あこのホテルのちゃんちゃん焼きという料理は美味しいですからぜひ食べてください",
    "src": "voice"
   },
   {
-   "speaker": "C",
+   "speaker": "A",
    "text": "そうですかわかりました",
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "あインターネットで予約することができますよ",
    "src": "voice"
   },
   {
-   "speaker": "D",
+   "speaker": "A",
    "text": "そうですか",
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "北海道の冬はとても寒いですから",
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "毛糸の帽子や手袋を持って行った方がいいですよ",
    "src": "voice"
   },

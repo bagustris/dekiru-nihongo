@@ -1,5 +1,5 @@
 {
- "sha1": "dbc88ab855ae8310e1ed2daec581f01b7c6ffa76",
+ "sha1": "f946f1d24efe564f1404fc73a91974e5075e17ce",
  "lines": [
   {
    "speaker": "C",
@@ -7,7 +7,7 @@
    "src": "voice"
   },
   {
-   "speaker": "C",
+   "speaker": "D",
    "text": "え、いつ行くの?",
    "src": "voice"
   },
@@ -32,7 +32,7 @@
    "src": "voice"
   },
   {
-   "speaker": "D",
+   "speaker": "E",
    "text": "へえ",
    "src": "voice"
   },
@@ -52,7 +52,7 @@
    "src": "voice"
   },
   {
-   "speaker": "D",
+   "speaker": "E",
    "text": "うんうん",
    "src": "voice"
   },
@@ -62,7 +62,7 @@
    "src": "voice"
   },
   {
-   "speaker": "D",
+   "speaker": "C",
    "text": "へーどこで買えるの?",
    "src": "voice"
   },
@@ -92,7 +92,7 @@
    "src": "voice"
   },
   {
-   "speaker": "D",
+   "speaker": "E",
    "text": "へー",
    "src": "voice"
   },

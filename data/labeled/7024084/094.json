@@ -1,5 +1,5 @@
 {
- "sha1": "2dec16cfc6db84336725e870f0ca1676de9cfc7f",
+ "sha1": "c57b77b372d64f78ac324a2070d59a6dfddd525c",
  "lines": [
   {
    "speaker": "C",
@@ -22,7 +22,7 @@
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "C",
    "text": "うわー、きれいですね。",
    "src": "voice"
   },
@@ -62,7 +62,7 @@
    "src": "voice"
   },
   {
-   "speaker": "D",
+   "speaker": "C",
    "text": "いいですね",
    "src": "voice"
   },

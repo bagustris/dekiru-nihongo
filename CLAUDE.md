@@ -24,8 +24,8 @@ tools/resample_16k.sh                # audio/ mp3 -> work/16k/ wav (alignment in
 tools/fetch_align_model.sh           # Japanese hiragana CTC (ONNX, 317 MB) -> work/models/ja-hiragana/
 .venv/bin/python tools/align_words.py   # sherox forced alignment -> data/align/<book>/<track>.json
 .venv/bin/python tools/tag_particles.py # 助詞 ranges -> data/particles/ (coloured in the UI, setting showParticles)
-tools/fetch_diar_model.sh            # pyannote segmentation + CAM++ embedding (~35 MB) -> work/models/diar/
-../sherox/.venv/bin/python tools/diarize.py         # who speaks when on text-less tracks -> data/diar/ (--eval scores it on scripted tracks)
+tools/fetch_diar_model.sh            # CAM++ speaker embedding (28 MB) -> work/models/diar/
+../sherox/.venv/bin/python tools/diarize.py         # voice per ASR piece on text-less tracks -> data/diar/ (--eval scores it on scripted tracks)
 python3 tools/build_data.py          # merge -> data/lessons/<book>/ + data/books.json
 ```
 
@@ -48,8 +48,8 @@ typed from scans of the book into `data/transcripts/7024084.json`; `parse_script
 file, so edit it rather than the lesson JSON. `tools/transcribe.py`
 (Whisper via faster-whisper, writes `data/asr/`) fills them with unlabeled lines (`asr: true`, with an
 "auto-transcribed" note per card); it has been run for every textless track and all of 7024085. Audio is decoded with ffmpeg.
-`tools/diarize.py` (sherpa-onnx + scipy: `../sherox/.venv` has both; `.venv` needs `uv pip install sherpa-onnx scipy`) finds speech turns and clusters them into voices (pyannote segmentation + CAM++, thr 0.5, at least 2 voices) -> `data/diar/`; `--eval` scores it on the scripted tracks (true speakers from `data/align/`) and `--typed` on the hand-typed 7024084 tracks. Rerun it, then `label_asr.py`, whenever `data/asr/` changes.
-`tools/label_asr.py` (.venv, fugashi) labels them -> `data/labeled/`: each Whisper piece takes the voice over it (src `voice`), a voice with a self-introduction / 店員 cue is named after it throughout (script matches name only their own piece: spreading them was right just 36% of the time), other voices are lettered A, B, C (skipping the lesson cast's letters) (without `data/diar/` it falls back to alternating A/B, src `guess`),
+`tools/diarize.py` (sherpa-onnx + scipy: `../sherox/.venv` has both; `.venv` needs `uv pip install sherpa-onnx scipy`) embeds each ASR piece's audio (CAM++) and clusters the pieces into voices (average linkage, thr 0.5, >= 2 voices, voices under 1.5 s of speech merged away) -> `data/diar/<book>/<track>.json` (`{"pieces": [voice id per piece]}`). Clustering pieces beat clustering pyannote speech turns (turns often straddle two speakers) and word timestamps did not help. `--eval` scores the clustering on the scripted tracks, with true speakers from the lesson and line spans from `data/align/` (so it ignores Whisper's piece boundaries). Rerun it, then `label_asr.py`, whenever `data/asr/` changes.
+`tools/label_asr.py` (.venv, fugashi) labels them -> `data/labeled/`: each Whisper piece takes its voice (src `voice`); a voice with a self-introduction / 店員 cue is named after it throughout (the cue piece itself has src `cue`); other voices are lettered A, B, C (skipping the lesson cast's letters). Script matching is skipped when voices exist (it was right ~40% of the time and overrode the voice); without `data/diar/` it runs, then alternates A/B (src `guess`),
 which `build_data.py` prefers over `data/asr/`; `build_data.py` warns and falls back to the raw ASR when `data/asr/` changed (rerun it). It overwrites
 `data/labeled/`, so correct transcript text in `data/asr/`, then rerun. ASR lines get no particle colouring or
 word timings (those tools read only the parsed scripts).

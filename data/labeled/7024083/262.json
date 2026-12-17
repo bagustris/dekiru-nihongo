@@ -1,5 +1,5 @@
 {
- "sha1": "21e2525c49893206e056083976dd04c97b7966d7",
+ "sha1": "a1b3c1bb7d358339c9e5fe5c8036713e2c1fe3f8",
  "lines": [
   {
    "speaker": "A",
@@ -17,7 +17,7 @@
    "src": "voice"
   },
   {
-   "speaker": "C",
+   "speaker": "B",
    "text": "あ、本当だ",
    "src": "voice"
   },
@@ -62,9 +62,9 @@
    "src": "voice"
   },
   {
-   "speaker": "マルコ",
+   "speaker": "B",
    "text": "パクさんこれは何ですか",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "A",
@@ -72,7 +72,7 @@
    "src": "voice"
   },
   {
-   "speaker": "C",
+   "speaker": "B",
    "text": "へえ",
    "src": "voice"
   },
@@ -82,7 +82,7 @@
    "src": "voice"
   },
   {
-   "speaker": "C",
+   "speaker": "B",
    "text": "へえいいですね",
    "src": "voice"
   }

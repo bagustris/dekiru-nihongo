@@ -1,5 +1,5 @@
 {
- "sha1": "b70a284a3241d50b8d296c70f7190afbb827804e",
+ "sha1": "27da9b1d61d4bd69e0005eaeebf2e1ef657afb79",
  "lines": [
   {
    "speaker": "C",
@@ -22,7 +22,7 @@
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "C",
    "text": "ああ",
    "src": "voice"
   },

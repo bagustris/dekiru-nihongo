@@ -1,5 +1,5 @@
 {
- "sha1": "7c41c30d296ff4150a4965b32be1f1461f6e4bc9",
+ "sha1": "66b6ef5bd597fd0cf0e8c3cb2c7bef6956574c88",
  "lines": [
   {
    "speaker": "A",
@@ -42,9 +42,9 @@
    "src": "voice"
   },
   {
-   "speaker": "ダニエル",
+   "speaker": "A",
    "text": "そうですか。頑張ってくださいね。",
-   "src": "script"
+   "src": "voice"
   }
  ]
 }

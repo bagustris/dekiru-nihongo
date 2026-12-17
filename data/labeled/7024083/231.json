@@ -1,5 +1,5 @@
 {
- "sha1": "0342bb4efe8e8daee86b732a54ac017a11caa590",
+ "sha1": "c872fff7e3913605b52a51e177228d8e8a2ea691",
  "lines": [
   {
    "speaker": "A",
@@ -12,12 +12,12 @@
    "src": "voice"
   },
   {
-   "speaker": "マルコ",
+   "speaker": "A",
    "text": "そうですか。病院へ行きましたか?",
-   "src": "script"
+   "src": "voice"
   },
   {
-   "speaker": "C",
+   "speaker": "B",
    "text": "いえ。",
    "src": "voice"
   },
@@ -32,12 +32,12 @@
    "src": "voice"
   },
   {
-   "speaker": "D",
+   "speaker": "C",
    "text": "パクさんパクユナさんこちらに入ってください",
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "D",
    "text": "はいどうしましたか",
    "src": "voice"
   },
@@ -47,7 +47,7 @@
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "D",
    "text": "何度ですか",
    "src": "voice"
   },
@@ -57,12 +57,12 @@
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "D",
    "text": "高いですねちょっと口を開けてください",
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "D",
    "text": "あー風邪ですね薬を飲んでゆっくり休んでください",
    "src": "voice"
   },
@@ -72,7 +72,7 @@
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "D",
    "text": "そうですね出かけてもいいですが人が多いところは行かないでください",
    "src": "voice"
   },
@@ -82,34 +82,34 @@
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "D",
    "text": "処方箋を出しますから薬局へ行って薬をもらってください",
    "src": "voice"
   },
   {
-   "speaker": "ダニエル",
+   "speaker": "B",
    "text": "はいわかりましたありがとうございました",
-   "src": "script"
+   "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "D",
    "text": "お大事に",
    "src": "voice"
   },
   {
-   "speaker": "薬剤師",
+   "speaker": "C",
    "text": "パクさん薬は1日に3回飲んでください",
-   "src": "script"
+   "src": "voice"
   },
   {
-   "speaker": "F",
+   "speaker": "C",
    "text": "この赤い薬はご飯を食べる前に",
    "src": "voice"
   },
   {
-   "speaker": "薬剤師",
+   "speaker": "C",
    "text": "こちらの薬はご飯を食べてから飲んでください",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "B",
@@ -117,7 +117,7 @@
    "src": "voice"
   },
   {
-   "speaker": "F",
+   "speaker": "C",
    "text": "お大事に",
    "src": "voice"
   }

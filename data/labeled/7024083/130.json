@@ -1,5 +1,5 @@
 {
- "sha1": "8b5011cb23ae916e5f9e0c496b08d2988293a17d",
+ "sha1": "4e61c4d3d34c38e497fe84216838707d59fd108e",
  "lines": [
   {
    "speaker": "A",
@@ -47,9 +47,9 @@
    "src": "voice"
   },
   {
-   "speaker": "ワン",
+   "speaker": "C",
    "text": "もしもしアンナさん今はどこにいますか",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "D",
@@ -62,9 +62,9 @@
    "src": "voice"
   },
   {
-   "speaker": "メアリー",
+   "speaker": "C",
    "text": "わかりました今そこへ行きます",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "C",
@@ -92,9 +92,9 @@
    "src": "voice"
   },
   {
-   "speaker": "メアリー",
+   "speaker": "C",
    "text": "そうですね美味しいですね",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "A",
@@ -102,9 +102,9 @@
    "src": "voice"
   },
   {
-   "speaker": "ナタポン",
+   "speaker": "C",
    "text": "アンナさんが作りました",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "E",
@@ -127,9 +127,9 @@
    "src": "voice"
   },
   {
-   "speaker": "ワン",
+   "speaker": "C",
    "text": "あありがとうございます",
-   "src": "script"
+   "src": "voice"
   }
  ]
 }

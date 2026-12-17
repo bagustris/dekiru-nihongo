@@ -1,5 +1,5 @@
 {
- "sha1": "d77c486794925210f4799f01405fe470c8481c1f",
+ "sha1": "1ddaed619a33de939e4833e7bac03392f8a9175a",
  "lines": [
   {
    "speaker": "A",
@@ -37,7 +37,7 @@
    "src": "cue"
   },
   {
-   "speaker": "A",
+   "speaker": "パク",
    "text": "カルロスさんお国はどちらですか",
    "src": "voice"
   },
@@ -47,12 +47,12 @@
    "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "パク",
    "text": "そうですか",
    "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "パク",
    "text": "カルロスさんは学生ですか",
    "src": "voice"
   },
@@ -74,7 +74,7 @@
   {
    "speaker": "パク",
    "text": "はい青空日本語学校の学生です",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "カルロス",
@@ -82,14 +82,14 @@
    "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "パク",
    "text": "私の趣味は旅行と映画です",
    "src": "voice"
   },
   {
    "speaker": "カルロス",
    "text": "あ私の趣味も旅行です",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "A",

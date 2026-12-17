@@ -1,5 +1,5 @@
 {
- "sha1": "785b72c95ccc685a539b5d34e2cbcd8ecb066a86",
+ "sha1": "def252f5ab386c9617614dd16d157c3e878d2793",
  "lines": [
   {
    "speaker": "A",
@@ -12,14 +12,14 @@
    "src": "voice"
   },
   {
-   "speaker": "パク",
+   "speaker": "A",
    "text": "そうですか、ありがとうございます",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "店員",
    "text": "いらっしゃいませ",
-   "src": "script"
+   "src": "cue"
   },
   {
    "speaker": "A",
@@ -32,14 +32,14 @@
    "src": "voice"
   },
   {
-   "speaker": "客",
+   "speaker": "A",
    "text": "ありがとうございます",
-   "src": "script"
+   "src": "voice"
   },
   {
-   "speaker": "パク",
+   "speaker": "A",
    "text": "すみません、これはいくらですか?",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "C",
@@ -57,14 +57,14 @@
    "src": "voice"
   },
   {
-   "speaker": "店員",
+   "speaker": "C",
    "text": "5万8000円です",
-   "src": "script"
+   "src": "voice"
   },
   {
-   "speaker": "客",
+   "speaker": "A",
    "text": "そうですかじゃあそれをください",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "店員",
@@ -82,7 +82,7 @@
    "src": "voice"
   },
   {
-   "speaker": "D",
+   "speaker": "A",
    "text": "中盤をお願い",
    "src": "voice"
   },
@@ -97,7 +97,7 @@
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "A",
    "text": "豚肉",
    "src": "voice"
   },
@@ -117,7 +117,7 @@
    "src": "voice"
   },
   {
-   "speaker": "F",
+   "speaker": "D",
    "text": "このビールはどこのビールですか",
    "src": "voice"
   },
@@ -127,7 +127,7 @@
    "src": "voice"
   },
   {
-   "speaker": "F",
+   "speaker": "D",
    "text": "そうですかじゃあカレーを2つとビールを2つください",
    "src": "voice"
   },

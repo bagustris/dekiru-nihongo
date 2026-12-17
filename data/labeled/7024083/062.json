@@ -1,108 +1,108 @@
 {
- "sha1": "117622d71964278e0fc98b135fce277058ee0af5",
+ "sha1": "ce697005a837173815b3838aa9724e5a7a61053d",
  "lines": [
   {
-   "speaker": "パク",
+   "speaker": "A",
    "text": "ナタポンさんのお国はどちらですか",
-   "src": "script"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "タイです",
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "タイですか",
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "タイから日本までどのくらいですか",
    "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "6時間くらいです",
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "そうですか",
    "src": "voice"
   },
   {
-   "speaker": "パク",
+   "speaker": "A",
    "text": "タイのどこですか",
-   "src": "script"
-  },
-  {
-   "speaker": "ナタポン",
-   "text": "アユタヤです",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "B",
+   "text": "アユタヤです",
+   "src": "voice"
+  },
+  {
+   "speaker": "A",
    "text": "アユタヤ",
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "アユタヤはどんなところですか",
    "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "静かなところです",
    "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "そしてきれいです",
    "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "古いお寺や大きい川などがあります",
    "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "お寺は夜とてもきれいです",
    "src": "voice"
   },
   {
-   "speaker": "ワン",
+   "speaker": "A",
    "text": "そうですか、いいですね",
-   "src": "script"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "果物もたくさんあります",
    "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "タイの果物はとてもおいしいですよ",
    "src": "voice"
   },
   {
-   "speaker": "C",
+   "speaker": "B",
    "text": "へー",
    "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "タイは11月から5月まで雨が少ないです",
    "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "ぜひタイへ来てください",
    "src": "voice"
   },
   {
-   "speaker": "D",
+   "speaker": "A",
    "text": "はい、ありがとうございます",
    "src": "voice"
   }

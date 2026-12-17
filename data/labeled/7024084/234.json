@@ -1,5 +1,5 @@
 {
- "sha1": "40327200bd546ee3bc07de18a5e0e39a00bc635e",
+ "sha1": "fa12516affbe70fa9a8b0872c50333da46eaf744",
  "lines": [
   {
    "speaker": "D",
@@ -47,7 +47,7 @@
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "D",
    "text": "そうですか",
    "src": "voice"
   },

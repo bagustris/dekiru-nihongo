@@ -1,5 +1,5 @@
 {
- "sha1": "c4a41f21401e2a7bbaef68a46fb2be2f24e5b6f5",
+ "sha1": "8d96297f136a8a395f32852bb19927be0fe0ee7e",
  "lines": [
   {
    "speaker": "A",
@@ -52,9 +52,9 @@
    "src": "voice"
   },
   {
-   "speaker": "メアリー",
+   "speaker": "A",
    "text": "映画を見ることです",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "A",
@@ -117,9 +117,9 @@
    "src": "voice"
   },
   {
-   "speaker": "ワン",
+   "speaker": "A",
    "text": "あの木村さんの趣味は何ですか",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "A",
@@ -182,7 +182,7 @@
    "src": "voice"
   },
   {
-   "speaker": "パク",
+   "speaker": "A",
    "text": "ありがとうございます",
    "src": "voice"
   }

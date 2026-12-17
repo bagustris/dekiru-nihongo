@@ -8,11 +8,11 @@ lesson's scripted lines; a near-exact match takes that line's speaker (src "scri
 (src "guess"): the scenes often differ from the scripted ones, so naming guesses after the cast was wrong
 more often than right. data/asr/ is never edited; build_data.py prefers this file. Deterministic.
 
-When tools/diarize.py has written data/diar/<book>/<track>.json, the guess comes from the audio instead: each
-piece takes the voice that speaks over it (src "voice"). A voice with a self-introduction / 店員 cue is named
-after it throughout (script matches name only their own piece), and the other voices are lettered A, B, C by
-first appearance, skipping letters the lesson's cast already uses. Without a diar file the A/B alternation above
-is the fallback. Run with .venv/bin/python.
+When tools/diarize.py has written data/diar/<book>/<track>.json (one voice id per piece, clustered from the audio),
+the guess comes from the voices instead: each piece takes its voice (src "voice"), script matching is skipped, a voice
+with a self-introduction / 店員 cue is named after it throughout (src "cue" on the cue piece itself), and the other
+voices are lettered A, B, C by first appearance, skipping letters the lesson's cast already uses. Without a diar
+file the script matching and A/B alternation above are the fallback. Run with .venv/bin/python.
 """
 import json
 import os
@@ -65,7 +65,7 @@ def name_in(text, cast):
     """Cast member who introduces themselves ('私はパクです', 'ユナと申します'), tolerating voiced/unvoiced mishearing.
 
     Introductions of someone else ('こちらはナタポンさんです') and honorific forms do not count."""
-    for n in sorted(cast, key=len, reverse=True):
+    for n in sorted(cast, key=lambda n: (-len(n), n)):   # ties by name: set order changes with PYTHONHASHSEED
         if len(n) < 2:
             continue
         for v in {n, n[0].translate(VOICE) + n[1:]}:
@@ -89,31 +89,6 @@ def scene_lines(lesson, sec_id):
     return out, len(sec_first[0]["items"]) if sec_first else 0
 
 
-def piece_voices(segs, turns):
-    """Voice id for each piece (same order as `pieces`); `turns` must not be empty.
-
-    Whisper gives times per segment only, so a segment's span is shared between its pieces by length; a piece takes
-    the voice with the most speech over its span (the nearest turn when it falls in a pause)."""
-    out = []
-    for s in segs:
-        ps = pieces(s["text"])
-        total = sum(len(p) for p in ps) or 1
-        a = s["start"]
-        for p in ps:
-            b = a + (s["end"] - s["start"]) * len(p) / total
-            ov = Counter()
-            for x, y, v in turns:
-                if min(b, y) > max(a, x):
-                    ov[v] += min(b, y) - max(a, x)
-            if ov:
-                out.append(ov.most_common(1)[0][0])
-            else:
-                m = (a + b) / 2
-                out.append(min(turns, key=lambda t: abs((t[0] + t[1]) / 2 - m))[2])
-            a = b
-    return out
-
-
 def name_voices(lab, voices, cast):
     """{voice: cast name} for voices with a self-introduction / 店員 cue, when all their named pieces agree.
 
@@ -135,7 +110,12 @@ def name_voices(lab, voices, cast):
     return {v: n for n, (v, _) in claim.items()}
 
 
-def label_track(segs, script, cast, turns=None):
+def label_track(segs, script, cast, voices=None):
+    if voices:
+        # Script matches are only a stand-in for knowing who is who. Once voices are known they hurt: on tracks with known
+        # speakers they were right 40% of the time and overrode the voice (voice accuracy 0.75 with them, 0.83 without;
+        # asserted names 55% right with them, 85% without).
+        script = []
     ps = []
     for s in segs:
         parts = pieces(s["text"])
@@ -176,8 +156,7 @@ def label_track(segs, script, cast, turns=None):
     known = [x for x in lab if x]
     if len(known) == 1 and known[0][1] == "cue" and not any(is_question(p) for p in ps) and len(ps) <= 8:
         return [(p, known[0][0], "cue") for p in ps]
-    if turns:
-        voices = piece_voices(segs, turns)
+    if voices:
         named = name_voices(lab, voices, cast)
         taken = {unicodedata.normalize("NFKC", n) for n in cast}   # a lesson may cast speakers 'Ａ' / 'Ｂ': never reuse those letters
         free = [c for c in "ABCDEFGHIJKLMNOPQRSTUVWXYZ" if c not in taken]
@@ -231,7 +210,12 @@ def main():
                     dfile = ROOT / "data" / "diar" / book / f"{it['track']}.json"
                     diar = json.load(open(dfile)) if dfile.exists() else None
                     script, _ = scene_lines(lesson, sec["id"])
-                    rows = label_track([s for s in segs if s["text"].strip()], script, cast, diar["turns"] if diar else None)
+                    segs = [s for s in segs if s["text"].strip()]
+                    voices = diar["pieces"] if diar else None
+                    if voices is not None and len(voices) != sum(len(pieces(s["text"])) for s in segs):
+                        print(f"warning: data/diar/{book}/{it['track']}.json does not match data/asr (rerun tools/diarize.py); using A/B guesses")
+                        voices = None
+                    rows = label_track(segs, script, cast, voices)
                     for _, _, how in rows:
                         stats[how] += 1
                     out.parent.mkdir(parents=True, exist_ok=True)

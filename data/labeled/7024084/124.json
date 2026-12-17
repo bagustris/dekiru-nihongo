@@ -1,5 +1,5 @@
 {
- "sha1": "98735c077f843c245165d278afc7172e457e050a",
+ "sha1": "1bafbfd057a9b1e88f9a6f05f57b9a277e1bbc21",
  "lines": [
   {
    "speaker": "A",
@@ -12,7 +12,7 @@
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "ええ",
    "src": "voice"
   },
@@ -67,7 +67,7 @@
    "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "はい",
    "src": "voice"
   },
@@ -87,7 +87,7 @@
    "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "ご視聴ありがとうございました",
    "src": "voice"
   }

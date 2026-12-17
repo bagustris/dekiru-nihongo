@@ -1,5 +1,5 @@
 {
- "sha1": "3d30207e3129c0bdc2193924dabbbd6e3bc3edb4",
+ "sha1": "14e204c271565979c76b7671da543ba3edb13366",
  "lines": [
   {
    "speaker": "C",
@@ -77,32 +77,32 @@
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "C",
    "text": "雨降りませんでしたね",
    "src": "voice"
   },
   {
-   "speaker": "F",
+   "speaker": "D",
    "text": "はいよかったですね",
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "C",
    "text": "あーもう人がたくさん集まっていますね",
    "src": "voice"
   },
   {
-   "speaker": "F",
+   "speaker": "D",
    "text": "そろそろ始まりますよ",
    "src": "voice"
   },
   {
-   "speaker": "F",
+   "speaker": "D",
    "text": "早く行きましょう",
    "src": "voice"
   },
   {
-   "speaker": "E",
+   "speaker": "D",
    "text": "そうですね",
    "src": "voice"
   }
