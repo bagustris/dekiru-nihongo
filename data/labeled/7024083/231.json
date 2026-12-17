@@ -1,125 +1,125 @@
 {
- "sha1": "d36c252527b225b124faff674e79fe6dc616c97c",
+ "sha1": "280ad32c4d0782d4095dcab778dc7519a7887ac4",
  "lines": [
   {
    "speaker": "A",
    "text": "パクさん、どうしたんですか?顔が赤いですよ。",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "昨日から熱があるんです。喉も痛いんです。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "マルコ",
+   "speaker": "A",
    "text": "そうですか。病院へ行きましたか?",
-   "src": "script"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "いえ。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "え?早く行ったほうがいいですよ。",
-   "src": "guess"
-  },
-  {
-   "speaker": "A",
-   "text": "そうですね。今日、アルバイトが終わってから病院へ行きます。",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
-   "text": "パクさんパクユナさんこちらに入ってください",
-   "src": "guess"
+   "text": "そうですね。今日、アルバイトが終わってから病院へ行きます。",
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
+   "text": "パクさんパクユナさんこちらに入ってください",
+   "src": "voice"
+  },
+  {
+   "speaker": "D",
    "text": "はいどうしましたか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "昨日から熱があるんです喉も痛いんです",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "何度ですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "38度です",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "高いですねちょっと口を開けてください",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "あー風邪ですね薬を飲んでゆっくり休んでください",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "あの先生明日は出かけてもいいですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "そうですね出かけてもいいですが人が多いところは行かないでください",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "はい",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "処方箋を出しますから薬局へ行って薬をもらってください",
-   "src": "guess"
-  },
-  {
-   "speaker": "ダニエル",
-   "text": "はいわかりましたありがとうございました",
-   "src": "script"
-  },
-  {
-   "speaker": "A",
-   "text": "お大事に",
-   "src": "guess"
-  },
-  {
-   "speaker": "薬剤師",
-   "text": "パクさん薬は1日に3回飲んでください",
-   "src": "script"
-  },
-  {
-   "speaker": "A",
-   "text": "この赤い薬はご飯を食べる前に",
-   "src": "guess"
-  },
-  {
-   "speaker": "薬剤師",
-   "text": "こちらの薬はご飯を食べてから飲んでください",
-   "src": "script"
-  },
-  {
-   "speaker": "A",
-   "text": "はい、わかりました",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
+   "text": "はいわかりましたありがとうございました",
+   "src": "voice"
+  },
+  {
+   "speaker": "D",
    "text": "お大事に",
-   "src": "guess"
+   "src": "voice"
+  },
+  {
+   "speaker": "C",
+   "text": "パクさん薬は1日に3回飲んでください",
+   "src": "voice"
+  },
+  {
+   "speaker": "C",
+   "text": "この赤い薬はご飯を食べる前に",
+   "src": "voice"
+  },
+  {
+   "speaker": "C",
+   "text": "こちらの薬はご飯を食べてから飲んでください",
+   "src": "voice"
+  },
+  {
+   "speaker": "B",
+   "text": "はい、わかりました",
+   "src": "voice"
+  },
+  {
+   "speaker": "C",
+   "text": "お大事に",
+   "src": "voice"
   }
  ]
 }

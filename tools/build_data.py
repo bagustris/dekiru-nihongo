@@ -13,7 +13,7 @@ import json
 import re
 from pathlib import Path
 
-from asr_fingerprint import fingerprint
+from asr_fingerprint import diar_stale, fingerprint, read_diar
 
 ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / "data"
@@ -52,12 +52,19 @@ def build_book(book):
                 if it.get("textless"):
                     lab = load(D / "labeled" / book / f"{it['track']}.json")   # tools/label_asr.py: guessed speakers
                     asr = load(D / "asr" / book / f"{it['track']}.json")
-                    if lab and (not asr or lab.get("sha1") != fingerprint(asr["segments"], les)):
-                        print(f"warning: data/labeled/{book}/{it['track']}.json is stale (data/asr or the lesson script changed); rerun tools/label_asr.py")
+                    try:
+                        diar = read_diar(D / "diar" / book / f"{it['track']}.json")
+                    except ValueError as e:
+                        print(f"warning: data/diar/{book}/{it['track']}.json is unusable ({e}); rerun tools/diarize.py")
+                        diar = None
+                    if diar and asr and diar_stale(diar, asr["segments"], D.parent / "audio" / book / f"{it['track']}.mp3"):
+                        diar = None   # voices made from an older transcript / audio: the labels built on them are stale too
+                    if lab and (not asr or lab.get("sha1") != fingerprint(asr["segments"], les, diar)):
+                        print(f"warning: data/labeled/{book}/{it['track']}.json is stale (data/asr, data/diar or the lesson script changed); rerun tools/label_asr.py")
                         lab = None
                     if lab:
                         it["lines"] = [{"speaker": s["speaker"], "text": s["text"], "register": register(s["text"]), "asr": True,
-                                        **({"guess": True} if s.get("src") == "guess" else {})}
+                                        **({"guess": True} if s.get("src") in ("guess", "voice") else {})}
                                        for s in lab["lines"] if s["text"].strip()]
                     elif asr:
                         it["lines"] = [{"speaker": "", "text": s["text"], "register": register(s["text"]), "asr": True}

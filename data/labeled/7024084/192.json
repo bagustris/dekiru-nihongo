@@ -1,85 +1,85 @@
 {
- "sha1": "8f2cb8c1989fc33f93515cb6958777144a79eca5",
+ "sha1": "652a304f26875bed681ec6f48561df376a69cfa9",
  "lines": [
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "カップラーメンや冷凍食品などのインスタント食品についてどう思いますか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "そうですね。私はインスタント食品は便利でいいと思います。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "そうですか。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "毎日勉強やアルバイトが大変なので、料理をする時間があまりないんです。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "ええ。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "インスタント食品なら、忙しくてもすぐに食べられるので、私はよく利用しています。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "へえ。全然料理を作らないんですか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "いえ、休みの日など時間があるときは自分で作りますが",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "はい",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "一人暮らしなので材料が残ってしまうんです",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "ああ、そうですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "それで冷蔵庫の中で悪くなってしまう食品も多いです",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "はい",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "材料を残してしまうより上手にインスタント食品を利用した方がいいと思います",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "インスタント食品は忙しい一人暮らしの人にはとても便利なものだと思います",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "E",
    "text": "ご視聴ありがとうございました",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

@@ -1,15 +1,15 @@
 {
- "sha1": "f1f5a8ce03bd7e533b307645547c81ea8f3ca682",
+ "sha1": "9e1bc66c0545663e19e53247d4afcda3476c49de",
  "lines": [
   {
    "speaker": "A",
    "text": "こんにちは",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "カルロス",
    "text": "あっこんにちは",
-   "src": "guess"
+   "src": "named"
   },
   {
    "speaker": "パク",
@@ -17,19 +17,19 @@
    "src": "cue"
   },
   {
-   "speaker": "A",
+   "speaker": "パク",
    "text": "韓国から来ました",
-   "src": "guess"
+   "src": "named"
   },
   {
-   "speaker": "B",
+   "speaker": "パク",
    "text": "どうぞよろしくお願いします",
-   "src": "guess"
+   "src": "named"
   },
   {
-   "speaker": "A",
+   "speaker": "カルロス",
    "text": "こちらこそどうぞよろしくお願いします",
-   "src": "guess"
+   "src": "named"
   },
   {
    "speaker": "カルロス",
@@ -37,64 +37,64 @@
    "src": "cue"
   },
   {
-   "speaker": "A",
+   "speaker": "パク",
    "text": "カルロスさんお国はどちらですか",
-   "src": "guess"
+   "src": "named"
   },
   {
-   "speaker": "B",
+   "speaker": "カルロス",
    "text": "ブラジルです",
-   "src": "guess"
+   "src": "named"
   },
   {
-   "speaker": "A",
+   "speaker": "パク",
    "text": "そうですか",
-   "src": "guess"
+   "src": "named"
   },
   {
-   "speaker": "B",
+   "speaker": "パク",
    "text": "カルロスさんは学生ですか",
-   "src": "guess"
+   "src": "named"
   },
   {
-   "speaker": "A",
+   "speaker": "カルロス",
    "text": "いいえ学生じゃありません",
-   "src": "guess"
+   "src": "named"
   },
   {
-   "speaker": "B",
+   "speaker": "カルロス",
    "text": "会社員です",
-   "src": "guess"
+   "src": "named"
   },
   {
-   "speaker": "A",
+   "speaker": "カルロス",
    "text": "パクさんは学生ですか",
-   "src": "guess"
+   "src": "named"
   },
   {
    "speaker": "パク",
    "text": "はい青空日本語学校の学生です",
-   "src": "script"
+   "src": "named"
   },
   {
-   "speaker": "A",
+   "speaker": "カルロス",
    "text": "そうですかパクさんの趣味は何ですか",
-   "src": "guess"
+   "src": "named"
   },
   {
-   "speaker": "B",
+   "speaker": "パク",
    "text": "私の趣味は旅行と映画です",
-   "src": "guess"
+   "src": "named"
   },
   {
    "speaker": "カルロス",
    "text": "あ私の趣味も旅行です",
-   "src": "script"
+   "src": "named"
   },
   {
    "speaker": "A",
    "text": "わあ同じですね",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

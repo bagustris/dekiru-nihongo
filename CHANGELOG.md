@@ -9,6 +9,18 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [0.2.8]
+
+### Changed
+- Speaker labels on auto-transcribed listening tracks now come from the audio. Each transcript piece (Whisper's spaces split a line into turns) is cut out of the audio, embedded with a speaker-embedding model (CAM++, via sherox / sherpa-onnx) and the pieces are clustered into voices, so one letter (A, B, C) means one voice for the whole track instead of alternating per piece. A voice with a self-introduction (「私はパクです」) or a 店員 phrase is named after it throughout; script matching is no longer used once voices are known, because it was right only about 40% of the time on tracks with known speakers and overrode the voice. Measured on 15 hand-typed tracks with known speakers (Whisper large-v3-turbo with word timestamps, each track's own script excluded; 425 pieces): 84% of pieces are attributed to the right voice, up from 42% with alternating A/B; of the 54 pieces that get a cast name, 78% are right (50% of 48 before; the cast is taken from the lesson's other items, as for real text-less tracks). On the 485 scripted tracks, clustering the true line spans gets 92% of lines right. Tracks with one speaker (announcements, talks, self-introductions) stay one voice: a second voice is only forced when the best two-way split is clear, which finds 74% of single-voice test sets (none before, every track was split in two) at a cost of 1 point of line accuracy on dialogues; on the 87 中級 (7024085) transcripts, 25 come out as one voice and the ones read were all monologues. Letters are faded because they can be wrong (names from a cue are shown normally): two similar-sounding voices are sometimes merged (7024083 tracks 171 and 248 come out as one voice) and one person's voice is sometimes split in two (`tools/diarize.py` -> `data/diar/`, `tools/fetch_diar_model.sh`).
+
+### Fixed
+- `tools/label_asr.py`: when a line contains two cast names (「店長の山田です」), the one closest to です / と申します is taken (山田) and two equally close names give no name; before, set order decided, so the same inputs could label differently from run to run.
+- `tools/label_asr.py`: only いらっしゃいませ marks a speaker as 店員 now. 「少々お待ちください」 is also said by station staff and on the phone, and since a cue's name now spreads over a whole voice, that one phrase had labelled a station attendant as 店員 for every line.
+- `tools/label_asr.py`: the one-speaker shortcut (a short track with a single self-introduction and no question) no longer overrides the detected voices when two voices share the lines; a corrupt `data/diar/` file is treated as missing with a warning.
+- `data/diar/` files now record a hash of the transcript (text and times) and of the audio bytes. `label_asr.py` and `build_data.py` share one freshness check, so voices made from an older transcript or audio are rejected by both (the labels then fall back with a warning and are reported stale), a corrupt or malformed diar file is treated as missing by both, and the labels' fingerprint covers the diar record.
+- `tools/diarize.py`: an empty transcript writes an empty result and an undecodable mp3 fails only its own track (the rest of the batch continues, then it exits non-zero); `fetch_diar_model.sh` has connect and total timeouts.
+
 ## [0.2.7]
 
 ### Added

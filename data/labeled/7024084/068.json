@@ -1,85 +1,85 @@
 {
- "sha1": "c0e791e6dd3163aaf13d8e2284520ef534b93ea3",
+ "sha1": "219ceb33d2eac385bf25dd8f01cae59aa75c7faa",
  "lines": [
   {
    "speaker": "A",
    "text": "学校の近くでちょっと何か食べたいんですが、どこかいい店を知りませんか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "そうですね。それなら、たこ焼きたこたこはどうですか?小さな店ですが、おいしいですよ。",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "え?たこたこ?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "たこ焼きの店です。",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "たこ焼き?たこ焼きは何ですか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "たこ焼きは小さくて丸い食べ物で、中にたこやネギなどが入っています。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "味はお好み焼きに似ています",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "とても美味しいですよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "へーどこにありますか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "駅の近くにあります",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "元気なあばさんが一人でたこ焼きを作って売っています",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "この店の前を通るととてもいい匂いがします",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "へー",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "私は学校が終わってからよく行きます",
-   "src": "guess"
+   "src": "voice"
+  },
+  {
+   "speaker": "B",
+   "text": "水曜日は50円安くなるのでぜひ行ってみてください",
+   "src": "voice"
   },
   {
    "speaker": "A",
-   "text": "水曜日は50円安くなるのでぜひ行ってみてください",
-   "src": "guess"
-  },
-  {
-   "speaker": "パク",
    "text": "ありがとうございます",
-   "src": "script"
+   "src": "voice"
   }
  ]
 }

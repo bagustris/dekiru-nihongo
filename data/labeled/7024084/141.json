@@ -1,75 +1,75 @@
 {
- "sha1": "16727127de5038e8c9c633cf16898066adc71728",
+ "sha1": "5fdf21b940e05e00a6b49d816dbcc5c6f919853e",
  "lines": [
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "アルバイト先ではどんなルールがありますか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "私のアルバイト先ではお店に着いたらすぐ制服に着替えて挨拶の練習をしなければなりません",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "へー挨拶の練習ですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "はい",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "壁に書いてあるいらっしゃいませやご注文はお決まりでしょうかなどの挨拶を大きい声で読む練習です",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "へー",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "みんなで練習するんですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "いいえ、一人で練習します。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "え?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "少し恥ずかしいです。でも、毎日練習しているので、だんだん上手に言えるようになりました。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "へー。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "元気に挨拶すると、お客さんも帰るとき、ありがとう、また来るねと言ってくれて、挨拶の大切さがわかるようになりました。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "へー、よかったですね。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "はいだから恥ずかしくても挨拶の練習を毎日しようと思っています",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

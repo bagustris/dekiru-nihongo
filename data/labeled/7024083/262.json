@@ -1,90 +1,90 @@
 {
- "sha1": "b3a1b95c627dc883c131010fb8cede7af666f97e",
+ "sha1": "5f8bcae9cf084ef457667655873f00ff52d6ade7",
  "lines": [
   {
    "speaker": "A",
    "text": "あ、ナタポンさん、そこに自転車を止めてはいけませんよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "え、そうなんですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "ほら、あれ、自転車は駐輪場に止めなければなりません",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "あ、本当だ",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "あそこに駐輪場がありますから、止めに行きましょう",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "はい、パクさん、この駐輪場の料金はいくらですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "1日150円です。あ、でも最初の2時間は無料ですから、お金を払わなくてもいいですよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "へえ、そうなんですか。駅の前に自転車を止めることができませんから、不便ですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "そうですね。でも駅の前を歩くとき危なくないですから、いいと思います",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "そうですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "いろいろな商品がありますね",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "そうですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "マルコ",
+   "speaker": "B",
    "text": "パクさんこれは何ですか",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "ああそれはおにぎりを作るときに使うものですよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "へえ",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "この中にご飯を入れてボタンを押すとおいしいおにぎりを作ることができます",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "へえいいですね",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

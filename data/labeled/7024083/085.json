@@ -1,85 +1,85 @@
 {
- "sha1": "585ee4cda694f7b8d8a0075b2b0dede31d8d1b01",
+ "sha1": "ecaf52d8172294575a4a0811135ce4cc9101bbe7",
  "lines": [
   {
-   "speaker": "アンナ",
+   "speaker": "A",
    "text": "パクさん、日曜日何をしましたか?",
-   "src": "script"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "寮の友達とバーベキューをしました。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "へー、どうでしたか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "とても楽しかったです。いろいろな国の料理も食べました。",
-   "src": "guess"
-  },
-  {
-   "speaker": "B",
-   "text": "それは良かったですね。",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
-   "text": "人が多かったですから、にぎやかでした。",
-   "src": "guess"
+   "text": "それは良かったですね。",
+   "src": "voice"
   },
   {
    "speaker": "B",
-   "text": "そうですか。",
-   "src": "guess"
+   "text": "人が多かったですから、にぎやかでした。",
+   "src": "voice"
   },
   {
-   "speaker": "ナタポン",
+   "speaker": "A",
+   "text": "そうですか。",
+   "src": "voice"
+  },
+  {
+   "speaker": "B",
    "text": "マルコさんは日曜日どこかへ行きましたか?",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "はい、箱根へ行きました。",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "へー、友達と行きましたか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "いいえ、一人で行きました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "友達は仕事でしたから",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "そうですか、箱根で何をしましたか?",
-   "src": "guess"
-  },
-  {
-   "speaker": "B",
-   "text": "温泉に入りました、とても気持ちが良かったです",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
-   "text": "マルコさんは温泉が好きですか?",
-   "src": "guess"
+   "text": "温泉に入りました、とても気持ちが良かったです",
+   "src": "voice"
   },
   {
    "speaker": "B",
+   "text": "マルコさんは温泉が好きですか?",
+   "src": "voice"
+  },
+  {
+   "speaker": "A",
    "text": "はい、また行きたいです",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

@@ -1,135 +1,135 @@
 {
- "sha1": "736c9680a0c23d15beb9f8a2e2422618ae0cd342",
+ "sha1": "c4318ccc7866190972eec0e86ccc4e1ec160bc5f",
  "lines": [
   {
    "speaker": "A",
    "text": "パクさん何を作っていますか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "サラダを作っています",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "手伝いましょうか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "はいお願いします",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "じゃあそのナイフで野菜を切ってください",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "えどのナイフですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "そのナイフです",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "はいわかりました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "アンナさんだ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "ワン",
+   "speaker": "C",
    "text": "もしもしアンナさん今はどこにいますか",
-   "src": "script"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "えーと駅の前にいます",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "D",
    "text": "近くにコンビニがあります",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "メアリー",
+   "speaker": "C",
    "text": "わかりました今そこへ行きます",
-   "src": "script"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "マンさんあのマルコさんは",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "マルコさんは外にいます",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "外でタバコを吸っていますよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "あどうも一緒にケーキを食べませんか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "いいですねこのケーキ美味しいですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "メアリー",
+   "speaker": "C",
    "text": "そうですね美味しいですね",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "誰が作りましたか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "ナタポン",
+   "speaker": "C",
    "text": "アンナさんが作りました",
-   "src": "script"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "E",
    "text": "へー",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "メアリーさんケーキはまだありますか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "C",
    "text": "はいまだありますよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "C",
    "text": "取りましょうか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "ワン",
+   "speaker": "C",
    "text": "あありがとうございます",
-   "src": "script"
+   "src": "voice"
   }
  ]
 }

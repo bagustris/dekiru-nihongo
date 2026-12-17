@@ -1,50 +1,50 @@
 {
- "sha1": "440ab3ec7af4c922f0201034aeb0ffde7395b522",
+ "sha1": "f497d5934fba14ef4deddf1b638a8c5dffad47d9",
  "lines": [
   {
    "speaker": "A",
    "text": "将来の夢は何ですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "映画を作ることですそうですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "高校生の時サマービーチという日本のコメディ映画を見ましたとても面白かったです",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "それで日本の映画が好きになってたくさん見ました",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "私は悲しい時や悩んだ時に映画をよく見ます",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "映画を見るといつも元気になります",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "ああ、そうですね。じゃあ、パクさんは映画の勉強をするために日本へ来たんですか?",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "はい。日本語学校を卒業したら専門学校に進学して映画について勉強するつもりです。将来、見た人が笑顔になる映画を作りたいです。",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "ダニエル",
+   "speaker": "A",
    "text": "そうですか。頑張ってくださいね。",
-   "src": "script"
+   "src": "voice"
   }
  ]
 }

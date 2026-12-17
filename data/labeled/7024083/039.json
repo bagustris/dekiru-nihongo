@@ -1,80 +1,80 @@
 {
- "sha1": "d28cde6554d1276fe1e557c01e29f13caa3f7fb2",
+ "sha1": "a408e54b79751e73ea4d82b228aa822438dfeac3",
  "lines": [
   {
    "speaker": "A",
    "text": "これは学校のスケジュールです",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "B",
+   "speaker": "A",
    "text": "6月24日はバス旅行です",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "夏休みは8月2日から8月24日までです",
-   "src": "guess"
-  },
-  {
-   "speaker": "B",
-   "text": "パクさんは夏休み何をしますか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
+   "text": "パクさんは夏休み何をしますか",
+   "src": "voice"
+  },
+  {
+   "speaker": "B",
    "text": "私は国へ帰ります",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "ダニエルさんも国へ帰りますか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "いいえ帰りません",
-   "src": "guess"
+   "src": "voice"
+  },
+  {
+   "speaker": "A",
+   "text": "北海道へ行きます",
+   "src": "voice"
   },
   {
    "speaker": "B",
-   "text": "北海道へ行きます",
-   "src": "guess"
-  },
-  {
-   "speaker": "A",
    "text": "そうですかいいですね",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "アンナ",
+   "speaker": "B",
    "text": "あのすみません図書館は何時から何時までですか",
-   "src": "script"
+   "src": "voice"
   },
   {
-   "speaker": "図書館の人",
+   "speaker": "C",
    "text": "午前9時から午後5時までです",
-   "src": "script"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "そうですか休みはいつですか月曜日です",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "そうですかありがとうございます",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "D",
    "text": "パクさんは午後何をしますか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "図書館へ行きます。あ、私も行きます。",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }

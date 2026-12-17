@@ -1,110 +1,110 @@
 {
- "sha1": "163296ca5ff4959aa65f5134123085f9d83bf329",
+ "sha1": "d183ca50e3f4fdfab85a0cea05fc093bbaf96760",
  "lines": [
   {
-   "speaker": "パク",
-   "text": "ナタポンさんのお国はどちらですか",
-   "src": "script"
-  },
-  {
    "speaker": "A",
-   "text": "タイです",
-   "src": "guess"
+   "text": "ナタポンさんのお国はどちらですか",
+   "src": "voice"
   },
   {
    "speaker": "B",
+   "text": "タイです",
+   "src": "voice"
+  },
+  {
+   "speaker": "A",
    "text": "タイですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "タイから日本までどのくらいですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "6時間くらいです",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "そうですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "パク",
+   "speaker": "A",
    "text": "タイのどこですか",
-   "src": "script"
+   "src": "voice"
   },
   {
-   "speaker": "ナタポン",
+   "speaker": "B",
    "text": "アユタヤです",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "A",
    "text": "アユタヤ",
-   "src": "guess"
-  },
-  {
-   "speaker": "B",
-   "text": "アユタヤはどんなところですか",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "A",
+   "text": "アユタヤはどんなところですか",
+   "src": "voice"
+  },
+  {
+   "speaker": "B",
    "text": "静かなところです",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "そしてきれいです",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "古いお寺や大きい川などがあります",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "お寺は夜とてもきれいです",
-   "src": "guess"
-  },
-  {
-   "speaker": "ワン",
-   "text": "そうですか、いいですね",
-   "src": "script"
+   "src": "voice"
   },
   {
    "speaker": "A",
+   "text": "そうですか、いいですね",
+   "src": "voice"
+  },
+  {
+   "speaker": "B",
    "text": "果物もたくさんあります",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "タイの果物はとてもおいしいですよ",
-   "src": "guess"
+   "src": "voice"
   },
   {
-   "speaker": "A",
+   "speaker": "B",
    "text": "へー",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
    "text": "タイは11月から5月まで雨が少ないです",
-   "src": "guess"
-  },
-  {
-   "speaker": "A",
-   "text": "ぜひタイへ来てください",
-   "src": "guess"
+   "src": "voice"
   },
   {
    "speaker": "B",
+   "text": "ぜひタイへ来てください",
+   "src": "voice"
+  },
+  {
+   "speaker": "A",
    "text": "はい、ありがとうございます",
-   "src": "guess"
+   "src": "voice"
   }
  ]
 }
