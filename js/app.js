@@ -131,7 +131,6 @@ function lineEl(ln, words) {
   return h('div', { class: 'line' },
     ln.speaker && h('span', { class: 'speaker' }, ln.speaker),
     jpEl(ln, words),
-    ln.asr && h('span', { class: 'badge' }, 'auto'),
     ln.alt && variantBlock('alt', polite ? '普通体 casual' : '丁寧体 teineigo', ln.alt),
     ln.kansai && variantBlock('kansai', '関西弁 Kansai', ln.kansai));
 }
@@ -160,6 +159,7 @@ async function renderLesson(book, n, seq) {
       const btn = h('button', { class: 'play', type: 'button', 'aria-label': `Play track ${it.track}`, 'aria-pressed': 'false' }, '▶');
       const card = h('article', { class: 'item', 'data-i': idx },
         h('div', { class: 'item-head' }, btn, h('span', { class: 'track' }, it.track)),
+        it.lines.some((ln) => ln.asr) ? h('p', { class: 'asr-note' }, '自動文字起こし Auto-transcribed (Whisper): may contain errors; no speakers or word highlighting.') : null,
         it.lines.length ? it.lines.map((ln) => lineEl(ln, words))
           : h('p', { class: 'muted' }, it.bookPage ? `スクリプトは本冊 p.${it.bookPage} を見てください。See the book, p.${it.bookPage} (no script text here).` : 'スクリプトなし No script text available (audio only).'));
       const act = () => {

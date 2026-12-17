@@ -22,7 +22,7 @@ Kansai-ben in particular is stylised, not authoritative.
 
 ## TODO
 
-- Proofread the auto-generated (Whisper) transcripts for the 30 text-less tracks in 初級/初中級; they are marked "auto" in the app.
+- Proofread the auto-generated (Whisper) transcripts for the 30 text-less tracks in 初級/初中級; each is flagged "auto-transcribed" in the app.
 - Add a lesson/section map or official script source for 中級 so its 87 audio tracks and ASR drafts can be surfaced in the reader.
 - Native-speaker review of the Kansai-ben variants.
 

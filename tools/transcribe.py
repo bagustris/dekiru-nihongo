@@ -20,6 +20,7 @@ import glob
 import json
 import os
 import re
+import shutil
 import subprocess
 from pathlib import Path
 
@@ -142,6 +143,8 @@ def main():
         print("No pending tracks.")
         return
 
+    if shutil.which("ffmpeg") is None:
+        raise SystemExit("ffmpeg is required to decode audio (apt install ffmpeg)")
     try:
         from faster_whisper import WhisperModel
     except ImportError as exc:

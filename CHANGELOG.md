@@ -12,7 +12,7 @@ source of truth for the app version.
 ## [0.2.6]
 
 ### Added
-- The 30 listening tracks without a printed script (聞いてみよう / 話読聞書 in 7024083 and 7024084) now show auto-generated Whisper transcripts, marked "auto" (no speaker labels). ASR drafts for all 87 中級 (7024085) tracks are in `data/asr/` for when that book is added.
+- The 30 listening tracks without a printed script (聞いてみよう / 話読聞書 in 7024083 and 7024084) now show auto-generated Whisper transcripts, with one "auto-transcribed" notice per track (no speaker labels). ASR drafts for all 87 中級 (7024085) tracks are in `data/asr/` for when that book is added.
 
 ### Fixed
 - `tools/transcribe.py` decodes audio with ffmpeg: faster-whisper's own decoder fails on PyAV 17+.

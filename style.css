@@ -408,6 +408,7 @@ html, body {
 .speaker { display: inline-block; min-width: 4.5em; margin-right: .4rem; color: var(--muted); font-size: .85em; }
 .speaker::after { content: '：'; }
 .hide-speaker .speaker { display: none; }
+.asr-note { margin: 0 0 .4rem; font-size: .72rem; color: var(--muted); }
 .badge { margin-left: .4rem; font-size: .65rem; padding: 0 .35rem; border: 1px solid var(--border); border-radius: 4px; color: var(--muted); }
 .variant { display: none; margin: .1rem 0 .1rem 1.2rem; font-size: .92em; color: var(--muted); }
 .show-alt .variant-alt, .show-kansai .variant-kansai { display: block; }
