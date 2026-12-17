@@ -97,16 +97,20 @@ function sliceRange(cached, rangeHeader) {
   });
 }
 
-// `opts` goes to fetch(); `timeoutMs` aborts a stalled request. A failed cache write must not
-// discard a good network response, so only fetch failures return null.
+// `opts` goes to fetch(). With `timeoutMs` the whole response, body included, must arrive in time or
+// the request is aborted (null), so a server that stalls mid-body cannot hang the caller. A failed
+// cache write must not discard a good network response, so only fetch failures return null.
 async function refresh(cache, url, opts = {}, timeoutMs = 0) {
   let response;
+  const ctl = timeoutMs ? new AbortController() : null;
+  const timer = ctl && setTimeout(() => ctl.abort(), timeoutMs);
   try {
-    const ctl = timeoutMs ? new AbortController() : null;
-    const timer = ctl && setTimeout(() => ctl.abort(), timeoutMs);
-    try { response = await fetch(url, { ...opts, signal: ctl?.signal }); } finally { clearTimeout(timer); }
+    response = await fetch(url, { ...opts, signal: ctl?.signal });
+    if (ctl) response = new Response(await response.arrayBuffer(), response);   // read the body under the timer
   } catch {
     return null;
+  } finally {
+    clearTimeout(timer);
   }
   if (response.status === 200) await cache.put(url, response.clone()).catch(() => {});
   return response;
@@ -134,10 +138,12 @@ self.addEventListener('fetch', (event) => {
 
     // Lesson JSON is network-first: a migrated or stale copy must not hide updated data (e.g. particle
     // ranges) for the session, and the app memoizes the first response. Offline falls back to the cache.
-    if (cached && inScope(req.url, 'data/lessons/')) {
-      // no-cache: revalidate past the browser HTTP cache; 4 s timeout so a stalled network falls back.
+    if (inScope(req.url, 'data/lessons/')) {
+      // no-cache: revalidate past the browser HTTP cache, also when nothing is cached yet; the 4 s
+      // timeout covers the body, so a stalled network falls back to the cached copy.
       const fresh = await refresh(cache, req.url, { cache: 'no-cache' }, 4000);
-      return fresh && fresh.status === 200 ? fresh : cached;
+      if (fresh && fresh.status === 200) return fresh;
+      return cached || fresh || fetch(req);
     }
 
     if (cached) {
