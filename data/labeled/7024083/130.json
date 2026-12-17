@@ -1,0 +1,135 @@
+{
+ "sha1": "736c9680a0c23d15beb9f8a2e2422618ae0cd342",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "パクさん何を作っていますか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "サラダを作っています",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "手伝いましょうか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "はいお願いします",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "じゃあそのナイフで野菜を切ってください",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "えどのナイフですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そのナイフです",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "はいわかりました",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "アンナさんだ",
+   "src": "guess"
+  },
+  {
+   "speaker": "ワン",
+   "text": "もしもしアンナさん今はどこにいますか",
+   "src": "script"
+  },
+  {
+   "speaker": "A",
+   "text": "えーと駅の前にいます",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "近くにコンビニがあります",
+   "src": "guess"
+  },
+  {
+   "speaker": "メアリー",
+   "text": "わかりました今そこへ行きます",
+   "src": "script"
+  },
+  {
+   "speaker": "A",
+   "text": "マンさんあのマルコさんは",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "マルコさんは外にいます",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "外でタバコを吸っていますよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "あどうも一緒にケーキを食べませんか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "いいですねこのケーキ美味しいですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "メアリー",
+   "text": "そうですね美味しいですね",
+   "src": "script"
+  },
+  {
+   "speaker": "A",
+   "text": "誰が作りましたか",
+   "src": "guess"
+  },
+  {
+   "speaker": "ナタポン",
+   "text": "アンナさんが作りました",
+   "src": "script"
+  },
+  {
+   "speaker": "A",
+   "text": "へー",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "メアリーさんケーキはまだありますか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "はいまだありますよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "取りましょうか",
+   "src": "guess"
+  },
+  {
+   "speaker": "ワン",
+   "text": "あありがとうございます",
+   "src": "script"
+  }
+ ]
+}

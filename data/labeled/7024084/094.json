@@ -1,0 +1,80 @@
+{
+ "sha1": "e831e896b4acaf2806f9c9cbd10ecbdf74d03585",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "今度の休みに旅行に行こうと思っているんですが、どこかおすすめのところはありませんか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですね。北海道はどうですか?自然がたくさんあっていいところですよ。",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "北海道?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "あ、これ見て。ここはフラノのラベンダー畑。",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "うわー、きれいですね。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "はい、本当にきれいでした。畑の中を歩いているとき、ラベンダーの香りがとてもよくて気持ちよかったですよ。",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "ラベンダー畑の近くでジャガイモやトウモロコシを食べたんですけど",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "新鮮でおいしかったです",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "食べてみたいです",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "近くの牧場で馬に乗りました",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "それからカヌーにも乗りました",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "川からの景色をゆっくり見ることができました",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "いいですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "北海道は景色もきれいだし食べ物もおいしいしい",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "いつ行っても楽しめると思います",
+   "src": "guess"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "sha1": "62b6ca8a8f6279816cfe18087c63f8199bcd67c9",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "山口さん私は冬休みに初めて北海道へ行きます",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "山口さんは北海道へ行ったことがありますか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "はいありますよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "3回あります",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "北海道でスキーをしたり美味しいものを食べたりしました",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "私は今北海道で泊まるホテルを探しています",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "どこかいいホテルを知っていますか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そうですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "グレイトはどうですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "グレイト",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "駅から近くて部屋から海が見えるホテルです",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "私は去年友達と泊まりました",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "料理はどうでしたか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "とても美味しかったです",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "新鮮な魚料理をたくさん食べました",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "へー私もそのホテルに泊まりたいです",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "あこのホテルのちゃんちゃん焼きという料理は美味しいですからぜひ食べてください",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですかわかりました",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "あインターネットで予約することができますよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "北海道の冬はとても寒いですから",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "毛糸の帽子や手袋を持って行った方がいいですよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そうします",
+   "src": "guess"
+  }
+ ]
+}

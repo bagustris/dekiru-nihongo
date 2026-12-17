@@ -1,0 +1,155 @@
+{
+ "sha1": "8e6289ad849079c52614243c8327d5338d772d22",
+ "lines": [
+  {
+   "speaker": "ダニエル",
+   "text": "アンナさんはいますか?",
+   "src": "script"
+  },
+  {
+   "speaker": "A",
+   "text": "アンナさんはまだ来ていません",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "アンナさんに電話します",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "もしもしアンナさん今どこにいますか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "え?もしもし?パクさん?よく聞こえません",
+   "src": "guess"
+  },
+  {
+   "speaker": "パク",
+   "text": "アンナさん今どこにいますか?",
+   "src": "script"
+  },
+  {
+   "speaker": "A",
+   "text": "あ、私は今駅の近くにいます",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "待ち合わせの場所へどうやって行きますか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "行き方を教えてください",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "前に高いビルが見えますか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "はい",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "ビルの前の道をまっすぐ行って",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "左に曲がってください",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "はい、わかりました",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "ゆっくり前へ行ってください",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "押さないでくださいね",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "見てください、パンダですよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "パンダが餌を食べています",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "かわいいですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "へー、ヘッツオーが水を飲んでいますよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "大きいですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですね、あのーすみません",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "ここで写真を撮ってもいいですか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "ええ、いいですよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "もうすぐ12時になります",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そろそろ昼ご飯を食べましょう",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "いいですね、私飲み物を買ってきます",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "はい、あのーここでお弁当を食べてもいいですか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "ああ、すみません。お弁当はあちらで食べてください。あちらにテーブルがありますから、芝生の中に入らないでくださいね。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "はい、わかりました。",
+   "src": "guess"
+  }
+ ]
+}

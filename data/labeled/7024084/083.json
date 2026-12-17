@@ -1,0 +1,80 @@
+{
+ "sha1": "072f5613ae895742c404aa9d68dc95b3513c6e00",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "先週の金曜日テストの日だったんですが寝坊してしまったんです",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "えーテストは1時からだったので私は早く家を出て学校で勉強するつもりでした",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "でも起きたらもう12時でびっくりしました",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "あらら",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "それから急いで準備をしてバスに乗ったんですが今度はバスを間違えてしまいました",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "ああ",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "気がついてバスを降りたらそこは私の全然知らないところでした",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "それでどうしたんですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "近くにいた人に新宿へはどうやって行ったらいいですかと聞いたんですが",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "その人の説明は早くてよくわかりませんでした",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "えぇ",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "それでタクシーで行きました",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そこから学校まで5000円くらいかかったんです",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "でもテストはもう終わっていました",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "ありがとうございました",
+   "src": "guess"
+  }
+ ]
+}

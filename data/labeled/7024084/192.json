@@ -1,0 +1,85 @@
+{
+ "sha1": "8f2cb8c1989fc33f93515cb6958777144a79eca5",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "カップラーメンや冷凍食品などのインスタント食品についてどう思いますか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですね。私はインスタント食品は便利でいいと思います。",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そうですか。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "毎日勉強やアルバイトが大変なので、料理をする時間があまりないんです。",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "ええ。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "インスタント食品なら、忙しくてもすぐに食べられるので、私はよく利用しています。",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "へえ。全然料理を作らないんですか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "いえ、休みの日など時間があるときは自分で作りますが",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "はい",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "一人暮らしなので材料が残ってしまうんです",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "ああ、そうですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "それで冷蔵庫の中で悪くなってしまう食品も多いです",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "はい",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "材料を残してしまうより上手にインスタント食品を利用した方がいいと思います",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "インスタント食品は忙しい一人暮らしの人にはとても便利なものだと思います",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "ご視聴ありがとうございました",
+   "src": "guess"
+  }
+ ]
+}

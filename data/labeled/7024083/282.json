@@ -1,0 +1,110 @@
+{
+ "sha1": "2813aead9f622ad969150e30f77a93b199fef8e1",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "メアリーさん、明日浅草で大きい花火大会があるそうですよ。よかったら一緒に行きませんか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "へー、いいですね。",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "あ、パクさん、明日は天気が良くないそうですよ。花火大会は雨が降ってもありますか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "いいえ、雨が降ったら中止だそうです。",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そうですか。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "大丈夫ですよきっと晴れると思います",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そうですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "あ花火大会の会場は人がとても多いですから店もとても混んでると思います",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "じゃあコンビニで何か食べ物を買って持って行った方がいいですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "何時に会いますか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "6時はどうですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "いいですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "じゃあ浅草で6時に会いましょう",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "こんばんは",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "雨降りませんでしたね",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "はいよかったですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "あーもう人がたくさん集まっていますね",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そろそろ始まりますよ",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "早く行きましょう",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そうですね",
+   "src": "guess"
+  }
+ ]
+}

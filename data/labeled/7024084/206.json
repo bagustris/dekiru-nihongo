@@ -1,0 +1,90 @@
+{
+ "sha1": "6c7ea4c24b87d21da58d6fe313587a401caebac0",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "子供を育てるなら、田舎と都会とどちらがいいと思いますか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですね。私は田舎の方がいいと思います。",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "へー。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "私も子供の頃、田舎に住んでいたんですが、山や川で遊んで体がとても丈夫になりました。",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "へー。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "木に登ったり魚を釣ったりして、都会ではできないいろいろな経験をすることができました。",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "毎日楽しかったです。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "いいですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "でも田舎には大きい学校や塾などがあまりありませんが",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "確かに進学には少し不利かもしれません",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "でも今は田舎にいてもインターネットを使って新しい情報を手に入れたり",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "一人で勉強したりすることができますから",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "ええ",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "田舎は自然がたくさんあるし空気も綺麗なので体にいいです",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "子供の時は自然の中でたくさん遊ばせた方がいいと思います",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "ですから子供を育てるなら田舎の方がいいと思います",
+   "src": "guess"
+  }
+ ]
+}

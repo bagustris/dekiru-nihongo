@@ -1,0 +1,90 @@
+{
+ "sha1": "71e1e38c1ee35db7630a00ba4c733c373cbbaa91",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "日本へ来てからどんなものを買いましたか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "えーと、自転車を買いました。",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "私のアパートから学校まで歩いて40分で、とても不便でしたから。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "へー、どこで買いましたか?",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "ハッピースーパーというスーパーで買いました。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "クラスメイトにハッピースーパーで安い自転車が買えると聞きましたから。",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そうですか。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "それで、私は学校が終わってから一人で買いに行きました。",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "へー。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "でも安い自転車がなかったので店の人に安い自転車はありませんかと聞きました",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "お店の人は自転車のセールは明日ですよと言いました",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "うわぁ",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "私は少し恥ずかしかったです",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "次の日もう一度スーパーへ行って買いました",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "あーよかったですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "今新しい自転車でいろいろなところへ行けるのでとても便利になりました",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "ありがとうございました。",
+   "src": "guess"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "sha1": "d36c252527b225b124faff674e79fe6dc616c97c",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "パクさん、どうしたんですか?顔が赤いですよ。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "昨日から熱があるんです。喉も痛いんです。",
+   "src": "guess"
+  },
+  {
+   "speaker": "マルコ",
+   "text": "そうですか。病院へ行きましたか?",
+   "src": "script"
+  },
+  {
+   "speaker": "A",
+   "text": "いえ。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "え?早く行ったほうがいいですよ。",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "そうですね。今日、アルバイトが終わってから病院へ行きます。",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "パクさんパクユナさんこちらに入ってください",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "はいどうしましたか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "昨日から熱があるんです喉も痛いんです",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "何度ですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "38度です",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "高いですねちょっと口を開けてください",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "あー風邪ですね薬を飲んでゆっくり休んでください",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "あの先生明日は出かけてもいいですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですね出かけてもいいですが人が多いところは行かないでください",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "はい",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "処方箋を出しますから薬局へ行って薬をもらってください",
+   "src": "guess"
+  },
+  {
+   "speaker": "ダニエル",
+   "text": "はいわかりましたありがとうございました",
+   "src": "script"
+  },
+  {
+   "speaker": "A",
+   "text": "お大事に",
+   "src": "guess"
+  },
+  {
+   "speaker": "薬剤師",
+   "text": "パクさん薬は1日に3回飲んでください",
+   "src": "script"
+  },
+  {
+   "speaker": "A",
+   "text": "この赤い薬はご飯を食べる前に",
+   "src": "guess"
+  },
+  {
+   "speaker": "薬剤師",
+   "text": "こちらの薬はご飯を食べてから飲んでください",
+   "src": "script"
+  },
+  {
+   "speaker": "A",
+   "text": "はい、わかりました",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "お大事に",
+   "src": "guess"
+  }
+ ]
+}

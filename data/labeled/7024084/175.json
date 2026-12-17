@@ -1,0 +1,100 @@
+{
+ "sha1": "d5e74dd0115e670aa1f18a4fd0cb42d0baea7d0e",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "今までに誰かに言われた忘れられない言葉がありますか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですね",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "近所の八百屋のおじさんが教えてくれた",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "若い時の苦労は勝手でもしろという言葉が忘れられません",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "へえ",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "日本へ来たばかりの頃",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "家族も友達もいないし",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "日本語の勉強も大変で何度も帰りたいと思いました",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "うーん",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "でも近所の八百屋のおじさんと親しくなって",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "寂しく亡くなりました",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "そうですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "買い物に行くとおじさんはいつも",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "学校はどう?頑張ってねと話しかけてくれました",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "アルバイトが大変で国へ帰りたいと言った時",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "おじさんは若い時の苦労は勝手でもしろという言葉を教えてくれました",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "へーそうなんですか",
+   "src": "guess"
+  },
+  {
+   "speaker": "B",
+   "text": "国の父に言われたみたいでとても嬉しかったです",
+   "src": "guess"
+  },
+  {
+   "speaker": "A",
+   "text": "いい人に会えてよかったですね。",
+   "src": "guess"
+  }
+ ]
+}
