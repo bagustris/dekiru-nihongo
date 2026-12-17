@@ -17,6 +17,7 @@ source of truth for the app version.
 ### Fixed
 - `tools/label_asr.py`: when a line contains two cast names (「店長の山田です」), the one closest to です / と申します is taken (山田) and two equally close names give no name; before, set order decided, so the same inputs could label differently from run to run.
 - `tools/label_asr.py`: only いらっしゃいませ marks a speaker as 店員 now. 「少々お待ちください」 is also said by station staff and on the phone, and since a cue's name now spreads over a whole voice, that one phrase had labelled a station attendant as 店員 for every line.
+- `tools/label_asr.py`: the one-speaker shortcut (a short track with a single self-introduction and no question) no longer overrides the detected voices when two voices share the lines; a corrupt `data/diar/` file is treated as missing with a warning.
 - `tools/label_asr.py`: a `data/diar/` file made from an older transcript is now noticed by content, not just piece count, and the labels fall back with a warning.
 
 ## [0.2.7]

@@ -4,4 +4,9 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 d=work/models/diar; mkdir -p $d
 emb=3dspeaker_speech_campplus_sv_zh_en_16k-common_advanced.onnx
-[ -s $d/$emb ] || curl -fL --retry 5 -o $d/$emb https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/$emb
+# download to .part and move into place only when complete, so an interrupted download is never mistaken for the model
+[ "$(stat -c%s $d/$emb 2>/dev/null || echo 0)" = 28281165 ] || {
+  curl -fL --retry 5 -o $d/$emb.part https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/$emb
+  [ "$(stat -c%s $d/$emb.part)" = 28281165 ] || { echo "unexpected size for $emb" >&2; exit 1; }
+  mv $d/$emb.part $d/$emb
+}

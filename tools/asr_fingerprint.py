@@ -1,6 +1,13 @@
-"""Shared by label_asr.py and build_data.py (stdlib only): fingerprint of everything a label file was made from."""
+"""Shared by label_asr.py, diarize.py and build_data.py (stdlib only): fingerprint of everything a label file was made
+from, and the one rule that splits a transcript segment into pieces."""
 import hashlib
 import json
+import re
+
+
+def pieces(text):
+    """Whisper joins some turns with a space ('こんにちは あっこんにちは'); split on it."""
+    return [p for p in re.split(r"[\s\u3000]+", text.strip()) if p]
 
 
 def fingerprint(segs, lesson, diar=None):

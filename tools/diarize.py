@@ -29,7 +29,7 @@ from pathlib import Path
 
 import numpy as np
 
-from asr_fingerprint import segs_sha
+from asr_fingerprint import pieces, segs_sha
 
 ROOT = Path(__file__).resolve().parent.parent
 MODELS = ROOT / "work" / "models" / "diar"
@@ -74,11 +74,6 @@ def embed(ex, x, spans):
         st.input_finished()
         out.append(ex.compute(st))
     return np.array(out, dtype=np.float32).reshape(len(spans), -1)
-
-
-def pieces(text):
-    """Whisper joins some turns with a space ('こんにちは あっこんにちは'). Same split as label_asr.pieces."""
-    return [p for p in re.split(r"[\s　]+", text.strip()) if p]
 
 
 def piece_spans(segs):
@@ -229,13 +224,19 @@ def main():
             for it in sec["items"]:
                 t = it["track"]
                 f = ROOT / "data" / "asr" / book / f"{t}.json"
-                if not it.get("textless") or not valid_track(t) or not f.exists():
+                out = ROOT / "data" / "diar" / book / f"{t}.json"
+                if not it.get("textless") or not valid_track(t):
+                    continue
+                if not f.exists():
+                    out.unlink(missing_ok=True)   # no transcript any more: drop its orphaned voices (like label_asr.py)
+                    continue
+                if not (ROOT / "audio" / book / f"{t}.mp3").exists():
+                    print(f"skipping {book}/{t}: no audio")
                     continue
                 segs = [s for s in json.load(open(f))["segments"] if s["text"].strip()]
                 spans = piece_spans(segs)
                 ex = ex or extractor()
                 voices = cluster(spans, embed(ex, audio(book, t), spans), a.thr, a.min_dur, a.kmin, a.absorb)
-                out = ROOT / "data" / "diar" / book / f"{t}.json"
                 out.parent.mkdir(parents=True, exist_ok=True)
                 tmp = out.with_name(out.name + ".tmp")   # atomic, like label_asr.py
                 tmp.write_text(json.dumps({"asr": segs_sha(segs), "pieces": voices}) + "\n")

@@ -24,7 +24,7 @@ from pathlib import Path
 
 import fugashi
 
-from asr_fingerprint import fingerprint, segs_sha
+from asr_fingerprint import fingerprint, pieces, segs_sha
 from transcribe import inside, valid_track
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -50,11 +50,6 @@ def kana(text):
 def is_question(p):
     """A question mark or a trailing か ('何階ですか'): Whisper often drops the ？."""
     return bool(re.search(r"[?？]", p) or re.search(r"か[。.!！\s]*$", p))
-
-
-def pieces(text):
-    """Whisper joins some turns with a space ('こんにちは あっこんにちは'); split on it."""
-    return [p for p in re.split(r"[\s　]+", text.strip()) if p]
 
 
 HONORIFIC = re.compile(r"(さん|くん|君|ちゃん|様|先生)$")
@@ -161,7 +156,8 @@ def label_track(segs, script, cast, voices=None):
             lab[i] = (shop, "cue")
     # monologue: nothing matched and one self-introduction -> a single speaker
     known = [x for x in lab if x]
-    if len(known) == 1 and known[0][1] == "cue" and not any(is_question(p) for p in ps) and len(ps) <= 8:
+    one_voice = not voices or Counter(voices).most_common(1)[0][1] >= 0.8 * len(ps)   # not a short exchange between two voices
+    if len(known) == 1 and known[0][1] == "cue" and not any(is_question(p) for p in ps) and len(ps) <= 8 and one_voice:
         return [(p, known[0][0], "cue") for p in ps]
     if voices:
         named = name_voices(lab, voices, cast)
@@ -215,7 +211,13 @@ def main():
                         continue
                     segs = json.load(open(src))["segments"]
                     dfile = ROOT / "data" / "diar" / book / f"{it['track']}.json"
-                    diar = json.load(open(dfile)) if dfile.exists() else None
+                    try:
+                        diar = json.load(open(dfile)) if dfile.exists() else None
+                        if diar is not None:
+                            diar["pieces"], diar["asr"]
+                    except (ValueError, KeyError, TypeError):
+                        print(f"warning: data/diar/{book}/{it['track']}.json is unreadable (rerun tools/diarize.py); using A/B guesses")
+                        diar = None
                     script, _ = scene_lines(lesson, sec["id"])
                     segs = [s for s in segs if s["text"].strip()]
                     voices = diar["pieces"] if diar else None
