@@ -157,9 +157,9 @@ async function renderLesson(book, n, seq) {
     sec.items.map((it) => {
       const idx = queue.length;
       const words = [];
-      const card = h('article', { class: 'item', 'data-i': idx, tabindex: '0', role: 'button',
-        'aria-label': `Play track ${it.track}`, 'aria-pressed': 'false' },
-        h('div', { class: 'item-head' }, h('span', { class: 'play' }, '▶'), h('span', { class: 'track' }, it.track)),
+      const btn = h('button', { class: 'play', type: 'button', 'aria-label': `Play track ${it.track}`, 'aria-pressed': 'false' }, '▶');
+      const card = h('article', { class: 'item', 'data-i': idx },
+        h('div', { class: 'item-head' }, btn, h('span', { class: 'track' }, it.track)),
         it.lines.length ? it.lines.map((ln) => lineEl(ln, words))
           : h('p', { class: 'muted' }, it.bookPage ? `スクリプトは本冊 p.${it.bookPage} を見てください。See the book, p.${it.bookPage} (no script text here).` : 'スクリプトなし No script text available (audio only).'));
       const act = () => {
@@ -167,8 +167,7 @@ async function renderLesson(book, n, seq) {
         if (state.index === idx) Player.toggle();
         else Player.playIndex(idx);
       };
-      card.addEventListener('click', act);
-      card.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); act(); } });
+      btn.addEventListener('click', act);   // only the ▶ button plays, not the whole card
       queue.push({ audio: it.audio, label: `${les.lesson}課 ${sec.id} · ${it.track}`, el: card, words });
       return card;
     })));
@@ -195,10 +194,10 @@ window.addEventListener('hashchange', route);
 Player.onChange((s) => {
   document.querySelectorAll('.item').forEach((n) => {
     n.classList.remove('active');
-    n.setAttribute('aria-pressed', 'false');
-    n.setAttribute('aria-label', `Play track ${n.querySelector('.track')?.textContent || ''}`);
     const icon = n.querySelector('.play');
-    if (icon) icon.textContent = '▶';
+    icon.setAttribute('aria-pressed', 'false');
+    icon.setAttribute('aria-label', `Play track ${n.querySelector('.track')?.textContent || ''}`);
+    icon.textContent = '▶';
   });
   const visible = s.item && s.index >= 0;
   el.playerBar.classList.toggle('hidden', !visible);
@@ -206,10 +205,10 @@ Player.onChange((s) => {
   el.playerNext.disabled = !visible || s.index >= s.queueLength - 1;
   if (!visible) return;
   s.item.el.classList.add('active');
-  s.item.el.setAttribute('aria-pressed', s.playing ? 'true' : 'false');
-  s.item.el.setAttribute('aria-label', `${s.playing ? 'Pause' : 'Play'} track ${s.item.el.querySelector('.track')?.textContent || ''}`);
   const icon = s.item.el.querySelector('.play');
-  if (icon) icon.textContent = s.playing ? '⏸' : '▶';
+  icon.setAttribute('aria-pressed', s.playing ? 'true' : 'false');
+  icon.setAttribute('aria-label', `${s.playing ? 'Pause' : 'Play'} track ${s.item.el.querySelector('.track')?.textContent || ''}`);
+  icon.textContent = s.playing ? '⏸' : '▶';
   s.item.el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   el.playerLabel.textContent = s.item.label;
   el.playerToggle.textContent = s.playing ? '⏸' : '▶';

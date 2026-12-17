@@ -11,6 +11,9 @@ source of truth for the app version.
 
 ## [0.2.4]
 
+### Changed
+- Audio now plays only when the ▶ button is pressed, not when tapping anywhere on the track card (so text can be selected or tapped freely).
+
 ### Fixed
 - The と in the filler ええと is no longer highlighted as a particle.
 - か and も in かもしれない are no longer highlighted as particles (fixed expression).
