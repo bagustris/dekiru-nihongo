@@ -22,7 +22,7 @@ Kansai-ben in particular is stylised, not authoritative.
 
 ## TODO
 
-- Generate/review the missing transcripts (`python3 tools/transcribe.py --list` shows the queue; Whisper drafts can be generated from the committed MP3s).
+- Proofread the auto-generated (Whisper) transcripts for the 30 text-less tracks in 初級/初中級; they are marked "auto" in the app.
 - Add a lesson/section map or official script source for 中級 so its 87 audio tracks and ASR drafts can be surfaced in the reader.
 - Native-speaker review of the Kansai-ben variants.
 
