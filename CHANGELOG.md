@@ -17,6 +17,12 @@ source of truth for the app version.
 ### Fixed
 - `tools/transcribe.py` decodes audio with ffmpeg: faster-whisper's own decoder fails on PyAV 17+.
 
+## [0.2.5]
+
+### Fixed
+- An interrupted cache migration no longer deletes the old cache, so downloaded lessons and audio are not lost.
+- Lessons are fetched network-first (cache only when offline), so updated lesson data is not hidden behind a stale cached copy (bypassing the browser HTTP cache, also on a first visit, with a 4 s timeout that covers the whole response), and a failed cache write no longer discards a fresh response.
+
 ## [0.2.4]
 
 ### Changed
