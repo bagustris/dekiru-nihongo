@@ -33,7 +33,8 @@ from asr_fingerprint import segs_sha
 
 ROOT = Path(__file__).resolve().parent.parent
 MODELS = ROOT / "work" / "models" / "diar"
-EMB_MODEL = MODELS / "3dspeaker_speech_campplus_sv_zh_en_16k-common_advanced.onnx"
+DEFAULT_MODEL = "3dspeaker_speech_campplus_sv_zh_en_16k-common_advanced.onnx"
+EMB_MODEL = MODELS / DEFAULT_MODEL
 CACHE = ROOT / "work" / "diar"          # embeddings of the scripted tracks' lines, so --eval sweeps are instant
 BOOKS = ("7024083", "7024084")
 SR = 16000
@@ -166,7 +167,7 @@ def line_data():
                 spans = [(w[0][2], w[-1][3]) for w in lines]
                 src = ROOT / "audio" / book / f"{t}.mp3"
                 key = f"lines:{src.stat().st_mtime_ns}:{src.stat().st_size}:{EMB_MODEL.name}:{spans}"
-                cache = CACHE / book / f"{t}.npz"
+                cache = CACHE / book / (f"{t}.npz" if EMB_MODEL.name == DEFAULT_MODEL else f"{t}.{EMB_MODEL.stem}.npz")
                 if cache.exists() and str(np.load(cache)["key"]) == key:
                     embs = np.load(cache)["emb"]
                 else:
@@ -206,6 +207,7 @@ def evaluate(thr, min_dur, kmin, limit=0, absorb=ABSORB):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--eval", action="store_true", help="score on scripted tracks instead of writing data/diar/")
+    ap.add_argument("--model", default=DEFAULT_MODEL, help="embedding model file in work/models/diar/")
     ap.add_argument("--thr", type=float, default=THR)
     ap.add_argument("--min-dur", type=float, default=MIN_DUR)
     ap.add_argument("--kmin", type=int, default=KMIN, help="fewest voices to return")
@@ -213,6 +215,8 @@ def main():
     ap.add_argument("--limit", type=int, default=0, help="--eval: stop after this many tracks")
     ap.add_argument("-v", "--verbose", action="store_true")
     a = ap.parse_args()
+    global EMB_MODEL
+    EMB_MODEL = MODELS / a.model
     if a.eval:
         n, ok, alt, tot, exact = evaluate(a.thr, a.min_dur, a.kmin, a.limit, a.absorb)
         print(f"thr={a.thr} min_dur={a.min_dur} kmin={a.kmin}: {n} tracks, line accuracy {ok}/{tot} = {ok / max(tot, 1):.3f}, "
