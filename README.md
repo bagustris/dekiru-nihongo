@@ -16,8 +16,8 @@ Kansai-ben in particular is stylised, not authoritative.
 
 | Book | Tracks | Script text |
 |---|---|---|
-| 初級 (7024083) | 300 | 285 (15 listening tracks: book page only) |
-| 初中級 (7024084) | 234 | 219 (15 tracks without text) |
+| 初級 (7024083) | 300 | 285 (15 listening tracks: auto-transcribed by Whisper, unverified) |
+| 初中級 (7024084) | 234 | 219 (15 tracks: auto-transcribed by Whisper, unverified) |
 | 中級 (7024085) | 87 (audio only, not in the app yet) | no script PDF available |
 
 ## TODO

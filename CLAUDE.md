@@ -41,7 +41,7 @@ in `.venv`). Output `[charStart, charEnd, start, end]` per word; `build_data.py`
 Never hand-edit `data/lessons/`; edit the inputs and rebuild.
 
 Audio is per **track**, not per line (a track holds several speakers). `聞いてみよう`/`話読聞書`
-tracks have no text in the PDF (`textless`); the UI shows "see book p.N" (`bookPage`). The 15 first tracks of 7024084 (もう一度聞こう) are
+tracks have no text in the PDF (`textless`); the UI shows the Whisper transcript from `data/asr/` when one exists, and falls back to "see book p.N" (`bookPage`) only when it does not. The 15 first tracks of 7024084 (もう一度聞こう) are
 typed from scans of the book into `data/transcripts/7024084.json`; `parse_script.py` merges that
 file, so edit it rather than the lesson JSON. `tools/transcribe.py`
 (Whisper via faster-whisper, writes `data/asr/`) fills them with unlabeled lines (`asr: true`, with an
