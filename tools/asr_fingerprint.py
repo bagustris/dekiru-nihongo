@@ -18,3 +18,9 @@ def fingerprint(segs, lesson, diar=None):
         parts.append("\x00diar")
         parts.append(json.dumps(diar["pieces"]))
     return hashlib.sha1("\n".join(parts).encode()).hexdigest()
+
+
+def segs_sha(segs):
+    """sha1 of the transcript segments (text and times): data/diar/ files record it, so a corrected transcript is noticed."""
+    return hashlib.sha1(json.dumps([[s["text"], s["start"], s["end"]] for s in segs if s["text"].strip()],
+                                   ensure_ascii=False).encode()).hexdigest()

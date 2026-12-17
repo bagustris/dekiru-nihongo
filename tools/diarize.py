@@ -29,6 +29,8 @@ from pathlib import Path
 
 import numpy as np
 
+from asr_fingerprint import segs_sha
+
 ROOT = Path(__file__).resolve().parent.parent
 MODELS = ROOT / "work" / "models" / "diar"
 EMB_MODEL = MODELS / "3dspeaker_speech_campplus_sv_zh_en_16k-common_advanced.onnx"
@@ -232,7 +234,7 @@ def main():
                 out = ROOT / "data" / "diar" / book / f"{t}.json"
                 out.parent.mkdir(parents=True, exist_ok=True)
                 tmp = out.with_name(out.name + ".tmp")   # atomic, like label_asr.py
-                tmp.write_text(json.dumps({"pieces": voices}) + "\n")
+                tmp.write_text(json.dumps({"asr": segs_sha(segs), "pieces": voices}) + "\n")
                 os.replace(tmp, out)
                 done += 1
                 if a.verbose:

@@ -24,7 +24,7 @@ from pathlib import Path
 
 import fugashi
 
-from asr_fingerprint import fingerprint
+from asr_fingerprint import fingerprint, segs_sha
 from transcribe import inside, valid_track
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -64,8 +64,11 @@ THIRD = re.compile(r"(こちらは|こちら|この人は|この方は|こちら
 def name_in(text, cast):
     """Cast member who introduces themselves ('私はパクです', 'ユナと申します'), tolerating voiced/unvoiced mishearing.
 
-    Introductions of someone else ('こちらはナタポンさんです') and honorific forms do not count."""
-    for n in sorted(cast, key=lambda n: (-len(n), n)):   # ties by name: set order changes with PYTHONHASHSEED
+    Introductions of someone else ('こちらはナタポンさんです') and honorific forms do not count. When two cast names
+    match ('店長の山田です': 店長 is a cast name too) the one closest to です / と申します is the one being introduced
+    (山田); two different names equally close mean no cue at all."""
+    found = {}   # name -> smallest gap (characters between the name and です / と申します)
+    for n in cast:
         if len(n) < 2:
             continue
         for v in {n, n[0].translate(VOICE) + n[1:]}:
@@ -73,8 +76,12 @@ def name_in(text, cast):
                 gap = m.group(1) or ""
                 if HONORIFIC.search(v + gap) or THIRD.search(text[:m.start()]):
                     continue
-                return n
-    return None
+                found[n] = min(found.get(n, 99), len(gap))
+    if not found:
+        return None
+    best = min(found.values())
+    near = [n for n, g in found.items() if g == best]
+    return near[0] if len(near) == 1 else None
 
 
 def scene_lines(lesson, sec_id):
@@ -212,8 +219,8 @@ def main():
                     script, _ = scene_lines(lesson, sec["id"])
                     segs = [s for s in segs if s["text"].strip()]
                     voices = diar["pieces"] if diar else None
-                    if voices is not None and len(voices) != sum(len(pieces(s["text"])) for s in segs):
-                        print(f"warning: data/diar/{book}/{it['track']}.json does not match data/asr (rerun tools/diarize.py); using A/B guesses")
+                    if voices is not None and (diar.get("asr") != segs_sha(segs) or len(voices) != sum(len(pieces(s["text"])) for s in segs)):
+                        print(f"warning: data/diar/{book}/{it['track']}.json is stale: data/asr changed (rerun tools/diarize.py); using A/B guesses")
                         voices = None
                     rows = label_track(segs, script, cast, voices)
                     for _, _, how in rows:
