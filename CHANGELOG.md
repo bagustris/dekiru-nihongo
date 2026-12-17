@@ -9,6 +9,12 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [0.2.5]
+
+### Fixed
+- An interrupted cache migration no longer deletes the old cache, so downloaded lessons and audio are not lost.
+- Lessons are fetched network-first (cache only when offline), so updated lesson data is not hidden behind a stale cached copy (bypassing the browser HTTP cache, with a 4 s timeout), and a failed cache write no longer discards a fresh response.
+
 ## [0.2.4]
 
 ### Changed
