@@ -162,18 +162,14 @@ async function renderLesson(book, n, seq) {
         it.lines.some((ln) => ln.asr) ? h('p', { class: 'asr-note' }, '自動文字起こし Auto-transcribed (Whisper): may contain errors. Names come from self-introductions where possible; letters (A, B, …) mark voices detected from the audio and can be wrong. No word highlighting.') : null,
         it.lines.length ? it.lines.map((ln) => lineEl(ln, words))
           : h('p', { class: 'muted' }, it.bookPage ? `スクリプトは本冊 p.${it.bookPage} を見てください。See the book, p.${it.bookPage} (no script text here).` : 'スクリプトなし No script text available (audio only).'));
-      const act = () => {
-        const state = Player.state();
-        if (state.index === idx) Player.toggle();
-        else Player.playIndex(idx);
-      };
-      btn.addEventListener('click', act);   // only the ▶ button plays, not the whole card
+      btn.addEventListener('click', () => Player.activate(idx));   // only the ▶ button plays, not the whole card
       queue.push({ audio: it.audio, label: `${les.lesson}課 ${sec.id} · ${it.track}`, el: card, words });
       return card;
     })));
   Player.setQueue(queue);
-  const prev = n > 1 ? h('a', { href: `#/b/${book}/${n - 1}` }, '← 前の課') : h('span');
-  const next = n < meta.lessons.length ? h('a', { href: `#/b/${book}/${n + 1}` }, '次の課 →') : h('span');
+  const links = lessonNavLinks(n, meta.lessons.length);
+  const prev = links.prev ? h('a', { href: `#/b/${book}/${links.prev}` }, '← 前の課') : h('span');
+  const next = links.next ? h('a', { href: `#/b/${book}/${links.next}` }, '次の課 →') : h('span');
   el.app.replaceChildren(
     h('p', {}, h('a', { href: '#/' }, '← ' + meta.title)),
     h('h2', { class: 'lesson-title' }, `第${les.lesson}課 ${les.title}`),
@@ -191,29 +187,26 @@ function route() {
 window.addEventListener('hashchange', route);
 
 // --- player bar + active highlight ---
-Player.onChange((s) => {
-  document.querySelectorAll('.item').forEach((n) => {
-    n.classList.remove('active');
-    const icon = n.querySelector('.play');
-    if (icon) {
-      icon.setAttribute('aria-pressed', 'false');
-      icon.textContent = '▶';
-    }
-  });
-  const visible = s.item && s.index >= 0;
-  el.playerBar.classList.toggle('hidden', !visible);
-  el.playerPrev.disabled = !visible || s.index <= 0;
-  el.playerNext.disabled = !visible || s.index >= s.queueLength - 1;
-  if (!visible) return;
-  s.item.el.classList.add('active');
-  const icon = s.item.el.querySelector('.play');
+function paintPlayButton(card, view) {
+  card.classList.toggle('active', view.active);
+  const icon = card.querySelector('.play');
   if (icon) {   // fixed label + aria-pressed: the state is announced once
-    icon.setAttribute('aria-pressed', s.playing ? 'true' : 'false');
-    icon.textContent = s.playing ? '⏸' : '▶';
+    icon.setAttribute('aria-pressed', view.pressed);
+    icon.textContent = view.icon;
   }
+}
+Player.onChange((s) => {
+  document.querySelectorAll('.item').forEach((n) => paintPlayButton(n, playButtonView(false, false)));
+  const bar = playerBarState(s);
+  el.playerBar.classList.toggle('hidden', !bar.visible);
+  el.playerPrev.disabled = bar.prevDisabled;
+  el.playerNext.disabled = bar.nextDisabled;
+  if (!bar.visible) return;
+  const view = playButtonView(true, s.playing);
+  paintPlayButton(s.item.el, view);
   s.item.el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   el.playerLabel.textContent = s.item.label;
-  el.playerToggle.textContent = s.playing ? '⏸' : '▶';
+  el.playerToggle.textContent = view.icon;
 });
 
 // --- word highlight (from forced alignment) ---

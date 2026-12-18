@@ -1,3 +1,27 @@
+// Pure UI-state rules, kept free of DOM/audio so tests/ can run them under node.
+
+// Neighbouring lesson numbers for the lesson page's ← / → links (null = no such lesson).
+function lessonNavLinks(n, lessonCount) {
+  return { prev: n > 1 ? n - 1 : null, next: n < lessonCount ? n + 1 : null };
+}
+
+// Player bar: hidden with no current track; prev/next disabled at the ends of the queue.
+function playerBarState(s) {
+  const visible = !!(s.item && s.index >= 0);
+  return {
+    visible,
+    prevDisabled: !visible || s.index <= 0,
+    nextDisabled: !visible || s.index >= s.queueLength - 1,
+  };
+}
+
+// How one track card's ▶ button and highlight look. Only the current track is active;
+// aria-pressed / the icon follow actual playback (a paused current track stays active).
+function playButtonView(isCurrent, playing) {
+  const on = isCurrent && !!playing;
+  return { active: isCurrent, pressed: on ? 'true' : 'false', icon: on ? '⏸' : '▶' };
+}
+
 // Single shared <audio>; plays one track at a time, remembers a queue so the
 // player bar's prev/next and "auto-play next" work within the open lesson.
 const Player = (() => {
@@ -41,6 +65,11 @@ const Player = (() => {
     if (audio.paused) audio.play().catch(() => {}); else audio.pause();
   }
 
+  // Click on a track's ▶: the current track pauses/resumes in place, any other one starts.
+  function activate(i) {
+    if (i === index) toggle(); else playIndex(i);
+  }
+
   function stop() { audio.pause(); index = -1; emit(); }
 
   audio.addEventListener('ended', () => {
@@ -53,7 +82,7 @@ const Player = (() => {
   audio.addEventListener('error', emit);
 
   return {
-    setQueue, playIndex, toggle, stop,
+    setQueue, playIndex, toggle, activate, stop,
     prev: () => playIndex(Math.max(0, index - 1)),
     next: () => playIndex(index + 1),
     setAutoNext: (v) => { autoNext = !!v; },

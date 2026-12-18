@@ -1,0 +1,45 @@
+# Testing
+
+No packages to install. Needs Node (built-in `node --test`; run on Node 24) and Python 3 (stdlib `unittest`).
+Run from the repo root; both suites finish in about a second.
+
+```bash
+node --test tests/js/*.test.js          # UI logic: lesson boundaries, transcript play state
+python3 -m unittest discover -s tests/py  # tools/transcribe.py input paths on a fresh clone
+python3 tools/check_data.py               # tracks <-> mp3 coverage (must stay clean)
+```
+
+Leave the glob unquoted so the shell expands it (older Node versions pass a quoted glob through literally, and Node 24 treats a bare directory argument as a file).
+
+## What is covered automatically
+
+| Issue | Guard | Test |
+|---|---|---|
+| #5 no dead-end prev/next at the first / last lesson | `lessonNavLinks`, `playerBarState` in `js/player.js`; `data/books.json` lists lessons 1..N with a file each | `tests/js/navigation.test.js` |
+| #4 clicking the active track pauses / resumes in place, another track switches | real `Player` driven with a fake `<audio>` (`tests/js/load.js`): position kept, `src` not reassigned | `tests/js/transcript-playback.test.js` |
+| #6 active / paused state exposed via `aria-pressed` and icon | `playButtonView` through pause / resume / switch | `tests/js/transcript-playback.test.js` |
+| `js/app.js` keeps using those helpers (it needs a DOM, so it is not run) | source checks, incl. `<button type="button" aria-pressed>` | `tests/js/wiring.test.js` |
+| #3 transcription works from a fresh clone | the real script run against a temp tree with `data/` and `audio/` only (no `raw/`, `.venv/`, `work/`, faster-whisper or ffmpeg): `--list`, audio preferred over `raw/`, `raw/` only a fallback, 中級 from `audio/`, bad track ids skipped, clean exit messages; plus the committed repo itself has an `audio/` source for every target | `tests/py/test_transcribe_paths.py` |
+
+The tests load the shipped `js/player.js` unmodified (vm sandbox + fake audio); nothing is copied.
+When you change one of these behaviours, change the test with it.
+
+## Manual browser checklist (needs real audio and a DOM)
+
+`python3 -m http.server 8000`, open http://localhost:8000 in a clean profile (or clear site data and unregister the service worker first).
+
+1. Lesson boundaries: open `#/b/7024083/1`: no "← 前の課" link, "次の課 →" works. Open `#/b/7024083/15`: "← 前の課" works, no "次の課 →". Same for 7024084. Nothing focusable is left where the missing link was (Tab skips it).
+2. Player bar: start the first track of a lesson: ⏮ is disabled. Start the last: ⏭ is disabled. Reload / go Home: bar hidden.
+3. Pause / resume: press ▶ on a track, wait about 5 s, press the same ▶: audio pauses, icon becomes ▶, position stays. Press again: resumes from there (does not restart).
+4. Switch: while track A plays, press ▶ on track B: A stops and its card loses the highlight, B plays from 0:00, only B shows ⏸.
+5. Pause then switch: pause A, press ▶ on B: B plays; A shows ▶ and no highlight.
+6. Tapping a card's text, not the ▶, does nothing.
+7. Keyboard: Tab to ▶, Enter and Space both toggle; focus ring visible.
+8. Screen reader (optional): ▶ is announced as "Play track N, toggle button, pressed / not pressed"; the label does not change between play and pause.
+9. Auto-next on (Settings): a track ending starts the next; the last track ending leaves the bar on the last track, not playing.
+
+Worth automating later (needs a browser runner such as Playwright, which would add a dependency): items 1-5 and 7 as an end-to-end test against `http.server` with a short silent mp3, asserting `aria-pressed`, `audio.paused` and `audio.currentTime`; items 6, 8 and 9 are cheaper to keep manual.
+
+## Not covered (issue #3)
+
+The remaining open item, spot-checking generated Whisper transcripts against their audio, is human proofreading, not automatable. `tests/py` does not run Whisper (no model download in tests); it only checks input discovery and failure messages.
