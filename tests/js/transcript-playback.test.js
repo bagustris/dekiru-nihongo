@@ -103,7 +103,10 @@ test('pausing from outside (e.g. media keys) is reflected: the pause event emits
 test('stop / new queue clears the current track', () => {
   const p = setup();
   p.Player.activate(1);
+  assert.equal(p.audio.paused, false);
   p.Player.setQueue([]);
+  assert.equal(p.audio.paused, true, 'replacing the queue must stop the audio');
+  assert.equal(p.Player.state().playing, false);
   assert.equal(p.Player.state().index, -1);
   assert.equal(p.Player.state().item, null);
 });

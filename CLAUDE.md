@@ -18,7 +18,7 @@ Buildless PWA (no framework, no bundler). Data is JSON loaded with `fetch()`.
 python3 -m http.server 8000          # serve (fetch() fails on file://)
 python3 tools/parse_script.py 7024083   # raw/<book>_Script_Answer.pdf -> data/<book>/
 python3 tools/check_data.py          # tracks <-> mp3 coverage gate (must be clean)
-node --test "tests/js/*.test.js"     # UI logic regression tests (Node 21+, no packages); see TESTING.md
+node --test tests/js/*.test.js     # UI logic regression tests (Node, no packages); see TESTING.md
 python3 -m unittest discover -s tests/py   # transcribe.py fresh-clone input-path tests (stdlib only)
 tools/encode_audio.sh                # raw mp3 -> audio/<book>/<track>.mp3 (mono 64k)
 .venv/bin/python tools/transcribe.py # Whisper for text-less tracks -> data/asr/

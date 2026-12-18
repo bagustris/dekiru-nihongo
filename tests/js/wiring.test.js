@@ -16,6 +16,11 @@ test('app.js uses the shared helpers', () => {
   }
 });
 
+test('lesson links get the lesson count, not the current lesson number', () => {
+  // Passing n instead of meta.lessons.length would drop every "next lesson" link.
+  assert.match(app, /lessonNavLinks\(n, meta\.lessons\.length\)/);
+});
+
 test('track ▶ button does not call playIndex directly (would restart the active track)', () => {
   assert.ok(!/Player\.playIndex\(idx\)/.test(app));
 });

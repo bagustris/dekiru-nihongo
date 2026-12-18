@@ -1,15 +1,15 @@
 # Testing
 
-No packages to install. Needs Node 21+ (built-in `node --test`) and Python 3 (stdlib `unittest`).
+No packages to install. Needs Node (built-in `node --test`; run on Node 24) and Python 3 (stdlib `unittest`).
 Run from the repo root; both suites finish in about a second.
 
 ```bash
-node --test "tests/js/*.test.js"          # UI logic: lesson boundaries, transcript play state
+node --test tests/js/*.test.js          # UI logic: lesson boundaries, transcript play state
 python3 -m unittest discover -s tests/py  # tools/transcribe.py input paths on a fresh clone
 python3 tools/check_data.py               # tracks <-> mp3 coverage (must stay clean)
 ```
 
-Quote the glob: Node 24 treats a bare directory argument as a file.
+Leave the glob unquoted so the shell expands it (older Node versions pass a quoted glob through literally, and Node 24 treats a bare directory argument as a file).
 
 ## What is covered automatically
 
