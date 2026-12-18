@@ -18,6 +18,8 @@ Buildless PWA (no framework, no bundler). Data is JSON loaded with `fetch()`.
 python3 -m http.server 8000          # serve (fetch() fails on file://)
 python3 tools/parse_script.py 7024083   # raw/<book>_Script_Answer.pdf -> data/<book>/
 python3 tools/check_data.py          # tracks <-> mp3 coverage gate (must be clean)
+node --test "tests/js/*.test.js"     # UI logic regression tests (Node 21+, no packages); see TESTING.md
+python3 -m unittest discover -s tests/py   # transcribe.py fresh-clone input-path tests (stdlib only)
 tools/encode_audio.sh                # raw mp3 -> audio/<book>/<track>.mp3 (mono 64k)
 .venv/bin/python tools/transcribe.py # Whisper for text-less tracks -> data/asr/
 tools/resample_16k.sh                # audio/ mp3 -> work/16k/ wav (alignment input, git-ignored)
@@ -61,7 +63,7 @@ The PDF prints track 202 twice in 7024083 L15; `ERRATA` in `parse_script.py` fix
 ```
 index.html       Markup + script load order (settings, player, app)
 js/settings.js   SettingsManager (localStorage: dekiru-nihongo-settings)
-js/player.js     Single shared <audio>, queue, auto-next, speed
+js/player.js     Single shared <audio>, queue, auto-next, speed; pure UI-state helpers (lessonNavLinks, playerBarState, playButtonView) that tests/js loads in node. Keep that logic out of app.js
 js/app.js        Hash router (#/ , #/b/<book>/<lesson>), rendering via h() (textContent only)
 sw.js            Stale-while-revalidate (lesson JSON is network-first with a cache fallback); CORE_ASSETS mirrors index.html. Audio/lesson data are
                  cached on first fetch by the generic fetch handler.

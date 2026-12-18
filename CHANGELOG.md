@@ -9,6 +9,14 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [0.2.9]
+
+### Changed
+- Track-play and navigation rules moved out of `js/app.js` into small pure functions in `js/player.js` (`lessonNavLinks`, `playerBarState`, `playButtonView`, `Player.activate`) so they can be tested; behaviour is unchanged: no ← / → link at the first / last lesson, prev / next disabled at the ends of the queue, clicking the active track's ▶ pauses / resumes in place, and `aria-pressed` follows playback.
+
+### Added
+- Regression tests (not shipped): `node --test "tests/js/*.test.js"` for lesson boundaries and transcript pause / resume / switch / `aria-pressed`, `python3 -m unittest discover -s tests/py` for `tools/transcribe.py` finding its inputs on a fresh clone (committed `audio/`, no `raw/`, `.venv/` or `work/`). `TESTING.md` documents both and a manual browser checklist.
+
 ## [0.2.8]
 
 ### Changed
