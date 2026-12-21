@@ -15,7 +15,7 @@ import json
 import re
 from pathlib import Path
 
-from asr_fingerprint import diar_stale, fingerprint, load_overrides, read_diar, texts_sha
+from asr_fingerprint import audio_sha, diar_stale, fingerprint, load_overrides, read_diar, texts_sha
 
 ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / "data"
@@ -80,6 +80,10 @@ def build_book(book, overrides):
                 al = load(D / "align" / book / f"{it['track']}.json")
                 if al and it.get("textless") and al.get("text") != texts_sha([ln["text"] for ln in it["lines"]]) and lab:
                     print(f"warning: data/align/{book}/{it['track']}.json was made for other line texts (relabelled or corrected); rerun tools/align_words.py")
+                mp3 = ROOT / "audio" / book / f"{it['track']}.mp3"
+                if al and it.get("textless") and lab and mp3.exists() and al.get("audio") != audio_sha(mp3):
+                    print(f"warning: data/align/{book}/{it['track']}.json was timed against other audio; rerun tools/align_words.py")
+                    al = None
                 # scripted tracks: the script is the reference; auto-transcribed ones: only if the timed text is the text shown
                 if al and (not it.get("textless") or al.get("text") == texts_sha([ln["text"] for ln in it["lines"]])) \
                         and len(al["lines"]) == len(it["lines"]):

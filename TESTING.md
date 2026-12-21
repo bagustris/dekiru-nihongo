@@ -7,7 +7,7 @@ Run from the repo root; both suites finish in about a second. With plain `python
 ```bash
 node --test tests/js/*.test.js          # UI logic: lesson boundaries, transcript play state
 python3 -m unittest discover -s tests/py  # tools/transcribe.py input paths on a fresh clone (+ label_asr tests if fugashi is installed)
-.venv/bin/python -m unittest discover -s tests/py   # the same with the label_asr punctuation / overrides tests (22 in all)
+.venv/bin/python -m unittest discover -s tests/py   # the same with the label_asr punctuation / overrides tests (29 in all)
 python3 tools/check_data.py               # tracks <-> mp3 coverage (must stay clean)
 ```
 
@@ -21,7 +21,7 @@ Leave the glob unquoted so the shell expands it (older Node versions pass a quot
 | #4 clicking the active track pauses / resumes in place, another track switches | real `Player` driven with a fake `<audio>` (`tests/js/load.js`): position kept, `src` not reassigned | `tests/js/transcript-playback.test.js` |
 | #6 active / paused state exposed via `aria-pressed` and icon | `playButtonView` through pause / resume / switch | `tests/js/transcript-playback.test.js` |
 | `js/app.js` keeps using those helpers (it needs a DOM, so it is not run) | source checks, incl. `<button type="button" aria-pressed>` | `tests/js/wiring.test.js` |
-| `data/overrides.json` loading and its effect on the label fingerprint, `label_asr.py` punctuation and `apply_overrides` | pure functions, stdlib `unittest` | `tests/py/test_label_overrides.py` |
+| `data/overrides.json` loading and its effect on the label fingerprint, `label_asr.py` punctuation and `apply_overrides`, `align_words.is_stale` | pure functions, stdlib `unittest` | `tests/py/test_label_overrides.py` |
 | #3 transcription works from a fresh clone | the real script run against a temp tree with `data/` and `audio/` only (no `raw/`, `.venv/`, `work/`, faster-whisper or ffmpeg): `--list`, audio preferred over `raw/`, `raw/` only a fallback, 中級 from `audio/`, bad track ids skipped, clean exit messages; plus the committed repo itself has an `audio/` source for every target | `tests/py/test_transcribe_paths.py` |
 
 The tests load the shipped `js/player.js` unmodified (vm sandbox + fake audio); nothing is copied.

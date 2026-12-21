@@ -14,7 +14,8 @@ the word offsets no longer match the script text. --check only lists stale/missi
 valid and is not detected; use --track ... --force to re-time it.
 Auto-transcribed (text-less) tracks are aligned too, against the lines of data/labeled/<book>/<track>.json (run
 tools/label_asr.py first); their file also records "text", the sha1 of those line texts, and goes stale when it no
-longer matches. Whisper's errors make some of their words unaligned or a little off. build_data.py merges this
+longer matches, or when the track's mp3 is not the one it was timed against ("audio", the sha1 of the mp3's bytes).
+Whisper's errors make some of their words unaligned or a little off. build_data.py merges this
 into data/lessons/ as `w` on each line.
 """
 import argparse
@@ -32,7 +33,7 @@ sys.path.insert(0, str(ROOT.parent / "sherox"))  # sherox is imported from its c
 import fugashi  # noqa: E402
 import pykakasi  # noqa: E402
 
-from asr_fingerprint import label_sha, load_overrides, texts_sha  # noqa: E402
+from asr_fingerprint import audio_sha, label_sha, load_overrides, texts_sha  # noqa: E402
 
 MODEL_DIR = ROOT / "work" / "models" / "ja-hiragana"
 # Particles / auxiliaries / suffixes are glued to the preceding word so the highlight
@@ -94,17 +95,20 @@ def units(text):
     return out
 
 
-def is_stale(out, per_line, sha=None):
+def is_stale(out, per_line, sha=None, audio=None):
     """True if `out` is unreadable or its word offsets differ from those of the current text.
 
     `sha` (auto-transcribed tracks) is texts_sha of the current lines: the stored one must match as well, because a
-    corrected word of the same length keeps the offsets but not the timings."""
+    corrected word of the same length keeps the offsets but not the timings. `audio` is the sha1 of the track's mp3
+    (auto-transcribed tracks): replaced audio with the same transcript needs new timings too."""
     try:
         d = json.loads(out.read_text())
         offsets = [[w[:2] for w in row] for row in d["lines"]]
     except (OSError, ValueError, KeyError, TypeError):
         return True
     if sha is not None and d.get("text") != sha:
+        return True
+    if audio is not None and d.get("audio") != audio:
         return True
     return offsets != [[[c0, c1] for c0, c1, _ in us] for us in per_line]
 
@@ -116,7 +120,8 @@ def read_wav(path):
 
 
 def tracks(books, only):
-    """(book, track, lines, sha): the lines to align; sha is texts_sha for auto-transcribed tracks, else None."""
+    """(book, track, lines, sha, audio): the lines to align; sha is texts_sha and audio the mp3's sha1 for
+    auto-transcribed tracks, else None."""
     overrides = load_overrides(ROOT / "data" / "overrides.json")
     for book in books:
         for f in sorted((ROOT / "data" / book).glob("lesson_*.json")):
@@ -136,9 +141,11 @@ def tracks(books, only):
                             continue
                         lines = [ln for ln in labeled["lines"] if ln["text"].strip()]
                         if lines:
-                            yield book, it["track"], lines, texts_sha([ln["text"] for ln in lines])
+                            mp3 = ROOT / "audio" / book / f"{it['track']}.mp3"
+                            yield (book, it["track"], lines, texts_sha([ln["text"] for ln in lines]),
+                                   audio_sha(mp3) if mp3.exists() else None)
                     elif it["lines"]:
-                        yield book, it["track"], it["lines"], None
+                        yield book, it["track"], it["lines"], None, None
 
 
 def main():
@@ -152,11 +159,11 @@ def main():
 
     backend = None  # loaded on the first track that needs it
     total = bad = pending = matched = failed = 0
-    for book, track, lines, sha in tracks(a.books, a.track):
+    for book, track, lines, sha, audio in tracks(a.books, a.track):
         out = ROOT / "data" / "align" / book / f"{track}.json"
         matched += 1
         per_line = [units(ln["text"]) for ln in lines]
-        state = "missing" if not out.exists() else "stale" if is_stale(out, per_line, sha) else None
+        state = "missing" if not out.exists() else "stale" if is_stale(out, per_line, sha, audio) else None
         if state is None and not a.force:
             continue
         if a.check:
@@ -190,8 +197,11 @@ def main():
         total += len(flat)
         bad += miss
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(json.dumps({"lines": words, "unaligned": miss, **({"text": sha} if sha else {})},
-                                  separators=(",", ":")) + "\n")
+        # write beside, then rename: an interrupted run must not leave half a JSON file that stops build_data.py
+        tmp = out.with_name(out.name + ".part")
+        tmp.write_text(json.dumps({"lines": words, "unaligned": miss, **({"text": sha} if sha else {}),
+                                   **({"audio": audio} if audio else {})}, separators=(",", ":")) + "\n")
+        tmp.replace(out)
         print(f"{book}/{track}: {len(flat)} words, {miss} unaligned", flush=True)
     if a.track and not matched:
         sys.exit(f"error: no scripted track matches --track {a.track}")

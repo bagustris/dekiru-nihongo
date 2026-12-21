@@ -15,6 +15,11 @@ try:
 except ImportError:   # fugashi (the project .venv) is not installed
     label_asr = None
 
+try:
+    import align_words
+except ImportError:   # fugashi / pykakasi / numpy (the project .venv) are not installed
+    align_words = None
+
 
 class LoadOverrides(unittest.TestCase):
     def read(self, obj):
@@ -76,6 +81,14 @@ class Punctuation(unittest.TestCase):
         self.assertEqual(label_asr.punctuate("分かりませんもう一度"), "分かりません。もう一度。")
         self.assertEqual(label_asr.punctuate("行きましたが雨でした"), "行きましたが雨でした。")
 
+    def test_closing_bracket_does_not_end_the_sentence(self):
+        p = label_asr.punctuate
+        self.assertEqual(p("「ありがとうございます」"), "「ありがとうございます。」")
+        self.assertEqual(p("「行きます」と言いました"), "「行きます。」と言いました。")
+        self.assertEqual(p("（こんにちは）"), "（こんにちは。）")
+        self.assertEqual(p("「そうですか？」"), "「そうですか？」")      # already ends
+        self.assertEqual(p("「はい。」"), "「はい。」")
+
 
 @unittest.skipIf(label_asr is None, "needs fugashi")
 class ApplyOverrides(unittest.TestCase):
@@ -97,6 +110,25 @@ class ApplyOverrides(unittest.TestCase):
 
     def test_no_overrides_changes_nothing(self):
         self.assertEqual(label_asr.apply_overrides(self.rows, None), self.rows)
+
+
+@unittest.skipIf(align_words is None, "needs the project .venv")
+class AlignmentStaleness(unittest.TestCase):
+    def stale(self, stored, **now):
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d) / "001.json"
+            out.write_text(json.dumps({"lines": [[[0, 2, 0.0, 1.0]]], **stored}))
+            return align_words.is_stale(out, [[(0, 2, "あい")]], **now)
+
+    def test_same_text_and_audio_is_current(self):
+        self.assertFalse(self.stale({"text": "t", "audio": "a"}, sha="t", audio="a"))
+
+    def test_replaced_audio_with_same_text_is_stale(self):
+        self.assertTrue(self.stale({"text": "t", "audio": "a"}, sha="t", audio="b"))
+        self.assertTrue(self.stale({"text": "t"}, sha="t", audio="b"))   # recorded before the audio hash existed
+
+    def test_scripted_track_has_no_audio_check(self):
+        self.assertFalse(self.stale({}))
 
 
 if __name__ == "__main__":
