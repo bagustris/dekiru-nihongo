@@ -64,14 +64,14 @@ THIRD = re.compile(r"(こちらは|こちら|この人は|この方は|こちら
 
 
 CLOSERS = "。？！」』）…⁉⁈"
-BRACKETS = "」』）"   # closing delimiters: the sentence inside them still ends with its own 。
 SENTENCE_END = ("です", "ます", "ました", "でした", "ません", "ましょう", "でしょう")
 
 
 def punctuate(text):
     """Full-width marks, a 。 after a polite sentence end that is followed by more speech, and one at the end.
 
-    A trailing か is not turned into ？: そうですか is as often an answer as a question, so only Whisper's own ? counts."""
+    A piece ending in a closing bracket (」』）) is left as is: modern Japanese puts no 。 before 」 or before と, and an
+    annotation such as （笑） must not become （笑。）. A trailing か is not turned into ？: そうですか is as often an answer as a question, so only Whisper's own ? counts."""
     text = text.translate(str.maketrans({"?": "？", "!": "！"}))
     text = re.sub(r"(?<!\d)\.|\.(?!\d)", "。", text)   # not the point in 3.5
     text = re.sub(r",(?!\d{3}(?!\d))|(?<!\d),", "、", text)   # a comma stays in 79,800 (digits in threes) but 2,3回 is 2、3回
@@ -85,11 +85,9 @@ def punctuate(text):
         # 行きます人が多い in one piece would get a wrong 。, which is rare in speech and was preferred to missing real ones
         if (i + 1 < len(toks) and t.feature.pos1 == "助動詞"
                 and "".join(out).endswith(SENTENCE_END)
-                and (toks[i + 1].feature.pos1 not in ("助詞", "助動詞", "補助記号", "接尾辞") or toks[i + 1].surface in BRACKETS)):
+                and toks[i + 1].feature.pos1 not in ("助詞", "助動詞", "補助記号", "接尾辞")):
             out.append("。")
     text = "".join(out).rstrip("、,， ")
-    if text and text[-1] in BRACKETS:   # 「ありがとうございます」 -> 「ありがとうございます。」
-        text = re.sub(f"(?<![{CLOSERS}「『（])([{BRACKETS}]+)$", r"。\1", text)
     return text if not text or text[-1] in CLOSERS else text + "。"
 
 

@@ -17,7 +17,6 @@ source of truth for the app version.
 
 ### Fixed
 - Word timings of an auto-transcribed track are no longer kept when its mp3 is replaced (`data/align/` now records the audio's sha1; `align_words.py` redoes the track and `build_data.py` ignores the stale file with a warning). `align_words.py` writes each file beside it and renames it, so an interrupted run cannot leave half a JSON file that stops the build.
-- A 。 now goes before a closing 」 / 』 / ） when the quoted text has no stop (`「ありがとうございます」` -> `「ありがとうございます。」`, `「行きます」と言いました` -> `「行きます。」と言いました。`).
 
 ## [0.2.9]
 

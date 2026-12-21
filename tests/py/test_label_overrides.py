@@ -81,13 +81,13 @@ class Punctuation(unittest.TestCase):
         self.assertEqual(label_asr.punctuate("分かりませんもう一度"), "分かりません。もう一度。")
         self.assertEqual(label_asr.punctuate("行きましたが雨でした"), "行きましたが雨でした。")
 
-    def test_closing_bracket_does_not_end_the_sentence(self):
+    def test_no_stop_is_added_before_a_closing_bracket(self):
         p = label_asr.punctuate
-        self.assertEqual(p("「ありがとうございます」"), "「ありがとうございます。」")
-        self.assertEqual(p("「行きます」と言いました"), "「行きます。」と言いました。")
-        self.assertEqual(p("（こんにちは）"), "（こんにちは。）")
-        self.assertEqual(p("「そうですか？」"), "「そうですか？」")      # already ends
-        self.assertEqual(p("「はい。」"), "「はい。」")
+        # modern convention: no 。 before 」 or before と; an annotation like （笑） is not a sentence
+        self.assertEqual(p("「ありがとうございます」"), "「ありがとうございます」")
+        self.assertEqual(p("「行きます」と言いました"), "「行きます」と言いました。")
+        self.assertEqual(p("（笑）"), "（笑）")
+        self.assertEqual(p("そうです（笑）"), "そうです（笑）")
 
 
 @unittest.skipIf(label_asr is None, "needs fugashi")
