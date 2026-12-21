@@ -32,7 +32,7 @@ sys.path.insert(0, str(ROOT.parent / "sherox"))  # sherox is imported from its c
 import fugashi  # noqa: E402
 import pykakasi  # noqa: E402
 
-from asr_fingerprint import texts_sha  # noqa: E402
+from asr_fingerprint import label_sha, load_overrides, texts_sha  # noqa: E402
 
 MODEL_DIR = ROOT / "work" / "models" / "ja-hiragana"
 # Particles / auxiliaries / suffixes are glued to the preceding word so the highlight
@@ -117,9 +117,11 @@ def read_wav(path):
 
 def tracks(books, only):
     """(book, track, lines, sha): the lines to align; sha is texts_sha for auto-transcribed tracks, else None."""
+    overrides = load_overrides(ROOT / "data" / "overrides.json")
     for book in books:
         for f in sorted((ROOT / "data" / book).glob("lesson_*.json")):
-            for sec in json.load(open(f))["sections"]:
+            lesson = json.load(open(f))
+            for sec in lesson["sections"]:
                 for it in sec["items"]:
                     if only and f"{book}/{it['track']}" != only:
                         continue
@@ -127,7 +129,12 @@ def tracks(books, only):
                         lab = ROOT / "data" / "labeled" / book / f"{it['track']}.json"
                         if not lab.exists():
                             continue   # no transcript yet (tools/transcribe.py, tools/label_asr.py)
-                        lines = [ln for ln in json.load(open(lab))["lines"] if ln["text"].strip()]
+                        labeled = json.load(open(lab))
+                        if labeled.get("sha1") != label_sha(ROOT, book, it["track"], lesson, overrides):
+                            print(f"skipping {book}/{it['track']}: data/labeled is stale (data/asr, data/diar, data/overrides.json "
+                                  "or the lesson changed); rerun tools/label_asr.py first", file=sys.stderr)
+                            continue
+                        lines = [ln for ln in labeled["lines"] if ln["text"].strip()]
                         if lines:
                             yield book, it["track"], lines, texts_sha([ln["text"] for ln in lines])
                     elif it["lines"]:

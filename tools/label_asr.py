@@ -71,13 +71,19 @@ def punctuate(text):
     """Full-width marks, a 。 after a polite sentence end that is followed by more speech, and one at the end.
 
     A trailing か is not turned into ？: そうですか is as often an answer as a question, so only Whisper's own ? counts."""
-    text = text.translate(str.maketrans({"?": "？", "!": "！", ".": "。", ",": "、"}))
+    text = text.translate(str.maketrans({"?": "？", "!": "！"}))
+    text = re.sub(r"(?<!\d)\.|\.(?!\d)", "。", text)   # not the point in 3.5
+    text = re.sub(r",(?!\d{3}(?!\d))|(?<!\d),", "、", text)   # a comma stays in 79,800 (digits in threes) but 2,3回 is 2、3回
     toks = list(tagger(text))
     out = []
     for i, t in enumerate(toks):
         out.append(t.surface)
         # UniDic splits まし+た, ませ+ん, でしょ+う, so test what has been written so far, not the single token
-        if (i + 1 < len(toks) and "".join(out).endswith(SENTENCE_END)
+        # only an auxiliary ends a sentence (not the adverb ますます). UniDic reads a ます / た followed by a noun as the
+        # attributive form too, even where a new sentence starts (行きますコンサート), so the form is no use: a
+        # 行きます人が多い in one piece would get a wrong 。, which is rare in speech and was preferred to missing real ones
+        if (i + 1 < len(toks) and t.feature.pos1 == "助動詞"
+                and "".join(out).endswith(SENTENCE_END)
                 and toks[i + 1].feature.pos1 not in ("助詞", "助動詞", "補助記号", "接尾辞")):
             out.append("。")
     text = "".join(out).rstrip("、,， ")
@@ -217,16 +223,17 @@ def label_track(segs, script, cast, voices=None):
     return out
 
 
-def apply_overrides(rows, ov):
+def apply_overrides(rows, ov, label="this track"):
     """Hand corrections from data/overrides.json: text is swapped for the exact Whisper piece, speakers by name / letter
     (a corrected letter becomes a plain name, so it is no longer shown faded). An entry that matches nothing is
     reported: it is usually a typo, or the transcript changed under it."""
     if not ov:
         return rows
-    out, used = [], set()
+    out, used, hits = [], set(), Counter()
     for t, spk, src in rows:
         if t in ov.get("text", {}):
             used.add(("text", t))
+            hits[t] += 1
             t = ov["text"][t]
         if spk in ov.get("speakers", {}):
             used.add(("speakers", spk))
@@ -235,7 +242,10 @@ def apply_overrides(rows, ov):
     for kind in ("speakers", "text"):
         for k in ov.get(kind, {}):
             if (kind, k) not in used:
-                print(f"warning: data/overrides.json {kind} entry {k!r} matches nothing in this track")
+                print(f"warning: data/overrides.json {label}: {kind} entry {k!r} matches nothing")
+    for k, n in hits.items():
+        if n > 1:
+            print(f"warning: data/overrides.json {label}: text entry {k!r} changed {n} identical pieces")
     return out
 
 
@@ -245,6 +255,7 @@ def main():
         overrides = load_overrides(ROOT / "data" / "overrides.json")
     except ValueError as e:
         raise SystemExit(f"error: {e}")
+    seen = set()   # tracks visited: override keys outside it are typos or scripted tracks
     for book in ("7024083", "7024084"):
         for f in sorted((ROOT / "data" / book).glob("lesson_*.json")):
             lesson = json.load(open(f))
@@ -279,7 +290,8 @@ def main():
                     voices = diar["pieces"] if diar else None
                     rows = label_track(segs, script, cast, voices)
                     ov = overrides.get(f"{book}/{it['track']}")
-                    rows = apply_overrides(rows, ov)
+                    rows = apply_overrides(rows, ov, f"{book}/{it['track']}")
+                    seen.add(f"{book}/{it['track']}")
                     for _, _, how in rows:
                         stats[how] += 1
                     out.parent.mkdir(parents=True, exist_ok=True)
@@ -292,6 +304,8 @@ def main():
                     tmp.write_text(json.dumps({"sha1": fingerprint(segs, lesson, diar, ov), "lines": lines},
                                               ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
                     os.replace(tmp, out)
+    for k in sorted(set(overrides) - seen):
+        print(f"warning: data/overrides.json has an entry for {k!r}, which is not an auto-transcribed track with a transcript")
     print(stats)
 
 

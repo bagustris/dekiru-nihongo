@@ -99,3 +99,21 @@ def diar_stale(diar, segs, mp3):
     if mp3.exists() and diar["audio"] != audio_sha(mp3):
         return "the audio changed"
     return None
+
+
+def label_sha(root, book, track, lesson, overrides):
+    """The `sha1` a fresh data/labeled/<book>/<track>.json would have today (None without a transcript).
+
+    The same inputs as tools/label_asr.py: transcript, lesson script, the voices when they still fit, overrides. A bad or
+    stale diar file counts as absent, as there. align_words.py uses it to refuse labels that label_asr.py has not redone."""
+    asr = root / "data" / "asr" / book / f"{track}.json"
+    if not asr.exists():
+        return None
+    segs = [s for s in json.load(open(asr))["segments"] if s["text"].strip()]
+    try:
+        diar = read_diar(root / "data" / "diar" / book / f"{track}.json")
+    except ValueError:
+        diar = None
+    if diar and diar_stale(diar, segs, root / "audio" / book / f"{track}.mp3"):
+        diar = None
+    return fingerprint(segs, lesson, diar, overrides.get(f"{book}/{track}"))

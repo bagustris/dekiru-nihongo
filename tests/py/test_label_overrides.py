@@ -56,6 +56,15 @@ class Punctuation(unittest.TestCase):
         self.assertEqual(p("そうですか。"), "そうですか。")
         self.assertEqual(p("あのー、"), "あのー。")
 
+    def test_decimal_point_and_thousands_comma_survive(self):
+        self.assertEqual(label_asr.punctuate("3.5キロです"), "3.5キロです。")
+        self.assertEqual(label_asr.punctuate("79,800円です"), "79,800円です。")
+        self.assertEqual(label_asr.punctuate("2,3回見ます"), "2、3回見ます。")   # 2、3回, not a thousands separator
+        self.assertEqual(label_asr.punctuate("はい.そうです,ね"), "はい。そうです、ね。")
+
+    def test_adverb_masumasu_is_not_a_sentence_end(self):
+        self.assertEqual(label_asr.punctuate("ますます大切になります"), "ますます大切になります。")
+
     def test_no_guessed_question_mark(self):
         self.assertEqual(label_asr.punctuate("そうですか"), "そうですか。")
 
@@ -76,6 +85,15 @@ class ApplyOverrides(unittest.TestCase):
         ov = {"speakers": {"A": "パク"}, "text": {"あっ": "ああ。"}}
         self.assertEqual(label_asr.apply_overrides(self.rows, ov),
                          [("こんにちは", "パク", "named"), ("ああ。", "B", "voice"), ("私はパクです", "パク", "cue")])
+
+    def test_identical_pieces_all_change_and_say_so(self):
+        import contextlib, io
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            out = label_asr.apply_overrides([("はい", "A", "voice"), ("はい", "B", "voice")], {"text": {"はい": "ええ"}}, "x/1")
+        self.assertEqual([r[0] for r in out], ["ええ", "ええ"])
+        self.assertIn("x/1", buf.getvalue())
+        self.assertIn("2 identical", buf.getvalue())
 
     def test_no_overrides_changes_nothing(self):
         self.assertEqual(label_asr.apply_overrides(self.rows, None), self.rows)
