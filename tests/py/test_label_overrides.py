@@ -1,0 +1,85 @@
+"""data/overrides.json loading and punctuation/overrides in tools/label_asr.py (stdlib unittest; skipped without fugashi)."""
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools"))
+
+from asr_fingerprint import fingerprint, load_overrides, texts_sha  # noqa: E402
+
+try:
+    import label_asr
+except ImportError:   # fugashi (the project .venv) is not installed
+    label_asr = None
+
+
+class LoadOverrides(unittest.TestCase):
+    def read(self, obj):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "overrides.json"
+            p.write_text(obj if isinstance(obj, str) else json.dumps(obj), encoding="utf-8")
+            return load_overrides(p)
+
+    def test_missing_file_is_no_overrides(self):
+        self.assertEqual(load_overrides(Path("/nonexistent/overrides.json")), {})
+
+    def test_valid(self):
+        ov = {"7024083/001": {"speakers": {"A": "パク"}, "text": {"あっ": "ああ。"}}}
+        self.assertEqual(self.read(ov), ov)
+
+    def test_bad_shapes_are_rejected(self):
+        for bad in ("{not json", [], {"7024083/001": []}, {"x": {"speaker": {"A": "B"}}},
+                    {"x": {"speakers": {"A": 1}}}, {"x": {"text": {"a": ""}}}):
+            with self.assertRaises(ValueError, msg=bad):
+                self.read(bad)
+
+    def test_overrides_change_the_label_fingerprint(self):
+        segs, lesson = [{"text": "こんにちは"}], {"sections": []}
+        base = fingerprint(segs, lesson)
+        self.assertEqual(base, fingerprint(segs, lesson, None, None))
+        self.assertNotEqual(base, fingerprint(segs, lesson, None, {"speakers": {"A": "パク"}}))
+
+    def test_texts_sha_depends_on_text(self):
+        self.assertNotEqual(texts_sha(["こんにちは。"]), texts_sha(["こんにちわ。"]))
+
+
+@unittest.skipIf(label_asr is None, "needs fugashi")
+class Punctuation(unittest.TestCase):
+    def test_ending_and_fullwidth_marks(self):
+        p = label_asr.punctuate
+        self.assertEqual(p("こんにちは"), "こんにちは。")
+        self.assertEqual(p("何階ですか?"), "何階ですか？")
+        self.assertEqual(p("すごい!"), "すごい！")
+        self.assertEqual(p("そうですか。"), "そうですか。")
+        self.assertEqual(p("あのー、"), "あのー。")
+
+    def test_no_guessed_question_mark(self):
+        self.assertEqual(label_asr.punctuate("そうですか"), "そうですか。")
+
+    def test_period_after_polite_sentence_end_inside_a_piece(self):
+        self.assertEqual(label_asr.punctuate("木村ですよろしくお願いします"), "木村です。よろしくお願いします。")
+        self.assertEqual(label_asr.punctuate("そうですね"), "そうですね。")   # です + ね is one sentence
+        # UniDic splits these endings into two tokens (まし+た, ませ+ん, でしょ+う)
+        self.assertEqual(label_asr.punctuate("行きましたありがとう"), "行きました。ありがとう。")
+        self.assertEqual(label_asr.punctuate("分かりませんもう一度"), "分かりません。もう一度。")
+        self.assertEqual(label_asr.punctuate("行きましたが雨でした"), "行きましたが雨でした。")
+
+
+@unittest.skipIf(label_asr is None, "needs fugashi")
+class ApplyOverrides(unittest.TestCase):
+    rows = [("こんにちは", "A", "voice"), ("あっ", "B", "voice"), ("私はパクです", "パク", "cue")]
+
+    def test_speaker_and_text(self):
+        ov = {"speakers": {"A": "パク"}, "text": {"あっ": "ああ。"}}
+        self.assertEqual(label_asr.apply_overrides(self.rows, ov),
+                         [("こんにちは", "パク", "named"), ("ああ。", "B", "voice"), ("私はパクです", "パク", "cue")])
+
+    def test_no_overrides_changes_nothing(self):
+        self.assertEqual(label_asr.apply_overrides(self.rows, None), self.rows)
+
+
+if __name__ == "__main__":
+    unittest.main()

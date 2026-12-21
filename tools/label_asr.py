@@ -13,7 +13,12 @@ the guess comes from the voices instead: each piece takes its voice, script matc
 self-introduction / いらっしゃいませ cue is named after it throughout (src "cue" on the cue piece itself, "named" on
 the rest of that voice), and the other voices are lettered A, B, C by first appearance (src "voice"; only these and
 "guess" are shown faded), skipping letters the lesson's cast already uses. Without a diar
-file the script matching and A/B alternation above are the fallback. Run with .venv/bin/python.
+file the script matching and A/B alternation above are the fallback.
+
+Afterwards each line gets punctuation (Whisper writes almost none: ？ ！ made full-width, 。 added at the end and
+after a polite sentence end inside a piece) and its particle ranges (`p`, as tag_particles.py does for scripted
+lines). data/overrides.json holds hand corrections applied on every run: {"<book>/<track>": {"speakers":
+{"A": "パク"}, "text": {"<whisper piece>": "<corrected>"}}}. Run with .venv/bin/python.
 """
 import json
 import os
@@ -25,7 +30,8 @@ from pathlib import Path
 
 import fugashi
 
-from asr_fingerprint import diar_stale, fingerprint, pieces, read_diar
+from asr_fingerprint import diar_stale, fingerprint, load_overrides, pieces, read_diar
+from tag_particles import particles
 from transcribe import inside, valid_track
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -55,6 +61,27 @@ def is_question(p):
 
 HONORIFIC = re.compile(r"(さん|くん|君|ちゃん|様|先生)$")
 THIRD = re.compile(r"(こちらは|こちら|この人は|この方は|こちらの方は)$")
+
+
+CLOSERS = "。？！」』）…⁉⁈"
+SENTENCE_END = ("です", "ます", "ました", "でした", "ません", "ましょう", "でしょう")
+
+
+def punctuate(text):
+    """Full-width marks, a 。 after a polite sentence end that is followed by more speech, and one at the end.
+
+    A trailing か is not turned into ？: そうですか is as often an answer as a question, so only Whisper's own ? counts."""
+    text = text.translate(str.maketrans({"?": "？", "!": "！", ".": "。", ",": "、"}))
+    toks = list(tagger(text))
+    out = []
+    for i, t in enumerate(toks):
+        out.append(t.surface)
+        # UniDic splits まし+た, ませ+ん, でしょ+う, so test what has been written so far, not the single token
+        if (i + 1 < len(toks) and "".join(out).endswith(SENTENCE_END)
+                and toks[i + 1].feature.pos1 not in ("助詞", "助動詞", "補助記号", "接尾辞")):
+            out.append("。")
+    text = "".join(out).rstrip("、,， ")
+    return text if not text or text[-1] in CLOSERS else text + "。"
 
 
 def name_in(text, cast):
@@ -190,8 +217,34 @@ def label_track(segs, script, cast, voices=None):
     return out
 
 
+def apply_overrides(rows, ov):
+    """Hand corrections from data/overrides.json: text is swapped for the exact Whisper piece, speakers by name / letter
+    (a corrected letter becomes a plain name, so it is no longer shown faded). An entry that matches nothing is
+    reported: it is usually a typo, or the transcript changed under it."""
+    if not ov:
+        return rows
+    out, used = [], set()
+    for t, spk, src in rows:
+        if t in ov.get("text", {}):
+            used.add(("text", t))
+            t = ov["text"][t]
+        if spk in ov.get("speakers", {}):
+            used.add(("speakers", spk))
+            spk, src = ov["speakers"][spk], ("named" if src in ("voice", "guess") else src)
+        out.append((t, spk, src))
+    for kind in ("speakers", "text"):
+        for k in ov.get(kind, {}):
+            if (kind, k) not in used:
+                print(f"warning: data/overrides.json {kind} entry {k!r} matches nothing in this track")
+    return out
+
+
 def main():
     stats = {"script": 0, "cue": 0, "named": 0, "voice": 0, "guess": 0}
+    try:
+        overrides = load_overrides(ROOT / "data" / "overrides.json")
+    except ValueError as e:
+        raise SystemExit(f"error: {e}")
     for book in ("7024083", "7024084"):
         for f in sorted((ROOT / "data" / book).glob("lesson_*.json")):
             lesson = json.load(open(f))
@@ -225,12 +278,18 @@ def main():
                         diar = None   # and the labels are fingerprinted without it, so re-diarizing marks them stale
                     voices = diar["pieces"] if diar else None
                     rows = label_track(segs, script, cast, voices)
+                    ov = overrides.get(f"{book}/{it['track']}")
+                    rows = apply_overrides(rows, ov)
                     for _, _, how in rows:
                         stats[how] += 1
                     out.parent.mkdir(parents=True, exist_ok=True)
                     tmp = out.with_name(out.name + ".tmp")   # atomic: build_data.py never sees a half-written file
-                    tmp.write_text(json.dumps({"sha1": fingerprint(segs, lesson, diar),
-                                               "lines": [{"speaker": s, "text": t, "src": h} for t, s, h in rows]},
+                    lines = []
+                    for t, s, h in rows:
+                        t = punctuate(t)
+                        p = particles(t)
+                        lines.append({"speaker": s, "text": t, "src": h, **({"p": p} if p else {})})
+                    tmp.write_text(json.dumps({"sha1": fingerprint(segs, lesson, diar, ov), "lines": lines},
                                               ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
                     os.replace(tmp, out)
     print(stats)
