@@ -1,5 +1,5 @@
-// js/app.js needs a real DOM, so it is not executed here. These checks only make
-// sure it keeps going through the tested helpers in js/player.js instead of
+// Source checks only: js/app.js is not executed here (seek-ui.test.js runs its seek line
+// on a fake DOM). They make sure it keeps going through the tested helpers in js/player.js instead of
 // growing its own copy of the logic again. Real-browser behaviour: TESTING.md.
 const test = require('node:test');
 const assert = require('node:assert/strict');
@@ -36,6 +36,11 @@ test('track ▶ button is a keyboard-operable <button> exposing aria-pressed', (
 test('card paint sets aria-pressed from the view, and the player bar toggle follows it', () => {
   assert.ok(app.includes("icon.setAttribute('aria-pressed', view.pressed)"));
   assert.ok(app.includes('el.playerToggle.textContent = view.icon'));
+});
+
+test('the seek line is a labelled range input', () => {   // its behaviour: seek-ui.test.js
+  assert.match(html, /<input id="player-seek"[^>]*type="range"/);
+  assert.match(html, /<input id="player-seek"[^>]*aria-label="Seek"/);
 });
 
 test('player.js loads before app.js', () => {

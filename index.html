@@ -88,8 +88,10 @@
 
 <div id="app" class="app-main"></div>
 <div id="player-bar" class="player-bar hidden" aria-live="polite">
+  <input id="player-seek" class="player-seek" type="range" min="0" max="0" step="any" value="0" disabled aria-label="Seek">
   <button id="player-toggle" type="button" class="icon-btn" aria-label="Play / pause">▶</button>
   <span id="player-label" class="player-label"></span>
+  <span id="player-time" class="player-time" aria-hidden="true">0:00 / 0:00</span>
   <button id="player-prev" type="button" class="icon-btn" aria-label="Previous">⏮</button>
   <button id="player-next" type="button" class="icon-btn" aria-label="Next">⏭</button>
 </div>
