@@ -3,11 +3,34 @@
 All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+and, after 0.2.11, [Calendar Versioning](https://calver.org/) (`YYYY-MM-DD.N`: the
+release date in Japan plus a counter, `.1` for the first release merged that day)
+instead of semantic versioning. Versions are stamped automatically when a PR is
+merged to `main` (see `tools/bump_version.py`): describe a change under an
+"Unreleased" heading at the top of the list.
 
 The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
+
+## [Unreleased]
+
+### Added
+- **Check for updates** button in Settings, below Install: looks for a new release, installs it and reloads, instead of waiting for the next visit (#27).
+
+### Changed
+- Versions are now `YYYY-MM-DD.N`, stamped automatically on merge to `main` (changelog, service-worker cache, About panel), like Kanji Drill (#27).
+- Touch screens and phone widths: buttons, links and lesson rows are at least 44px in size (#21).
+
+### Fixed
+- The back link and the previous / next lesson links use the app's colours instead of the browser's default blue, which was hard to read in dark mode (#19).
+- Transcript text starts at the same position on every line of a card, also next to long speaker names (#20).
+- Home page: the lesson lists of the two books start level at every width (#22), and the track count is vertically centred on the lesson title (#23).
+- The Settings dialog scrolls when it is taller than the screen.
+- Auto-transcribed listening tracks, checked against two other speech recognizers (SenseVoice and ReazonSpeech; corrected where they, or one of them plus the context, contradicted Whisper) (#3):
+  - four invented closing lines (「ご視聴ありがとうございました」 / 「ありがとうございました」 after the speech had ended) removed;
+  - misheard words fixed, for example ポークです (was フォークです), 寂しくなくなりました (was 寂しく亡くなりました), 買ってでもしろ (was 勝手でもしろ), 注文をお願いします (was 中盤をお願い), ワンさん (was マンさん);
+  - missing lines added in 7024083 tracks 023, 191, 211 and 282, for example 「すみません、注文お願いします」 and 「うわ、きれいですね」.
 
 ## [0.2.11]
 

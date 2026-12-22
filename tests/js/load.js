@@ -71,7 +71,8 @@ class FakeElement extends EventTarget {
 
 // Runs the real settings.js + player.js + app.js together on that fake DOM (no network: every fetch rejects, so
 // the page itself stays empty). `byId` returns the element app.js got from getElementById.
-function loadApp() {
+// `serviceWorker` (optional) is exposed as navigator.serviceWorker; `timers` holds the setTimeout calls still pending.
+function loadApp({ serviceWorker } = {}) {
   let audio;
   const els = new Map();
   const byId = (id) => {
@@ -79,6 +80,9 @@ function loadApp() {
     return els.get(id);
   };
   const store = new Map();
+  const timers = new Map();
+  let timerId = 0;
+  const location = { hash: '', protocol: 'https:', reloads: 0, reload() { this.reloads++; } };
   const window = new EventTarget();
   window.matchMedia = () => ({ matches: false });
   window.scrollTo = () => {};
@@ -92,7 +96,10 @@ function loadApp() {
     Audio: class extends FakeAudio { constructor() { super(); audio = this; } },
     requestAnimationFrame: () => 1,
     window, document,
-    location: { hash: '' },
+    location,
+    navigator: serviceWorker ? { serviceWorker } : {},
+    setTimeout: (fn, ms) => { timers.set(++timerId, { fn, ms }); return timerId; },
+    clearTimeout: (id) => timers.delete(id),
     localStorage: {
       getItem: (k) => (store.has(k) ? store.get(k) : null),
       setItem: (k, v) => store.set(k, String(v)),
@@ -104,7 +111,7 @@ function loadApp() {
   for (const f of ['settings.js', 'player.js', 'app.js']) {
     vm.runInContext(fs.readFileSync(path.join(ROOT, 'js', f), 'utf8'), sandbox, { filename: `js/${f}` });
   }
-  return { Player: vm.runInContext('Player', sandbox), audio, window, byId };
+  return { Player: vm.runInContext('Player', sandbox), audio, window, byId, location, timers };
 }
 
 module.exports = { loadPlayer, loadApp, FakeElement, ROOT };
