@@ -13,9 +13,9 @@ concurrency:
   group: release
   cancel-in-progress: false
 
+# The release commit is pushed with GITHUB_TOKEN, which starts no workflow, so this cannot trigger itself.
 jobs:
   release:
-    if: ${{ !startsWith(github.event.head_commit.message, 'chore(release)') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -30,14 +30,27 @@ jobs:
             "Merge pull request"*) title=$(printf '%s\n' "$MESSAGE" | sed 1d | sed -n '/./{p;q}') ;;
             *) title=$(printf '%s\n' "$MESSAGE" | sed -n 1p) ;;
           esac
-          version=$(python3 tools/bump_version.py --title "$title")
-          echo "Released $version"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add CHANGELOG.md sw.js index.html
-          git commit -m "chore(release): v$version"
-          git pull --rebase origin "$GITHUB_REF_NAME"
-          git push origin "HEAD:$GITHUB_REF_NAME"
+          for try in 1 2 3; do
+            git fetch --depth=1 origin "$GITHUB_REF_NAME"
+            git reset --hard FETCH_HEAD
+            # Already stamped (a rerun after a failed Pages build, or the run before this one included this merge):
+            # a release commit is only ever pushed on top of the tip it was made from, so it covers everything below it.
+            if [ "$(git log -1 --format=%ae)" = "$(git config user.email)" ] && git log -1 --format=%s | grep -q '^chore(release): v'; then
+              echo "Already released: $(git log -1 --format=%s)"
+              exit 0
+            fi
+            version=$(python3 tools/bump_version.py --title "$title")
+            git add CHANGELOG.md sw.js index.html
+            git commit -m "chore(release): v$version"
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo "Released $version"
+              exit 0
+            fi
+            echo "main moved on: stamping its new tip instead"
+          done
+          exit 1
       # Pages publishes from the main branch, but a push made with GITHUB_TOKEN does not start that build.
       - name: Publish the stamped version
         env:

@@ -385,8 +385,11 @@ html, body {
 /* ---- Dekiru Nihongo reader ---- */
 .app-header { max-width: 1400px; }
 .book-grid, .section-grid { display: grid; gap: 1rem; align-items: start; }
+/* Cards side by side share a heading row and a list row (subgrid), so the lists start level even when one heading wraps. */
 .book-grid { align-items: stretch; }
-.book-grid .sub { display: block; margin: .15rem 0 0; }   /* own line in every card, so the lists below start level */
+.book-grid > .card { display: grid; grid-row: span 2; grid-template: subgrid / minmax(0, 1fr); row-gap: 0; }
+.book-grid .lesson-list { align-content: start; }
+.book-grid .sub { display: block; margin: .15rem 0 0; }
 .book-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
 .section-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); }
 .book-grid > .card, .section-grid > .card { margin: 0; }

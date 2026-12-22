@@ -371,7 +371,8 @@ function initUpdateButton() {
   // sw.js skips waiting and claims clients, so an update found on page load can take over while this page still
   // runs the old files: then reloading is the update. (The first install also fires this, but the page is current.)
   let staleBehindWorker = false;
-  let hadController = !!navigator.serviceWorker.controller;
+  const pageWorker = navigator.serviceWorker.controller;   // the worker whose files this page runs
+  let hadController = !!pageWorker;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
     if (hadController) staleBehindWorker = true;
     hadController = true;
@@ -386,15 +387,15 @@ function initUpdateButton() {
     const giveUp = setTimeout(() => { expired = true; fail(); }, 30000);
     try {
       if (staleBehindWorker) { clearTimeout(giveUp); finish(); return; }
-      const reg = await navigator.serviceWorker.getRegistration();
+      // No registration: the one at page load failed or is not done yet. Try again; if it fails, say so (catch).
+      const reg = await navigator.serviceWorker.getRegistration() || await navigator.serviceWorker.register('sw.js');
       if (expired) return;
-      if (!reg) { clearTimeout(giveUp); location.reload(); return; }
       await reg.update();
       if (expired) return;
       const worker = reg.installing || reg.waiting;
-      if (!worker) {   // nothing new, unless it activated while update() was in flight
+      if (!worker) {   // nothing new, unless it activated already (its controllerchange event may still be on the way)
         clearTimeout(giveUp);
-        if (staleBehindWorker) finish();
+        if (staleBehindWorker || (pageWorker && reg.active !== pageWorker)) finish();
         else { say('最新バージョンです。Already up to date.'); idle(); }
         return;
       }

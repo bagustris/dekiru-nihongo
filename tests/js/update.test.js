@@ -10,9 +10,10 @@ class FakeWorker extends EventTarget {
   become(state) { this.state = state; this.dispatchEvent(new Event('statechange')); }
 }
 
-async function click({ reg = {}, controller = {}, before } = {}) {
+async function click({ reg = {}, controller = {}, before, register } = {}) {
   const sw = Object.assign(new EventTarget(), {
-    controller, getRegistration: async () => reg && { update: async () => {}, ...reg },
+    controller, getRegistration: async () => reg && { update: async () => {}, active: controller, ...reg },
+    register,
   });
   const app = loadApp({ serviceWorker: sw });
   if (before) before(sw);
@@ -98,4 +99,22 @@ test('page open since the first install: the second controller change is an upda
   const a = await click({ before, controller: null });
   a.run(400);
   assert.equal(a.location.reloads, 1);
+});
+
+test('new worker already active but its controllerchange not delivered yet: reloads', async () => {
+  const a = await click({ reg: { active: new FakeWorker('activated') } });
+  a.run(400);
+  assert.equal(a.location.reloads, 1);
+});
+
+test('no registration: registers again; a failure is reported, not hidden by a reload', async () => {
+  const a = await click({ reg: null, register: async () => { throw new TypeError('failed'); } });
+  assert.match(a.hint(), /Could not check/);
+  assert.equal(a.button.disabled, false);
+  assert.equal(a.location.reloads, 0);
+  const worker = new FakeWorker('installing');
+  const b = await click({ reg: null, controller: null, register: async () => ({ installing: worker, update: async () => {} }) });
+  worker.become('activated');
+  b.run(400);
+  assert.equal(b.location.reloads, 1);
 });

@@ -43,6 +43,12 @@ test('the seek line is a labelled range input', () => {   // its behaviour: seek
   assert.match(html, /<input id="player-seek"[^>]*aria-label="Seek"/);
 });
 
+test('the stylesheet really hides a .hidden settings row (its class is checked in update.test.js)', () => {
+  const css = fs.readFileSync(path.join(ROOT, 'style.css'), 'utf8');
+  const hide = css.indexOf('.settings-row.hidden { display: none; }');
+  assert.ok(hide > css.indexOf('.settings-row {'), 'rule missing, or before the display: flex it overrides');
+});
+
 test('player.js loads before app.js', () => {
   assert.ok(html.indexOf('js/player.js') !== -1 && html.indexOf('js/player.js') < html.indexOf('js/app.js'));
 });
