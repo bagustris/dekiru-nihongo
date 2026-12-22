@@ -44,4 +44,67 @@ function loadPlayer() {
   return { ...api, audio, states };
 }
 
-module.exports = { loadPlayer, ROOT };
+// Just enough of a DOM element for js/app.js. Events come from Node's own EventTarget, so `once` and the
+// de-duplication of repeated addEventListener calls behave as in a browser.
+class FakeElement extends EventTarget {
+  constructor() {
+    super();
+    this.dataset = {};
+    this.attrs = {};
+    this.style = { props: {}, setProperty(k, v) { this.props[k] = v; } };
+    const classes = new Set();
+    this.classList = {
+      add: (c) => classes.add(c),
+      remove: (c) => classes.delete(c),
+      contains: (c) => classes.has(c),
+      toggle: (c, on = !classes.has(c)) => { if (on) classes.add(c); else classes.delete(c); return on; },
+    };
+  }
+  setAttribute(k, v) { this.attrs[k] = String(v); }
+  append() {}
+  replaceChildren() {}
+  querySelector() { return null; }
+  querySelectorAll() { return []; }
+  scrollIntoView() {}
+  focus() {}
+}
+
+// Runs the real settings.js + player.js + app.js together on that fake DOM (no network: every fetch rejects, so
+// the page itself stays empty). `byId` returns the element app.js got from getElementById.
+function loadApp() {
+  let audio;
+  const els = new Map();
+  const byId = (id) => {
+    if (!els.has(id)) els.set(id, new FakeElement());
+    return els.get(id);
+  };
+  const store = new Map();
+  const window = new EventTarget();
+  window.matchMedia = () => ({ matches: false });
+  window.scrollTo = () => {};
+  const document = Object.assign(new FakeElement(), {
+    body: new FakeElement(),
+    getElementById: byId,
+    createElement: () => new FakeElement(),
+    createTextNode: (text) => ({ nodeType: 3, text }),
+  });
+  const sandbox = {
+    Audio: class extends FakeAudio { constructor() { super(); audio = this; } },
+    requestAnimationFrame: () => 1,
+    window, document,
+    location: { hash: '' },
+    localStorage: {
+      getItem: (k) => (store.has(k) ? store.get(k) : null),
+      setItem: (k, v) => store.set(k, String(v)),
+      removeItem: (k) => store.delete(k),
+    },
+    fetch: () => Promise.reject(new Error('offline')),
+  };
+  vm.createContext(sandbox);
+  for (const f of ['settings.js', 'player.js', 'app.js']) {
+    vm.runInContext(fs.readFileSync(path.join(ROOT, 'js', f), 'utf8'), sandbox, { filename: `js/${f}` });
+  }
+  return { Player: vm.runInContext('Player', sandbox), audio, window, byId };
+}
+
+module.exports = { loadPlayer, loadApp, FakeElement, ROOT };

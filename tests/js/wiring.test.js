@@ -1,5 +1,5 @@
-// js/app.js needs a real DOM, so it is not executed here. These checks only make
-// sure it keeps going through the tested helpers in js/player.js instead of
+// Source checks only: js/app.js is not executed here (seek-ui.test.js runs its seek line
+// on a fake DOM). They make sure it keeps going through the tested helpers in js/player.js instead of
 // growing its own copy of the logic again. Real-browser behaviour: TESTING.md.
 const test = require('node:test');
 const assert = require('node:assert/strict');
@@ -38,19 +38,9 @@ test('card paint sets aria-pressed from the view, and the player bar toggle foll
   assert.ok(app.includes('el.playerToggle.textContent = view.icon'));
 });
 
-test('app.js drives the seek line through the tested helpers', () => {
-  assert.ok(app.includes('seekBarState('));
-  assert.ok(app.includes('Player.seek('));
+test('the seek line is a labelled range input', () => {   // its behaviour: seek-ui.test.js
   assert.match(html, /<input id="player-seek"[^>]*type="range"/);
   assert.match(html, /<input id="player-seek"[^>]*aria-label="Seek"/);
-});
-
-test('a drag that ends outside the seek line still ends scrubbing (window pointerup)', () => {
-  assert.match(app, /window\.addEventListener\('pointerup', endScrub/);
-});
-
-test('a track change ends a drag whose pointerup may never arrive', () => {
-  assert.match(app, /s\.item !== seekItem\) \{ seekItem = s\.item; scrubbing = false;/);
 });
 
 test('player.js loads before app.js', () => {
