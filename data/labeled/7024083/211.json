@@ -1,5 +1,5 @@
 {
- "sha1": "9985fc2c0552fce611401912bd3d3f159674e912",
+ "sha1": "986e9f7f94843755b18f1f5eafeca889ae997f81",
  "lines": [
   {
    "speaker": "A",
@@ -141,12 +141,12 @@
   },
   {
    "speaker": "B",
-   "text": "遅かったね。",
+   "text": "あ、アンナさん、遅かったね。",
    "src": "voice",
    "p": [
     [
-     4,
-     5
+     12,
+     13
     ]
    ]
   },
@@ -192,7 +192,7 @@
   },
   {
    "speaker": "D",
-   "text": "お腹すいた。",
+   "text": "あ、お腹すいた。",
    "src": "voice"
   },
   {
@@ -219,6 +219,21 @@
      15
     ]
    ]
+  },
+  {
+   "speaker": "B",
+   "text": "すみません、注文お願いします。",
+   "src": "voice"
+  },
+  {
+   "speaker": "E",
+   "text": "はい。",
+   "src": "voice"
+  },
+  {
+   "speaker": "E",
+   "text": "乾杯。",
+   "src": "voice"
   },
   {
    "speaker": "D",

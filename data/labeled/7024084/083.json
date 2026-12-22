@@ -1,5 +1,5 @@
 {
- "sha1": "15a424e8871b514adc9d5b2f090656da911069a5",
+ "sha1": "1cb5973d16dda5983c2f1a651cc4abc7b1076e8e",
  "lines": [
   {
    "speaker": "A",
@@ -280,11 +280,6 @@
      6
     ]
    ]
-  },
-  {
-   "speaker": "C",
-   "text": "ありがとうございました。",
-   "src": "voice"
   }
  ]
 }
