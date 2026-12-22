@@ -1,0 +1,58 @@
+name: Release
+
+# Stamps the next YYYY-MM-DD.N version (CHANGELOG, sw.js cache name, About fallback) on every merge to main.
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+# The release commit is pushed with GITHUB_TOKEN, which starts no workflow, so this cannot trigger itself.
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # tip of main, so a queued run sees the release before it
+      - name: Bump version
+        env:
+          MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          # A merge commit's body holds the PR title; any other commit's subject is it.
+          case "$MESSAGE" in
+            "Merge pull request"*) title=$(printf '%s\n' "$MESSAGE" | sed 1d | sed -n '/./{p;q}') ;;
+            *) title=$(printf '%s\n' "$MESSAGE" | sed -n 1p) ;;
+          esac
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for try in 1 2 3; do
+            git fetch --depth=1 origin "$GITHUB_REF_NAME"
+            git reset --hard FETCH_HEAD
+            # Already stamped (a rerun after a failed Pages build, or the run before this one included this merge):
+            # a release commit is only ever pushed on top of the tip it was made from, so it covers everything below it.
+            if [ "$(git log -1 --format=%ae)" = "$(git config user.email)" ] && git log -1 --format=%s | grep -q '^chore(release): v'; then
+              echo "Already released: $(git log -1 --format=%s)"
+              exit 0
+            fi
+            version=$(python3 tools/bump_version.py --title "$title")
+            git add CHANGELOG.md sw.js index.html
+            git commit -m "chore(release): v$version"
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo "Released $version"
+              exit 0
+            fi
+            echo "main moved on: stamping its new tip instead"
+          done
+          exit 1
+      # Pages publishes from the main branch, but a push made with GITHUB_TOKEN does not start that build.
+      - name: Publish the stamped version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

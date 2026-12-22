@@ -34,6 +34,7 @@ tools/fetch_align_model.sh           # Japanese hiragana CTC (ONNX, 317 MB) -> w
 .venv/bin/python tools/tag_particles.py # 助詞 ranges -> data/particles/ (coloured in the UI, setting showParticles)
 tools/fetch_diar_model.sh            # CAM++ speaker embedding (28 MB) -> work/models/diar/
 ../sherox/.venv/bin/python tools/diarize.py         # voice per ASR piece on text-less tracks -> data/diar/ (--eval scores it on scripted tracks)
+python3 tools/bump_version.py        # stamps the release version; run by CI on merge to main, not by hand
 python3 tools/build_data.py          # merge -> data/lessons/<book>/ + data/books.json
 ```
 
@@ -70,11 +71,16 @@ index.html       Markup + script load order (settings, player, app)
 js/settings.js   SettingsManager (localStorage: dekiru-nihongo-settings)
 js/player.js     Single shared <audio>, queue, auto-next, speed; pure UI-state helpers (lessonNavLinks, playerBarState, playButtonView) that tests/js loads in node. Keep that logic out of app.js
 js/app.js        Hash router (#/ , #/b/<book>/<lesson>), rendering via h() (textContent only)
-sw.js            Stale-while-revalidate (lesson JSON is network-first with a cache fallback); CORE_ASSETS mirrors index.html. Audio/lesson data are
+sw.js            CORE_ASSETS (mirrors index.html) are cache-first and change only when a new CACHE_VERSION installs, so when developing tick
+                 DevTools → Application → "Update on reload" / "Bypass for network". The rest is stale-while-revalidate (lesson JSON is network-first with a cache fallback). Audio/lesson data are
                  cached on first fetch by the generic fetch handler.
                  Audio lives in `AUDIO_CACHE`, which survives updates: bump it only when
                  existing files under audio/ change. Delete only `dekiru-nihongo-*` caches.
 ```
 
 Variant visibility is CSS-driven (`body.show-alt`, `.show-kansai`, `.hide-speaker`), so toggling
-does not re-render. Bump `CACHE_VERSION` in `sw.js` and add a CHANGELOG entry for every shipped change.
+does not re-render. Note every shipped change under `## [Unreleased]` at the top of `CHANGELOG.md`; do not bump
+`CACHE_VERSION` or pick a version by hand. On merge to `main`, `.github/workflows/release.yml` runs
+`tools/bump_version.py`, which stamps `YYYY-MM-DD.N` (Asia/Tokyo date, `.1` = first merge that day) into
+`CHANGELOG.md`, `sw.js` and the About fallback in `index.html`, commits it and requests a Pages build.
+Settings → Check for updates (`initUpdateButton` in `app.js`) relies on `CACHE_VERSION` changing every release.

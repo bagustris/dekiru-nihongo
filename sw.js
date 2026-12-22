@@ -7,8 +7,8 @@ const AUDIO_CACHE = 'dekiru-nihongo-audio-1';
 const CACHE_PREFIX = 'dekiru-nihongo-';
 
 // Explicit file list, not a glob — must mirror every <script>/<link> in
-// index.html. Bump CACHE_VERSION whenever any of these change, or installed
-// offline clients silently keep serving the stale version.
+// index.html. CACHE_VERSION is stamped on every merge to main by
+// tools/bump_version.py (.github/workflows/release.yml): do not bump it by hand.
 const CORE_ASSETS = [
   '.',
   'index.html',
@@ -22,9 +22,12 @@ const CORE_ASSETS = [
   'data/books.json',
 ];
 
+const CORE_URLS = new Set(CORE_ASSETS.map((path) => new URL(path, self.registration.scope).href));
+
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_VERSION).then((cache) => cache.addAll(CORE_ASSETS))
+    // cache: 'reload' skips the HTTP cache, so a new release never precaches stale copies of its own files.
+    caches.open(CACHE_VERSION).then((cache) => cache.addAll(CORE_ASSETS.map((url) => new Request(url, { cache: 'reload' }))))
   );
   self.skipWaiting();
 });
@@ -60,9 +63,9 @@ self.addEventListener('activate', (event) => {
   self.clients.claim();
 });
 
-// Stale-while-revalidate: serve from cache instantly, then refresh the
-// cache in the background so the app works fully offline while still
-// picking up updates whenever the network is available.
+// Core files are cache-first and replaced only as a complete set, by the install of a new release: Pages serves a
+// merge for a while before its version is stamped, and refreshing files one by one could then pair an old index.html
+// with a new app.js. Everything else is stale-while-revalidate: served from cache instantly, refreshed in the background.
 //
 // Only complete (status 200) responses are cached: cache.put() throws on a
 // 206 Partial Content response, which is what servers return for the Range
@@ -147,7 +150,7 @@ self.addEventListener('fetch', (event) => {
     }
 
     if (cached) {
-      event.waitUntil(refresh(cache, req.url));
+      if (!CORE_URLS.has(url.origin + url.pathname)) event.waitUntil(refresh(cache, req.url));
       return cached;
     }
     const response = await fetch(req);

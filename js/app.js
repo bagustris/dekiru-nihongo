@@ -5,6 +5,9 @@ const el = {
   btnHomeTitle: document.getElementById('btn-home-title'),
   installButton: document.getElementById('btn-install'),
   installHint: document.getElementById('install-hint'),
+  updateRow: document.getElementById('settings-update-row'),
+  updateButton: document.getElementById('btn-update'),
+  updateHint: document.getElementById('settings-update-hint'),
   aboutVersion: document.getElementById('about-version'),
   app: document.getElementById('app'),
   playerBar: document.getElementById('player-bar'),
@@ -162,7 +165,7 @@ async function renderLesson(book, n, seq) {
       const card = h('article', { class: 'item', 'data-i': idx },
         h('div', { class: 'item-head' }, btn, h('span', { class: 'track' }, it.track)),
         it.lines.some((ln) => ln.asr) ? h('p', { class: 'asr-note' }, '自動文字起こし Auto-transcribed (Whisper): may contain errors. Names come from self-introductions where possible; letters (A, B, …) mark voices detected from the audio and can be wrong. Punctuation is added automatically and word highlighting follows the transcript, so both can be off where it is wrong.') : null,
-        it.lines.length ? it.lines.map((ln) => lineEl(ln, words))
+        it.lines.length ? h('div', { class: 'lines' }, it.lines.map((ln) => lineEl(ln, words)))
           : h('p', { class: 'muted' }, it.bookPage ? `スクリプトは本冊 p.${it.bookPage} を見てください。See the book, p.${it.bookPage} (no script text here).` : 'スクリプトなし No script text available (audio only).'));
       btn.addEventListener('click', () => Player.activate(idx));   // only the ▶ button plays, not the whole card
       queue.push({ audio: it.audio, label: `${les.lesson}課 ${sec.id} · ${it.track}`, el: card, words });
@@ -173,7 +176,7 @@ async function renderLesson(book, n, seq) {
   const prev = links.prev ? h('a', { href: `#/b/${book}/${links.prev}` }, '← 前の課') : h('span');
   const next = links.next ? h('a', { href: `#/b/${book}/${links.next}` }, '次の課 →') : h('span');
   el.app.replaceChildren(
-    h('p', {}, h('a', { href: '#/' }, '← ' + meta.title)),
+    h('p', { class: 'back-nav' }, h('a', { href: '#/' }, '← ' + meta.title)),
     h('h2', { class: 'lesson-title' }, `第${les.lesson}課 ${les.title}`),
     h('p', { class: 'notice' }, '丁寧さの違い・関西弁は AI が作成した学習用の例で、正確とは限りません。Register and Kansai-ben variants are AI-generated study aids.'),
     h('div', { class: 'section-grid' }, sections),
@@ -328,6 +331,7 @@ function initSettingsPanel() {
     renderInstallRow();
   });
   renderInstallRow();
+  initUpdateButton();
   applySettings();
 }
 
@@ -344,12 +348,80 @@ window.addEventListener('beforeinstallprompt', (e) => {
 });
 window.addEventListener('appinstalled', () => { deferredInstallPrompt = null; renderInstallRow(); });
 
-// Version comes from CHANGELOG.md (single source of truth).
+// --- "check for updates" (same as kanji-drill) ---
+// The service worker serves the cache first, so a new release normally shows up only on the visit after the one
+// that fetched it. This forces the check: re-fetch sw.js (its CACHE_VERSION changes every release), wait for the
+// new worker to take over, then reload so the page runs the new files.
+function initUpdateButton() {
+  if (!('serviceWorker' in navigator) || !location.protocol.startsWith('http')) {
+    el.updateRow.classList.add('hidden');
+    return;
+  }
+  const say = (text) => { el.updateHint.textContent = text; el.updateHint.classList.remove('hidden'); };
+  const idle = () => { el.updateButton.disabled = false; };
+  let reloading = false;
+  const finish = () => {
+    if (reloading) return;
+    reloading = true;
+    say('更新しました。Updated, reloading…');
+    setTimeout(() => location.reload(), 400);
+  };
+  const fail = () => { say('更新できませんでした。もう一度お試しください。Update failed, try again.'); idle(); };
+
+  // sw.js skips waiting and claims clients, so an update found on page load can take over while this page still
+  // runs the old files: then reloading is the update. (The first install also fires this, but the page is current.)
+  let staleBehindWorker = false;
+  const pageWorker = navigator.serviceWorker.controller;   // the worker whose files this page runs
+  let hadController = !!pageWorker;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (hadController) staleBehindWorker = true;
+    hadController = true;
+  });
+
+  el.updateButton.addEventListener('click', async () => {
+    el.updateButton.disabled = true;
+    say('確認中… Checking…');
+    // One limit for the whole check, download included. After it the user may be doing something else, so a late
+    // worker must not reload the page; the next click does (staleBehindWorker).
+    let expired = false;
+    const giveUp = setTimeout(() => { expired = true; fail(); }, 30000);
+    try {
+      if (staleBehindWorker) { clearTimeout(giveUp); finish(); return; }
+      // No registration: the one at page load failed or is not done yet. Try again; if it fails, say so (catch).
+      const reg = await navigator.serviceWorker.getRegistration() || await navigator.serviceWorker.register('sw.js');
+      if (expired) return;
+      await reg.update();
+      if (expired) return;
+      const worker = reg.installing || reg.waiting;
+      if (!worker) {   // nothing new, unless it activated already (its controllerchange event may still be on the way)
+        clearTimeout(giveUp);
+        if (staleBehindWorker || (pageWorker && reg.active !== pageWorker)) finish();
+        else { say('最新バージョンです。Already up to date.'); idle(); }
+        return;
+      }
+      say('更新中… Updating…');
+      const check = () => {
+        if (expired) return;
+        if (worker.state === 'activated') { clearTimeout(giveUp); finish(); }
+        else if (worker.state === 'redundant') { clearTimeout(giveUp); fail(); }
+      };
+      worker.addEventListener('statechange', check);
+      check();
+    } catch {
+      if (expired) return;
+      clearTimeout(giveUp);
+      say('更新を確認できませんでした。Could not check (offline?).');
+      idle();
+    }
+  });
+}
+
+// Version comes from CHANGELOG.md (single source of truth); index.html holds the offline fallback.
 async function loadAppVersion() {
   try {
     const res = await fetch('CHANGELOG.md');
     if (!res.ok) return;
-    const match = (await res.text()).match(/^##\s*\[(\d+\.\d+\.\d+)\]/m);
+    const match = (await res.text()).match(/^##\s*\[(\d{4}-\d{2}-\d{2}\.\d+|\d+\.\d+\.\d+)\]/m);
     if (match) el.aboutVersion.textContent = `v${match[1]}`;
   } catch { /* offline */ }
 }
