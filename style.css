@@ -21,6 +21,7 @@
   --incorrect: #c0392b;
   --radius: 12px;
   --particle: #c2410c;     /* 助詞 (particle) colour */
+  --seek: #e53935;         /* player seek line: played part and dot */
 }
 
 @media (prefers-color-scheme: dark) {
@@ -418,6 +419,42 @@ html, body {
 .player-bar { position: fixed; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: .5rem; padding: .5rem 1rem; background: var(--card-bg); border-top: 1px solid var(--border); }
 .player-bar.hidden { display: none; }
 .player-label { flex: 1; font-size: .85rem; }
+.player-time { font-size: .75rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* Seek line: a range input laid over the bar's top border (YouTube style). --frac (0-1, set by app.js) is the played
+   share; the fill stops are offset by half the dot so the red ends under the dot's centre, as the dot itself does. */
+.player-seek {
+  --dot: 12px;
+  --fill: calc(var(--dot) / 2 + (100% - var(--dot)) * var(--frac, 0));
+  position: absolute; left: 0; right: 0; top: -8px;
+  width: 100%; height: 16px; margin: 0; padding: 0;
+  background: transparent; cursor: pointer;
+  -webkit-appearance: none; appearance: none;
+  touch-action: none;   /* a horizontal drag moves the dot, it does not scroll the page */
+}
+.player-seek:focus { outline: none; }
+.player-seek::-webkit-slider-runnable-track {
+  height: 4px; border-radius: 2px;
+  background: linear-gradient(to right, var(--seek) var(--fill), var(--border) var(--fill));
+}
+.player-seek::-moz-range-track {
+  height: 4px; border-radius: 2px;
+  background: linear-gradient(to right, var(--seek) var(--fill), var(--border) var(--fill));
+}
+.player-seek::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none;
+  width: var(--dot); height: var(--dot); margin-top: -4px; border: none; border-radius: 50%;
+  background: var(--seek); transition: transform .12s;
+}
+.player-seek::-moz-range-thumb {
+  width: var(--dot); height: var(--dot); border: none; border-radius: 50%;
+  background: var(--seek); transition: transform .12s;
+}
+.player-seek:active::-webkit-slider-thumb, .player-seek:focus-visible::-webkit-slider-thumb { transform: scale(1.35); }
+.player-seek:active::-moz-range-thumb, .player-seek:focus-visible::-moz-range-thumb { transform: scale(1.35); }
+.player-seek:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 3px color-mix(in srgb, var(--seek) 30%, transparent); }
+.player-seek:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 3px color-mix(in srgb, var(--seek) 30%, transparent); }
+.player-seek:disabled { cursor: default; opacity: .5; }
 
 /* Player controls expose disabled end states instead of looking actionable. */
 .player-bar .icon-btn:disabled {

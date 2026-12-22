@@ -20,6 +20,7 @@ Leave the glob unquoted so the shell expands it (older Node versions pass a quot
 | #5 no dead-end prev/next at the first / last lesson | `lessonNavLinks`, `playerBarState` in `js/player.js`; `data/books.json` lists lessons 1..N with a file each | `tests/js/navigation.test.js` |
 | #4 clicking the active track pauses / resumes in place, another track switches | real `Player` driven with a fake `<audio>` (`tests/js/load.js`): position kept, `src` not reassigned | `tests/js/transcript-playback.test.js` |
 | #6 active / paused state exposed via `aria-pressed` and icon | `playButtonView` through pause / resume / switch | `tests/js/transcript-playback.test.js` |
+| seek line: `formatTime`, `seekBarState` (disabled until the duration is known, clamping, percentage), `Player.seek` (no restart, stays paused, clamped, ignored without a track / length), repaint on `durationchange` | real `Player` + fake `<audio>` with a `duration` | `tests/js/seek.test.js` |
 | `js/app.js` keeps using those helpers (it needs a DOM, so it is not run) | source checks, incl. `<button type="button" aria-pressed>` | `tests/js/wiring.test.js` |
 | `data/overrides.json` loading and its effect on the label fingerprint, `label_asr.py` punctuation and `apply_overrides`, `align_words.is_stale` | pure functions, stdlib `unittest` | `tests/py/test_label_overrides.py` |
 | #3 transcription works from a fresh clone | the real script run against a temp tree with `data/` and `audio/` only (no `raw/`, `.venv/`, `work/`, faster-whisper or ffmpeg): `--list`, audio preferred over `raw/`, `raw/` only a fallback, 中級 from `audio/`, bad track ids skipped, clean exit messages; plus the committed repo itself has an `audio/` source for every target | `tests/py/test_transcribe_paths.py` |
@@ -40,6 +41,7 @@ When you change one of these behaviours, change the test with it.
 7. Keyboard: Tab to ▶, Enter and Space both toggle; focus ring visible.
 8. Screen reader (optional): ▶ is announced as "Play track N, toggle button, pressed / not pressed"; the label does not change between play and pause.
 9. Auto-next on (Settings): a track ending starts the next; the last track ending leaves the bar on the last track, not playing.
+10. Seek line (top edge of the bar): while a track plays the red dot moves and `0:12 / 0:48` counts up; drag the dot (mouse and touch): audio and word highlight follow, the dot does not jump back while held, and releasing outside the line ends the drag. Click on the line seeks. Paused track: dragging or clicking seeks and stays paused. Focus the line: arrows / Home / End seek, focus ring visible. ⏮ / ⏭ or a new track: back to 0:00 and the line is disabled until the new length is known. Touch: dragging does not scroll the page. Light and dark scheme; Chrome and Firefox (separate thumb styles).
 
 Worth automating later (needs a browser runner such as Playwright, which would add a dependency): items 1-5 and 7 as an end-to-end test against `http.server` with a short silent mp3, asserting `aria-pressed`, `audio.paused` and `audio.currentTime`; items 6, 8 and 9 are cheaper to keep manual.
 

@@ -12,6 +12,8 @@ const el = {
   playerLabel: document.getElementById('player-label'),
   playerPrev: document.getElementById('player-prev'),
   playerNext: document.getElementById('player-next'),
+  playerSeek: document.getElementById('player-seek'),
+  playerTime: document.getElementById('player-time'),
 };
 
 function openSettings() {
@@ -233,6 +235,47 @@ Player.onChange((s) => {   // new track (or none): drop the old highlight; pausi
   lastItem = s.item;
   highlightAt(-1);
 });
+
+// --- seek line (red dot on the bar's top edge) ---
+// While a finger / mouse holds the dot, playback ticks must not move it back under the pointer.
+let scrubbing = false;
+// This runs every animation frame: write only what changed (the text changes once a second, and a focused slider
+// in the aria-live bar would otherwise be re-announced). value / --frac are not cached: a drag moves the input
+// itself, so a cached copy could be stale.
+const seekShown = {};
+function renderSeek(s) {
+  if (seekShown.enabled !== s.enabled) el.playerSeek.disabled = !(seekShown.enabled = s.enabled);
+  if (seekShown.max !== s.max) el.playerSeek.max = seekShown.max = s.max;
+  el.playerSeek.value = s.value;
+  el.playerSeek.style.setProperty('--frac', s.pct / 100);
+  if (seekShown.text !== s.text) {
+    seekShown.text = s.text;
+    el.playerSeek.setAttribute('aria-valuetext', s.text);
+    el.playerTime.textContent = s.text;
+  }
+}
+function paintSeek(time) {
+  if (!scrubbing) renderSeek(seekBarState({ time, duration: Player.duration() }));
+}
+Player.onTick(paintSeek);
+let seekItem = null;
+Player.onChange((s) => {   // new track: back to 0:00, disabled until its length is known
+  if (s.item !== seekItem) { seekItem = s.item; scrubbing = false; }   // the drag's pointerup may never arrive now
+  paintSeek(Player.currentTime());
+});
+el.playerSeek.addEventListener('input', () => {   // live scrubbing; keyboard arrows / Home / End arrive here too
+  const t = Number(el.playerSeek.value);
+  Player.seek(t);
+  renderSeek(seekBarState({ time: t, duration: Player.duration() }));
+});
+function endScrub() { scrubbing = false; paintSeek(Player.currentTime()); }
+el.playerSeek.addEventListener('pointerdown', () => {
+  scrubbing = true;
+  // a mouse drag can end outside the input, so listen on the window (once) as well
+  window.addEventListener('pointerup', endScrub, { once: true });
+  window.addEventListener('pointercancel', endScrub, { once: true });
+});
+for (const ev of ['change', 'blur']) el.playerSeek.addEventListener(ev, endScrub);
 el.playerToggle.addEventListener('click', () => Player.toggle());
 el.playerPrev.addEventListener('click', () => Player.prev());
 el.playerNext.addEventListener('click', () => Player.next());

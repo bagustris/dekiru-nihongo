@@ -9,6 +9,11 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [0.2.11]
+
+### Added
+- Seek line on the player bar: a thin line along the bar's top edge with a red dot that follows playback and can be dragged (or clicked, or moved with the arrow keys / Home / End) to jump inside the track, like YouTube. The audio and the word highlight follow while you drag, a paused track stays paused, and the line is disabled until the track's length is known. The elapsed / total time (`0:12 / 0:48`) is shown next to the track name.
+
 ## [0.2.10]
 
 ### Added

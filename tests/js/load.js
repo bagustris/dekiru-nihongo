@@ -14,12 +14,13 @@ class FakeAudio {
     this.preload = '';
     this.playbackRate = 1;
     this.currentTime = 0;
+    this.duration = NaN;   // unknown until the metadata loads, and again after a new src
     this.srcSets = 0;
     this._src = '';
     this._h = {};
   }
   get src() { return this._src; }
-  set src(v) { this._src = v; this.srcSets++; this.currentTime = 0; this.paused = true; this.ended = false; }
+  set src(v) { this._src = v; this.srcSets++; this.currentTime = 0; this.duration = NaN; this.paused = true; this.ended = false; }
   addEventListener(type, fn) { (this._h[type] ||= []).push(fn); }
   fire(type) { (this._h[type] || []).forEach((fn) => fn()); }
   play() { this.paused = false; this.fire('play'); return Promise.resolve(); }
@@ -37,7 +38,7 @@ function loadPlayer() {
   vm.createContext(sandbox);
   const src = fs.readFileSync(path.join(ROOT, 'js', 'player.js'), 'utf8');
   const api = vm.runInContext(
-    `${src}\n({ Player, lessonNavLinks, playerBarState, playButtonView })`, sandbox, { filename: 'js/player.js' });
+    `${src}\n({ Player, lessonNavLinks, playerBarState, playButtonView, formatTime, seekBarState })`, sandbox, { filename: 'js/player.js' });
   const states = [];
   api.Player.onChange((s) => states.push(s));
   return { ...api, audio, states };
