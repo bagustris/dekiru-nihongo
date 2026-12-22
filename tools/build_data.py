@@ -4,7 +4,9 @@
 data/<book>/lesson_NN.json          parsed script (tools/parse_script.py)
 data/variants/<book>/lesson_NN.json {track: [{alt,kansai}, ...]} (one entry per line)
 data/asr/<book>/<track>.json        whisper segments (tools/transcribe.py)
-data/align/<book>/<track>.json      word timings (tools/align_words.py) -> `w` on each line
+data/align/<book>/<track>.json      word timings (tools/align_words.py) -> `w` on each line (auto-transcribed tracks: only while
+                                    the line texts still match the hash it records)
+data/overrides.json                 hand corrections to auto-transcribed speakers / lines (applied by tools/label_asr.py)
 data/particles/<book>/lesson_NN.json particle ranges (tools/tag_particles.py) -> `p` on each line
   -> data/lessons/<book>/lesson_NN.json   (what the app fetches)
   -> data/books.json
@@ -13,7 +15,7 @@ import json
 import re
 from pathlib import Path
 
-from asr_fingerprint import diar_stale, fingerprint, read_diar
+from asr_fingerprint import audio_sha, diar_stale, fingerprint, load_overrides, read_diar, texts_sha
 
 ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / "data"
@@ -33,7 +35,7 @@ def register(text: str) -> str:
     return "polite" if re.search(r"(です|ます|ません|ました|でした|でしょう|ください|ございます|ましょう|まして|まして|ますか|ませんか)", text) else "casual"
 
 
-def build_book(book):
+def build_book(book, overrides):
     out = D / "lessons" / book
     out.mkdir(parents=True, exist_ok=True)
     meta = []
@@ -59,12 +61,13 @@ def build_book(book):
                         diar = None
                     if diar and asr and diar_stale(diar, asr["segments"], D.parent / "audio" / book / f"{it['track']}.mp3"):
                         diar = None   # voices made from an older transcript / audio: the labels built on them are stale too
-                    if lab and (not asr or lab.get("sha1") != fingerprint(asr["segments"], les, diar)):
+                    if lab and (not asr or lab.get("sha1") != fingerprint(asr["segments"], les, diar, overrides.get(f"{book}/{it['track']}"))):
                         print(f"warning: data/labeled/{book}/{it['track']}.json is stale (data/asr, data/diar or the lesson script changed); rerun tools/label_asr.py")
                         lab = None
                     if lab:
                         it["lines"] = [{"speaker": s["speaker"], "text": s["text"], "register": register(s["text"]), "asr": True,
-                                        **({"guess": True} if s.get("src") in ("guess", "voice") else {})}
+                                        **({"guess": True} if s.get("src") in ("guess", "voice") else {}),
+                                        **({"p": s["p"]} if s.get("p") else {})}
                                        for s in lab["lines"] if s["text"].strip()]
                     elif asr:
                         it["lines"] = [{"speaker": "", "text": s["text"], "register": register(s["text"]), "asr": True}
@@ -75,7 +78,15 @@ def build_book(book):
                         if ps:
                             ln["p"] = ps  # [[charStart, charEnd], ...]
                 al = load(D / "align" / book / f"{it['track']}.json")
-                if al and not it.get("textless") and len(al["lines"]) == len(it["lines"]):
+                if al and it.get("textless") and al.get("text") != texts_sha([ln["text"] for ln in it["lines"]]) and lab:
+                    print(f"warning: data/align/{book}/{it['track']}.json was made for other line texts (relabelled or corrected); rerun tools/align_words.py")
+                mp3 = ROOT / "audio" / book / f"{it['track']}.mp3"
+                if al and it.get("textless") and lab and mp3.exists() and al.get("audio") != audio_sha(mp3):
+                    print(f"warning: data/align/{book}/{it['track']}.json was timed against other audio; rerun tools/align_words.py")
+                    al = None
+                # scripted tracks: the script is the reference; auto-transcribed ones: only if the timed text is the text shown
+                if al and (not it.get("textless") or al.get("text") == texts_sha([ln["text"] for ln in it["lines"]])) \
+                        and len(al["lines"]) == len(it["lines"]):
                     for ln, ws in zip(it["lines"], al["lines"]):
                         # [charStart, charEnd, startSec, endSec]; null times = unaligned word
                         ln["w"] = [[c0, c1, None if a is None else round(a, 2), None if b is None else round(b, 2)]
@@ -93,11 +104,15 @@ def build_book(book):
 
 
 def main():
+    try:
+        overrides = load_overrides(D / "overrides.json")
+    except ValueError as e:
+        raise SystemExit(f"error: {e}")
     books = []
     for book, info in BOOKS.items():
         if not (D / book).exists():
             continue
-        books.append({"id": book, **info, "lessons": build_book(book)})
+        books.append({"id": book, **info, "lessons": build_book(book, overrides)})
     (D / "books.json").write_text(json.dumps(books, ensure_ascii=False, indent=1) + "\n")
     for b in books:
         print(b["id"], len(b["lessons"]), "lessons", sum(l["variants"] for l in b["lessons"]), "variant lines")

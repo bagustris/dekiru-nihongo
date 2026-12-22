@@ -9,6 +9,15 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [0.2.10]
+
+### Added
+- Auto-transcribed listening tracks now get what scripted ones have: a 。 at the end of each line (and after a polite sentence end such as です / ました / ません inside a line; Whisper's ? and ! become ？ and ！), coloured particles, and word-by-word highlighting while the audio plays. `tools/label_asr.py` adds the punctuation and the particle ranges; `tools/align_words.py` now also aligns the lines of `data/labeled/` (all 572 lines of the 30 tracks aligned; 4 of 2504 words fall more than a second outside their Whisper segment, and a mis-heard word can still be timed a little off). The in-app note says so.
+- `data/overrides.json`: hand corrections to an auto-transcribed track's speaker names and line text (for example `"7024083/001": {"speakers": {"A": "パク"}}`), applied by `label_asr.py` on every run so they survive regenerating `data/labeled/`; a corrected name is no longer faded.
+
+### Fixed
+- Word timings of an auto-transcribed track are no longer kept when its mp3 is replaced (`data/align/` now records the audio's sha1; `align_words.py` redoes the track and `build_data.py` ignores the stale file with a warning). `align_words.py` writes each file beside it and renames it, so an interrupted run cannot leave half a JSON file that stops the build.
+
 ## [0.2.9]
 
 ### Changed
