@@ -438,6 +438,12 @@ html, body {
 .player-label { flex: 1; font-size: .85rem; }
 .player-time { font-size: .75rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 
+/* Shown above the bar after the reader scrolls by hand; returns to the line being spoken. */
+.follow-btn { position: absolute; right: .75rem; bottom: calc(100% + 14px); min-height: 44px; padding: 0 1rem; border: 0; border-radius: 22px; background: var(--accent); color: #fff; font: inherit; font-size: .85rem; box-shadow: 0 2px 8px rgb(0 0 0 / .3); cursor: pointer; }
+.follow-btn.hidden { display: none; }
+/* Room to scroll the last line of a lesson above the bar. */
+body:has(.player-bar:not(.hidden)) .app-main { padding-bottom: 6rem; }
+
 /* Seek line: a range input laid over the bar's top border (YouTube style). --frac (0-1, set by app.js) is the played
    share; the fill stops are offset by half the dot so the red ends under the dot's centre, as the dot itself does. */
 .player-seek {
