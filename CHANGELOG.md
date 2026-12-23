@@ -16,7 +16,7 @@ source of truth for the app version.
 ## [Unreleased]
 
 ### Fixed
-- Settings: **Check for updates** was cut off at the bottom of small phone screens. The empty Install section is now hidden when the app cannot be installed, and rows are closer together on short screens (#31).
+- Settings: **Check for updates** was cut off at the bottom of small phone screens. The empty Install section is now hidden when the app cannot be installed, and short screens get closer rows and no headings above the Install and update buttons (#31).
 
 ## [2026-12-23.1]
 
