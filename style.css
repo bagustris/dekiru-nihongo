@@ -191,6 +191,8 @@ html, body {
 }
 
 .settings-row:last-child { border-bottom: none; }
+/* Short phone screens: tighter rows, so Check for updates shows without scrolling the dialog. */
+@media (max-height: 700px) { .settings-row { padding: .5rem 0; } }
 .settings-row.hidden { display: none; }
 
 .settings-row-column {
