@@ -69,7 +69,7 @@ The PDF prints track 202 twice in 7024083 L15; `ERRATA` in `parse_script.py` fix
 ```
 index.html       Markup + script load order (settings, player, app)
 js/settings.js   SettingsManager (localStorage: dekiru-nihongo-settings)
-js/player.js     Single shared <audio>, queue, auto-next, speed; pure UI-state helpers (lessonNavLinks, playerBarState, playButtonView) that tests/js loads in node. Keep that logic out of app.js
+js/player.js     Single shared <audio>, queue, auto-next, speed; pure UI-state helpers (lessonNavLinks, playerBarState, playButtonView, followDelta) and createWakeLock that tests/js loads in node. Keep that logic out of app.js
 js/app.js        Hash router (#/ , #/b/<book>/<lesson>), rendering via h() (textContent only)
 sw.js            CORE_ASSETS (mirrors index.html) are cache-first and change only when a new CACHE_VERSION installs, so when developing tick
                  DevTools → Application → "Update on reload" / "Bypass for network". The rest is stale-while-revalidate (lesson JSON is network-first with a cache fallback). Audio/lesson data are
