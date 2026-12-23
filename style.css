@@ -191,6 +191,12 @@ html, body {
 }
 
 .settings-row:last-child { border-bottom: none; }
+/* Short phone screens: tighter rows and no headings over the Install / update buttons (their own text says what they
+   do), so Check for updates shows without scrolling the dialog, also when Install is offered. */
+@media (max-height: 760px) {
+  .settings-row { padding: .5rem 0; }
+  #settings-install-row .settings-row-label, #settings-update-row .settings-row-label { display: none; }
+}
 .settings-row.hidden { display: none; }
 
 .settings-row-column {

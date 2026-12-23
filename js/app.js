@@ -3,6 +3,7 @@ const el = {
   btnSettingsClose: document.getElementById('btn-settings-close'),
   settingsOverlay: document.getElementById('settings-overlay'),
   btnHomeTitle: document.getElementById('btn-home-title'),
+  installRow: document.getElementById('settings-install-row'),
   installButton: document.getElementById('btn-install'),
   installHint: document.getElementById('install-hint'),
   updateRow: document.getElementById('settings-update-row'),
@@ -416,7 +417,9 @@ function initSettingsPanel() {
 let deferredInstallPrompt = null;
 function renderInstallRow() {
   const installed = window.matchMedia('(display-mode: standalone)').matches;
-  el.installButton.classList.toggle('hidden', installed || !deferredInstallPrompt);
+  const offer = !installed && !!deferredInstallPrompt;
+  el.installButton.classList.toggle('hidden', !offer);
+  el.installRow.classList.toggle('hidden', !offer);   // no heading over an empty row
 }
 window.addEventListener('beforeinstallprompt', (e) => {
   e.preventDefault();
