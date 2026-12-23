@@ -13,7 +13,7 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
-## [Unreleased]
+## [2026-12-23.1]
 
 ### Added
 - The transcript scrolls to keep the line being spoken on screen, above the player bar. Scrolling by hand pauses this; tap **追従 Follow**, press play or use the seek line to resume (#30).
