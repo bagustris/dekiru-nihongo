@@ -13,7 +13,7 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
-## [Unreleased]
+## [2026-12-23.2]
 
 ### Fixed
 - Settings: **Check for updates** was cut off at the bottom of small phone screens. The empty Install section is now hidden when the app cannot be installed, and short screens get closer rows and no headings above the Install and update buttons (#31).
