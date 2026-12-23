@@ -18,6 +18,16 @@ source of truth for the app version.
 ### Fixed
 - Settings: **Check for updates** was cut off at the bottom of small phone screens. The empty Install section is now hidden when the app cannot be installed, and rows are closer together on short screens (#31).
 
+## [2026-12-23.1]
+
+### Added
+- The transcript scrolls to keep the line being spoken on screen, above the player bar. Scrolling by hand pauses this; tap **追従 Follow**, press play or use the seek line to resume (#30).
+- The screen stays awake while audio is playing, in browsers that support the Screen Wake Lock API (#29).
+
+### Fixed
+- ▶ on a track that failed to load tries to load it again.
+- The end of a lesson can be scrolled clear of the player bar.
+
 ## [2026-12-22.1]
 
 ### Added

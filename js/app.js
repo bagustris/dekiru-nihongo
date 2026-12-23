@@ -16,6 +16,7 @@ const el = {
   playerLabel: document.getElementById('player-label'),
   playerPrev: document.getElementById('player-prev'),
   playerNext: document.getElementById('player-next'),
+  follow: document.getElementById('btn-follow'),
   playerSeek: document.getElementById('player-seek'),
   playerTime: document.getElementById('player-time'),
 };
@@ -134,11 +135,14 @@ function jpEl(ln, words) {
 
 function lineEl(ln, words) {
   const polite = ln.register === 'polite';
-  return h('div', { class: 'line' },
+  const first = words.length;
+  const row = h('div', { class: 'line' },
     ln.speaker && h('span', { class: ln.guess ? 'speaker guess' : 'speaker' }, ln.speaker),
     jpEl(ln, words),
     ln.alt && variantBlock('alt', polite ? '普通体 casual' : '丁寧体 teineigo', ln.alt),
     ln.kansai && variantBlock('kansai', '関西弁 Kansai', ln.kansai));
+  for (const w of words.slice(first)) w.line = row;
+  return row;
 }
 
 async function renderLesson(book, n, seq) {
@@ -168,7 +172,7 @@ async function renderLesson(book, n, seq) {
         it.lines.some((ln) => ln.asr) ? h('p', { class: 'asr-note' }, '自動文字起こし Auto-transcribed (Whisper): may contain errors. Names come from self-introductions where possible; letters (A, B, …) mark voices detected from the audio and can be wrong. Punctuation is added automatically and word highlighting follows the transcript, so both can be off where it is wrong.') : null,
         it.lines.length ? h('div', { class: 'lines' }, it.lines.map((ln) => lineEl(ln, words)))
           : h('p', { class: 'muted' }, it.bookPage ? `スクリプトは本冊 p.${it.bookPage} を見てください。See the book, p.${it.bookPage} (no script text here).` : 'スクリプトなし No script text available (audio only).'));
-      btn.addEventListener('click', () => Player.activate(idx));   // only the ▶ button plays, not the whole card
+      btn.addEventListener('click', () => { Player.activate(idx); followIfPlaying(); });   // only the ▶ button plays, not the whole card
       queue.push({ audio: it.audio, label: `${les.lesson}課 ${sec.id} · ${it.track}`, el: card, words });
       return card;
     })));
@@ -210,7 +214,6 @@ Player.onChange((s) => {
   if (!bar.visible) return;
   const view = playButtonView(true, s.playing);
   paintPlayButton(s.item.el, view);
-  s.item.el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   el.playerLabel.textContent = s.item.label;
   el.playerToggle.textContent = view.icon;
 });
@@ -239,6 +242,78 @@ Player.onChange((s) => {   // new track (or none): drop the old highlight; pausi
   lastItem = s.item;
   highlightAt(-1);
 });
+
+// --- auto-follow: keep the line being spoken on screen ---
+// Scrolling by hand pauses it until the reader asks for audio again (▶, ⏮, ⏭, the seek line) or taps 追従. An
+// automatic move to the next track does not: that would pull the page away from what they are reading.
+let following = true;
+let followed = null;   // what was last brought into view: scroll only when this changes
+
+// The line holding the last word started (it stays through pauses). A line taller than the view follows word by word.
+function followTarget(item, t, height) {
+  let word = null;
+  for (const w of item.words || []) if (w.s <= t) word = w;
+  if (!word) return item.el.querySelector('.line') || item.el;
+  return word.line.getBoundingClientRect().height > height ? word.el : word.line;
+}
+function follow(t, force) {
+  const { item } = Player.state();
+  if (!following || !item) return;
+  const viewTop = 8;
+  const viewBottom = el.playerBar.getBoundingClientRect().top - 12;   // clear of the bar and its seek dot
+  const target = followTarget(item, t, viewBottom - viewTop);
+  if (!force && target === followed) return;
+  followed = target;
+  const { top, bottom } = target.getBoundingClientRect();
+  const dy = followDelta({ top, bottom, viewTop, viewBottom });
+  if (dy) window.scrollBy({ top: dy, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+function paintFollow() { el.follow.classList.toggle('hidden', following || !Player.state().item); }
+function resumeFollow() {
+  following = true;
+  paintFollow();
+  follow(Player.currentTime(), true);
+}
+function followIfPlaying() { if (Player.state().playing) resumeFollow(); }
+function pauseFollow(e) {
+  // the player bar and the settings dialog do not move the transcript
+  if (e.target.closest && e.target.closest('#player-bar, #settings-overlay')) return;
+  if (!following || !Player.state().item) return;
+  following = false;
+  paintFollow();
+}
+Player.onTick((t) => follow(t));
+let followItem = null;
+Player.onChange((s) => {
+  if (!s.item) following = true;
+  if (s.item !== followItem) {
+    followItem = s.item;
+    followed = null;
+    follow(Player.currentTime());
+  }
+  paintFollow();
+});
+el.follow.addEventListener('click', resumeFollow);
+
+let touchY = null;
+window.addEventListener('touchstart', (e) => { touchY = e.touches[0].clientY; }, { passive: true });
+window.addEventListener('touchmove', (e) => {   // past a tap's jitter
+  if (touchY !== null && Math.abs(e.touches[0].clientY - touchY) > 10) pauseFollow(e);
+}, { passive: true });
+window.addEventListener('wheel', (e) => { if (!e.ctrlKey) pauseFollow(e); }, { passive: true });
+window.addEventListener('keydown', (e) => {
+  const tag = e.target.tagName;
+  if (!['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(e.key)) return;
+  if (tag === 'INPUT' || (tag === 'BUTTON' && e.key === ' ')) return;
+  pauseFollow(e);
+});
+window.addEventListener('pointerdown', (e) => {   // dragging the page's scrollbar
+  if (e.target === document.documentElement && e.clientX >= e.target.clientWidth) pauseFollow(e);
+});
+
+// --- keep the screen awake while audio plays ---
+const wakeLock = createWakeLock(navigator, document);
+Player.onChange((s) => wakeLock.set(s.playing));
 
 // --- seek line (red dot on the bar's top edge) ---
 // While a finger / mouse holds the dot, playback ticks must not move it back under the pointer.
@@ -271,6 +346,8 @@ el.playerSeek.addEventListener('input', () => {   // live scrubbing; keyboard ar
   const t = Number(el.playerSeek.value);
   Player.seek(t);
   renderSeek(seekBarState({ time: t, duration: Player.duration() }));
+  highlightAt(t);
+  resumeFollow();
 });
 function endScrub() { scrubbing = false; paintSeek(Player.currentTime()); }
 el.playerSeek.addEventListener('pointerdown', () => {
@@ -280,9 +357,9 @@ el.playerSeek.addEventListener('pointerdown', () => {
   window.addEventListener('pointercancel', endScrub, { once: true });
 });
 for (const ev of ['change', 'blur']) el.playerSeek.addEventListener(ev, endScrub);
-el.playerToggle.addEventListener('click', () => Player.toggle());
-el.playerPrev.addEventListener('click', () => Player.prev());
-el.playerNext.addEventListener('click', () => Player.next());
+el.playerToggle.addEventListener('click', () => { Player.toggle(); followIfPlaying(); });
+el.playerPrev.addEventListener('click', () => { Player.prev(); followIfPlaying(); });
+el.playerNext.addEventListener('click', () => { Player.next(); followIfPlaying(); });
 
 // --- settings ---
 function applySettings() {

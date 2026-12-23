@@ -38,7 +38,7 @@ function loadPlayer() {
   vm.createContext(sandbox);
   const src = fs.readFileSync(path.join(ROOT, 'js', 'player.js'), 'utf8');
   const api = vm.runInContext(
-    `${src}\n({ Player, lessonNavLinks, playerBarState, playButtonView, formatTime, seekBarState })`, sandbox, { filename: 'js/player.js' });
+    `${src}\n({ Player, lessonNavLinks, playerBarState, playButtonView, formatTime, seekBarState, followDelta, createWakeLock })`, sandbox, { filename: 'js/player.js' });
   const states = [];
   api.Player.onChange((s) => states.push(s));
   return { ...api, audio, states };
@@ -65,7 +65,7 @@ class FakeElement extends EventTarget {
   replaceChildren() {}
   querySelector() { return null; }
   querySelectorAll() { return []; }
-  scrollIntoView() {}
+  getBoundingClientRect() { return { top: 0, bottom: 0, height: 0 }; }
   focus() {}
 }
 
@@ -86,6 +86,7 @@ function loadApp({ serviceWorker } = {}) {
   const window = new EventTarget();
   window.matchMedia = () => ({ matches: false });
   window.scrollTo = () => {};
+  window.scrollBy = () => {};
   const document = Object.assign(new FakeElement(), {
     body: new FakeElement(),
     getElementById: byId,

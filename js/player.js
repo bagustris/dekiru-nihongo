@@ -42,6 +42,47 @@ function seekBarState({ time, duration }) {
   };
 }
 
+// Auto-follow (#30): how far to scroll (px) so the line [top, bottom] shows inside [viewTop, viewBottom]; 0 when it
+// is already fully visible. Otherwise it lands a quarter of the way down, so the next lines can be read without
+// another scroll; a tall line is raised just enough to fit, and one taller than the view starts at its top.
+function followDelta({ top, bottom, viewTop, viewBottom }) {
+  if (top >= viewTop && bottom <= viewBottom) return 0;
+  const room = viewBottom - viewTop;
+  return top - viewTop - Math.max(0, Math.min(room / 4, room - (bottom - top)));
+}
+
+// Screen Wake Lock (#29): held only while set(true) (audio playing) and the page is visible. The browser drops the
+// lock whenever the page is hidden, so it is requested again on return. A missing API or a refusal is ignored.
+function createWakeLock(nav, doc) {
+  let playing = false;
+  let lock = null;
+  let pending = false;
+  let again = false;   // something changed while a request was in flight
+  const wanted = () => playing && doc.visibilityState === 'visible';
+
+  async function sync() {
+    if (pending) { again = true; return; }
+    if (!wanted()) {
+      const held = lock;
+      lock = null;
+      if (held) held.release().catch(() => {});
+      return;
+    }
+    if (lock || !nav.wakeLock) return;
+    pending = true;
+    try {
+      const got = await nav.wakeLock.request('screen');
+      lock = got;
+      got.addEventListener('release', () => { if (lock === got) lock = null; });
+    } catch { /* denied (e.g. battery saver): playback goes on without it */ }
+    pending = false;
+    if (again || (lock && !wanted())) { again = false; sync(); }
+  }
+
+  doc.addEventListener('visibilitychange', sync);
+  return { set(v) { playing = !!v; sync(); } };
+}
+
 // Single shared <audio>; plays one track at a time, remembers a queue so the
 // player bar's prev/next and "auto-play next" work within the open lesson.
 const Player = (() => {
@@ -66,7 +107,7 @@ const Player = (() => {
 
   function emit() { listeners.forEach((fn) => fn(state())); }
   function state() {
-    return { index, queueLength: queue.length, item: queue[index] || null, playing: !audio.paused && !audio.ended };
+    return { index, queueLength: queue.length, item: queue[index] || null, playing: !audio.paused && !audio.ended && !audio.error };
   }
 
   function setQueue(items) { stop(); queue = items; index = -1; }
@@ -82,6 +123,7 @@ const Player = (() => {
 
   function toggle() {
     if (index < 0) return playIndex(0);
+    if (audio.error) return playIndex(index);   // a failed load: ▶ tries again
     if (audio.paused) audio.play().catch(() => {}); else audio.pause();
   }
 
