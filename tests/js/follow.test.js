@@ -32,7 +32,7 @@ function app() {
   const lines = [line(100), line(900)];
   const card = Object.assign(new FakeElement(), { querySelector: (q) => (q === '.line' ? lines[0] : null) });
   const words = lines.map((l, i) => ({ el: new FakeElement(), s: i * 5, e: i * 5 + 4, line: l }));
-  a.Player.setQueue([{ audio: 't0.mp3', label: 't0', el: card, words }]);
+  a.Player.setQueue([{ audio: 't0.mp3', label: 't0', el: card, words, place: {} }]);
   a.Player.activate(0);
   a.audio.duration = 20;
   const at = (t) => { a.audio.currentTime = t; a.audio.fire('seeked'); };

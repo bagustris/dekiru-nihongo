@@ -2,6 +2,7 @@ const CACHE_VERSION = 'dekiru-nihongo-v2026-12-23.2';
 // Audio has its own cache so app updates don't throw away downloads. A cached
 // track played with Range requests is never re-fetched, so bump this whenever
 // existing files under audio/ change.
+// js/offline.js saves lessons into it by the same name: change both.
 const AUDIO_CACHE = 'dekiru-nihongo-audio-1';
 // Other apps share this origin's CacheStorage: only ever delete our own caches.
 const CACHE_PREFIX = 'dekiru-nihongo-';
@@ -11,24 +12,72 @@ const CACHE_PREFIX = 'dekiru-nihongo-';
 // tools/bump_version.py (.github/workflows/release.yml): do not bump it by hand.
 const CORE_ASSETS = [
   '.',
-  'index.html',
   'style.css',
   'manifest.json',
   'icon.svg',
   'CHANGELOG.md',
   'js/settings.js',
   'js/player.js',
+  'js/place.js',
+  'js/offline.js',
   'js/app.js',
   'data/books.json',
+  'index.html',   // stored last: a cache that has it is complete
 ];
 
 const CORE_URLS = new Set(CORE_ASSETS.map((path) => new URL(path, self.registration.scope).href));
 
+// cache.put() that fails unless the whole file was kept: with the storage full, Firefox cuts off its end (a small file
+// to nothing) and reports no error. Deleting such a file can fail as well, but not for long. js/offline.js has a copy.
+async function store(cache, url, response) {
+  const file = new Uint8Array(await response.clone().arrayBuffer());
+  const whole = () => cache.match(url).then((kept) => kept.arrayBuffer())
+    .then((buf) => { const kept = new Uint8Array(buf); return kept.length === file.length && file.every((b, i) => b === kept[i]); }).catch(() => false);
+  if (await whole()) return;   // the same file is there already: writing it again could only lose it
+  await cache.put(url, response);
+  if (await whole()) return;
+  for (let i = 0; i < 20 && !(await cache.delete(url).then(() => true, () => false)); i++) await new Promise((r) => setTimeout(r, 100));
+  throw new Error(`${url} was not stored: storage full?`);
+}
+
+async function holds(cache, path, file) {
+  const kept = await cache.match(path);
+  if (!kept) return false;
+  const [a, b] = (await Promise.all([kept.arrayBuffer(), file.clone().arrayBuffer()])).map((buf) => new Uint8Array(buf));
+  return a.length === b.length && a.every((byte, i) => byte === b[i]);
+}
+
+// While developing, the files change without a new version.
+const LOCAL = ['localhost', '127.0.0.1'].includes(self.location.hostname);
+
+// All core files or none: when one cannot be fetched or stored the install fails, and the release in use goes on.
+async function install() {
+  // cache: 'reload' skips the HTTP cache, so a new release never precaches stale copies of its own files.
+  const files = await Promise.all(CORE_ASSETS.map(async (path) => {
+    const file = await fetch(path, { cache: 'reload' });
+    // Read it now: in Chrome an unread file keeps its connection, and the files still waiting for one never start.
+    await file.clone().arrayBuffer();
+    return file;
+  }));
+  if (files.some((file) => file.status !== 200)) throw new Error('a core file is missing');
+  const cache = await caches.open(CACHE_VERSION);
+  // This version is complete already: either this very release, installed when the browser was closed before it took
+  // over, or the release in use, because sw.js keeps its version until a merge is stamped. Never write into that one, a
+  // failure would delete it: wait for the stamp, the browser checks again.
+  if (!LOCAL && self.registration.active && await cache.match('index.html')) {
+    for (const [i, path] of CORE_ASSETS.entries()) if (!(await holds(cache, path, files[i]))) throw new Error('this version is in use');
+    return;
+  }
+  try {
+    for (const [i, path] of CORE_ASSETS.entries()) await store(cache, path, files[i]);
+  } catch (e) {
+    await caches.delete(CACHE_VERSION);
+    throw e;
+  }
+}
+
 self.addEventListener('install', (event) => {
-  event.waitUntil(
-    // cache: 'reload' skips the HTTP cache, so a new release never precaches stale copies of its own files.
-    caches.open(CACHE_VERSION).then((cache) => cache.addAll(CORE_ASSETS.map((url) => new Request(url, { cache: 'reload' }))))
-  );
+  event.waitUntil(install());
   self.skipWaiting();
 });
 
@@ -46,7 +95,7 @@ async function migrate(name) {
     const cache = await caches.open(target);
     if (await cache.match(req.url)) continue;
     const response = await old.match(req);
-    if (response) await cache.put(req.url, response);
+    if (response) await store(cache, req.url, response);
   }
 }
 
@@ -115,7 +164,7 @@ async function refresh(cache, url, opts = {}, timeoutMs = 0) {
   } finally {
     clearTimeout(timer);
   }
-  if (response.status === 200) await cache.put(url, response.clone()).catch(() => {});
+  if (response.status === 200) await store(cache, url, response.clone()).catch(() => {});
   return response;
 }
 
@@ -133,9 +182,9 @@ self.addEventListener('fetch', (event) => {
 
     if (range) {
       if (cached) return sliceRange(cached, range);
-      // Not cached yet: pass the Range request through and fill the cache
-      // with the full file in the background.
-      event.waitUntil(refresh(cache, req.url));
+      // Not cached yet: pass the Range request through and fill the cache with the full file in the
+      // background. 'reload', or the browser's HTTP cache may answer with the part (206) it holds.
+      event.waitUntil(refresh(cache, req.url, { cache: 'reload' }));
       return fetch(req);
     }
 
@@ -154,7 +203,8 @@ self.addEventListener('fetch', (event) => {
       return cached;
     }
     const response = await fetch(req);
-    if (response.status === 200) event.waitUntil(cache.put(req.url, response.clone()).catch(() => {}));
+    // 'reload' is js/offline.js, which stores the file itself.
+    if (response.status === 200 && req.cache !== 'reload') event.waitUntil(store(cache, req.url, response.clone()).catch(() => {}));
     return response;
   })());
 });

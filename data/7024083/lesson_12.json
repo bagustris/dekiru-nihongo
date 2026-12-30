@@ -573,11 +573,11 @@
      "lines": [
       {
        "speaker": "医者",
-       "text": "ナポタンさんですね。どうしましたか。",
+       "text": "ナタポンさんですね。どうしましたか。",
        "register": "polite"
       },
       {
-       "speaker": "ナポタン",
+       "speaker": "ナタポン",
        "text": "おなかが痛いんです。",
        "register": "polite"
       },
@@ -587,7 +587,7 @@
        "register": "polite"
       },
       {
-       "speaker": "ナポタン",
+       "speaker": "ナタポン",
        "text": "昨日の昼、おすしを食べました。でも、そのときは痛くなかったです。うちへ帰ってから、痛くなりました。",
        "register": "polite"
       },
@@ -597,7 +597,7 @@
        "register": "polite"
       },
       {
-       "speaker": "ナポタン",
+       "speaker": "ナタポン",
        "text": "はい、今朝、飲みました。でも、まだ痛いです。",
        "register": "polite"
       },
@@ -607,7 +607,7 @@
        "register": "polite"
       },
       {
-       "speaker": "ナポタン",
+       "speaker": "ナタポン",
        "text": "はい。",
        "register": "casual"
       },
@@ -617,7 +617,7 @@
        "register": "polite"
       },
       {
-       "speaker": "ナポタン",
+       "speaker": "ナタポン",
        "text": "はい、わかりました。",
        "register": "polite"
       },
@@ -627,7 +627,7 @@
        "register": "polite"
       },
       {
-       "speaker": "ナポタン",
+       "speaker": "ナタポン",
        "text": "あのう、1回だけですか。",
        "register": "polite"
       },
@@ -637,7 +637,7 @@
        "register": "polite"
       },
       {
-       "speaker": "ナポタン",
+       "speaker": "ナタポン",
        "text": "わかりました。",
        "register": "polite"
       }

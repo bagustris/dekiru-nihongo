@@ -25,7 +25,7 @@ python3 -m http.server 8000          # serve (fetch() fails on file://)
 python3 tools/parse_script.py 7024083   # raw/<book>_Script_Answer.pdf -> data/<book>/
 python3 tools/check_data.py          # tracks <-> mp3 coverage gate (must be clean)
 node --test tests/js/*.test.js     # UI logic regression tests (Node, no packages); see TESTING.md
-python3 -m unittest discover -s tests/py   # transcribe.py fresh-clone input-path tests (stdlib only)
+.venv/bin/python -m unittest discover -s tests/py   # tools/ tests (plain python3 skips those that need fugashi); CI runs all of these on a pull request
 tools/encode_audio.sh                # raw mp3 -> audio/<book>/<track>.mp3 (mono 64k)
 .venv/bin/python tools/transcribe.py # Whisper for text-less tracks -> data/asr/
 tools/resample_16k.sh                # audio/ mp3 -> work/16k/ wav (alignment input, git-ignored)
@@ -50,6 +50,9 @@ in `.venv`). Output `[charStart, charEnd, start, end]` per word; `build_data.py`
 (`encode_audio.sh`), so alignment times match playback. Re-run align after changing script text: it redoes tracks whose line count or word offsets changed
 (`--check` lists them; a same-length character swap needs `--track <book>/<track> --force`).
 Never hand-edit `data/lessons/`; edit the inputs and rebuild.
+`build_data.py` leaves out a variant that equals its line, and stores as `altReg` whether `alt` is the casual or the polite one (`alt_register`,
+judged from the pair: `register` only says whether the line has です/ます). A misprint in the PDF is corrected in `data/<book>/` and in
+`TEXT_ERRATA` of `parse_script.py`; words the narrator says but the script leaves out go in `NARRATED` of `align_words.py`.
 
 Audio is per **track**, not per line (a track holds several speakers). `聞いてみよう`/`話読聞書`
 tracks have no text in the PDF (`textless`); the UI shows the Whisper transcript from `data/asr/` when one exists, and falls back to "see book p.N" (`bookPage`) only when it does not. The 15 first tracks of 7024084 (もう一度聞こう) are
@@ -67,10 +70,12 @@ The PDF prints track 202 twice in 7024083 L15; `ERRATA` in `parse_script.py` fix
 ## Architecture
 
 ```
-index.html       Markup + script load order (settings, player, app)
+index.html       Markup + script load order (settings, player, place, offline, app)
 js/settings.js   SettingsManager (localStorage: dekiru-nihongo-settings)
-js/player.js     Single shared <audio>, queue, auto-next, speed; pure UI-state helpers (lessonNavLinks, playerBarState, playButtonView, followDelta) and createWakeLock that tests/js loads in node. Keep that logic out of app.js
-js/app.js        Hash router (#/ , #/b/<book>/<lesson>), rendering via h() (textContent only)
+js/player.js     Single shared <audio>, queue, auto-next, speed; pure UI-state helpers (lessonNavLinks, playerBarState, playButtonView, followDelta, lineStart), createWakeLock and createMediaSession that tests/js loads in node. Keep that logic out of app.js
+js/place.js      parseRoute, ScrollPlace (scroll position per history entry, in history.state) and LastTrack (localStorage: dekiru-nihongo-last) for the Continue link
+js/offline.js    OfflineAudio: saves a lesson's mp3s into the AUDIO_CACHE of sw.js (same name and `store()` in both files); what is saved is read from the cache, not stored
+js/app.js        Hash router (#/ , #/b/<book>/<lesson>, optional /<track>), rendering via h() (textContent only)
 sw.js            CORE_ASSETS (mirrors index.html) are cache-first and change only when a new CACHE_VERSION installs, so when developing tick
                  DevTools → Application → "Update on reload" / "Bypass for network". The rest is stale-while-revalidate (lesson JSON is network-first with a cache fallback). Audio/lesson data are
                  cached on first fetch by the generic fetch handler.

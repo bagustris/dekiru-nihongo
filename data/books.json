@@ -8,91 +8,106 @@
     "lesson": 1,
     "title": "はじめまして",
     "tracks": 22,
-    "variants": 76
+    "variants": 76,
+    "audioBytes": 4119644
    },
    {
     "lesson": 2,
     "title": "買い物・食事",
     "tracks": 16,
-    "variants": 80
+    "variants": 80,
+    "audioBytes": 3905504
    },
    {
     "lesson": 3,
     "title": "スケジュール",
     "tracks": 23,
-    "variants": 100
+    "variants": 100,
+    "audioBytes": 4491574
    },
    {
     "lesson": 4,
     "title": "私の国・町",
     "tracks": 23,
-    "variants": 88
+    "variants": 88,
+    "audioBytes": 3996790
    },
    {
     "lesson": 5,
     "title": "休みの日",
     "tracks": 21,
-    "variants": 106
+    "variants": 106,
+    "audioBytes": 4660386
    },
    {
     "lesson": 6,
     "title": "一緒に！",
     "tracks": 24,
-    "variants": 124
+    "variants": 124,
+    "audioBytes": 5737008
    },
    {
     "lesson": 7,
     "title": "友達の家で",
     "tracks": 20,
-    "variants": 91
+    "variants": 91,
+    "audioBytes": 4385224
    },
    {
     "lesson": 8,
     "title": "大切な人",
     "tracks": 21,
-    "variants": 130
+    "variants": 130,
+    "audioBytes": 6052578
    },
    {
     "lesson": 9,
     "title": "好きなこと",
     "tracks": 20,
-    "variants": 116
+    "variants": 116,
+    "audioBytes": 5993416
    },
    {
     "lesson": 10,
     "title": "バスツアー",
     "tracks": 20,
-    "variants": 76
+    "variants": 76,
+    "audioBytes": 4699144
    },
    {
     "lesson": 11,
     "title": "私の生活",
     "tracks": 20,
-    "variants": 120
+    "variants": 120,
+    "audioBytes": 5939272
    },
    {
     "lesson": 12,
     "title": "病気・けが",
     "tracks": 17,
-    "variants": 115
+    "variants": 115,
+    "audioBytes": 5416762
    },
    {
     "lesson": 13,
     "title": "私のおすすめ",
     "tracks": 14,
-    "variants": 96
+    "variants": 96,
+    "audioBytes": 5051500
    },
    {
     "lesson": 14,
     "title": "国・町の習慣",
     "tracks": 20,
-    "variants": 101
+    "variants": 101,
+    "audioBytes": 5606056
    },
    {
     "lesson": 15,
     "title": "イベント情報・ニュースから",
     "tracks": 19,
-    "variants": 110
+    "variants": 110,
+    "audioBytes": 5672750
    }
   ]
  },
@@ -105,91 +120,106 @@
     "lesson": 1,
     "title": "新しい一歩",
     "tracks": 18,
-    "variants": 142
+    "variants": 142,
+    "audioBytes": 6469110
    },
    {
     "lesson": 2,
     "title": "楽しいショッピング",
     "tracks": 21,
-    "variants": 121
+    "variants": 121,
+    "audioBytes": 5961833
    },
    {
     "lesson": 3,
     "title": "私の目標",
     "tracks": 15,
-    "variants": 90
+    "variants": 90,
+    "audioBytes": 4840125
    },
    {
     "lesson": 4,
     "title": "住んでいる町で",
     "tracks": 14,
-    "variants": 76
+    "variants": 76,
+    "audioBytes": 4940426
    },
    {
     "lesson": 5,
     "title": "大変な1日",
     "tracks": 15,
-    "variants": 114
+    "variants": 114,
+    "audioBytes": 5433693
    },
    {
     "lesson": 6,
     "title": "旅行に行こう",
     "tracks": 11,
-    "variants": 48
+    "variants": 48,
+    "audioBytes": 3619889
    },
    {
     "lesson": 7,
     "title": "西川さんの家へ",
     "tracks": 14,
-    "variants": 73
+    "variants": 73,
+    "audioBytes": 4935076
    },
    {
     "lesson": 8,
     "title": "ありがとう",
     "tracks": 16,
-    "variants": 105
+    "variants": 105,
+    "audioBytes": 4976926
    },
    {
     "lesson": 9,
     "title": "アルバイト先で",
     "tracks": 17,
-    "variants": 79
+    "variants": 79,
+    "audioBytes": 4379747
    },
    {
     "lesson": 10,
     "title": "旅行に行って",
     "tracks": 21,
-    "variants": 118
+    "variants": 118,
+    "audioBytes": 6029967
    },
    {
     "lesson": 11,
     "title": "地域社会の中で",
     "tracks": 13,
-    "variants": 71
+    "variants": 71,
+    "audioBytes": 4525495
    },
    {
     "lesson": 12,
     "title": "私の健康法",
     "tracks": 17,
-    "variants": 83
+    "variants": 83,
+    "audioBytes": 4919171
    },
    {
     "lesson": 13,
     "title": "親の気持ち・子の気持ち",
     "tracks": 14,
-    "variants": 74
+    "variants": 74,
+    "audioBytes": 5259530
    },
    {
     "lesson": 14,
     "title": "イベント・行事",
     "tracks": 15,
-    "variants": 70
+    "variants": 70,
+    "audioBytes": 4821693
    },
    {
     "lesson": 15,
     "title": "気になるニュース",
     "tracks": 13,
-    "variants": 46
+    "variants": 46,
+    "audioBytes": 5547319
    }
   ]
  }

@@ -31,6 +31,8 @@ PAGE_NO = re.compile(r"^\s*\d{1,3}\s*$")
 
 # PDF prints 202 for the two last items of 7024083 lesson 15 (should be 299, 300)
 ERRATA = {("7024083", 15, "ST3", 1): "299", ("7024083", 15, "ST3", 2): "300"}
+# (book, track) -> (printed, meant): the patient of 7024083 track 246 is the ナタポン of every other track
+TEXT_ERRATA = {("7024083", "246"): ("ナポタン", "ナタポン")}
 
 
 def norm(s: str) -> str:
@@ -140,7 +142,7 @@ def parse(pdf: Path, book: str):
                 cur_item["track"] = tail
             if not s:
                 continue
-            s = re.sub(r"^(?:例\d*|ex\.)[）)]\s*", "", s)
+            s = re.sub(r"^(?:例\s*\d*\s*|ex\.)[）)]\s*", "", s)
             sp = SPEAKER.match(s)
             if sp:
                 cur_item["lines"].append({"speaker": sp[1], "text": sp[2].strip()})
@@ -171,8 +173,10 @@ def parse(pdf: Path, book: str):
         for sec in les["sections"]:
             sec.pop("st")
             for it in sec["items"]:
+                wrong, right = TEXT_ERRATA.get((book, it["track"]), ("", ""))
                 for ln in it["lines"]:
-                    ln["text"] = clean_text(ln["text"])
+                    ln["speaker"] = ln["speaker"].replace(wrong, right)
+                    ln["text"] = clean_text(ln["text"].replace(wrong, right))
                     ln["register"] = register(ln["text"])
     return lessons
 

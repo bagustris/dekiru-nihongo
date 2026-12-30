@@ -36,6 +36,7 @@
     --accent-ink: #9db1ff; /* e.g. #e86a5c */
     --muted: #a89e90;
     --particle: #fb923c;
+    --incorrect: #ff8a80;
   }
 }
 
@@ -191,12 +192,6 @@ html, body {
 }
 
 .settings-row:last-child { border-bottom: none; }
-/* Short phone screens: tighter rows and no headings over the Install / update buttons (their own text says what they
-   do), so Check for updates shows without scrolling the dialog, also when Install is offered. */
-@media (max-height: 760px) {
-  .settings-row { padding: .5rem 0; }
-  #settings-install-row .settings-row-label, #settings-update-row .settings-row-label { display: none; }
-}
 .settings-row.hidden { display: none; }
 
 .settings-row-column {
@@ -207,6 +202,22 @@ html, body {
 
 .settings-row-label {
   font-size: 0.9rem;
+}
+
+/* The whole dialog fits every phone from 320x568 up without scrolling, also with Install offered and an update message
+   shown (#31): the rows close up as the screen gets lower, and the speed buttons move beside their label. */
+@media (max-height: 880px) {
+  .settings-overlay { padding: .4rem 1rem; }
+  .settings-panel { padding: .6rem 1.2rem; }
+  .settings-header { margin-bottom: 0; }
+  .settings-row { padding: clamp(.2rem, 2.2vh - .6rem, .8rem) 0; }
+  .settings-row-label { line-height: 1.25; }
+}
+@media (max-height: 680px) {
+  .settings-panel { padding: .5rem 1.2rem; }
+  .speed-row { flex-direction: row; align-items: center; justify-content: space-between; }
+  .speed-row .segmented-btn { min-width: 44px; }
+  .settings-row-column { gap: .3rem; }
 }
 
 .settings-row-label span {
@@ -307,6 +318,7 @@ html, body {
 
 .settings-install-btn {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   gap: 0.4rem;
   align-self: flex-start;
@@ -349,15 +361,13 @@ html, body {
 }
 
 .about-version {
-  margin-left: 0.35rem;
+  display: block;
   font-size: 0.75rem;
   font-weight: normal;
   color: var(--muted);
 }
 
 .about-link {
-  align-self: flex-start;
-  margin-top: 0.3rem;
   font-size: 0.85rem;
   font-weight: bold;
   color: var(--accent-ink);
@@ -402,7 +412,7 @@ html, body {
 .lesson-title, .notice, .intro { max-width: 70ch; }
 @media (min-width: 1100px) { .item .jp { font-size: 1.05rem; } }
 .muted { color: var(--muted); }
-.error { color: #c0392b; }
+.error { color: var(--incorrect); }
 .sub { margin-left: .6rem; font-size: .75em; font-weight: 400; color: var(--muted); }
 .card { background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem; margin: 1rem 0; }
 .card h2, .card h3 { margin: 0 0 .6rem; font-size: 1.05rem; }
@@ -411,13 +421,23 @@ html, body {
 .lesson-list a:hover, .lesson-list a:focus-visible { background: color-mix(in srgb, var(--accent) 12%, transparent); }
 .count { color: var(--muted); font-size: .85em; }
 .lesson-title { margin: .5rem 0; }
+.continue a { color: var(--accent-ink); font-weight: bold; text-decoration: none; }
+.continue a:hover, .continue a:focus-visible { text-decoration: underline; }
+.continue span { margin: 0 .6rem 0 .3rem; font-size: .75em; font-weight: 400; color: var(--muted); }
+.save-audio { margin: 0; font-size: .8rem; color: var(--muted); }
+.save-audio button { padding: 0; border: 0; background: none; color: var(--accent-ink); font: inherit; cursor: pointer; }
+.save-audio button.hidden { display: none; }
+.save-audio button:hover, .save-audio button:focus-visible { text-decoration: underline; }
+.save-audio button:disabled { color: inherit; text-decoration: none; cursor: default; }
+.save-audio button:not(.hidden) + span:not(:empty) { margin-left: .6rem; }
 .notice { font-size: .8rem; color: var(--muted); border-left: 3px solid var(--accent); padding-left: .6rem; }
 .item { border: 1px solid var(--border); border-radius: 8px; padding: .6rem .8rem; margin: .6rem 0; }
+.item.target { outline: 2px solid var(--accent-ink); scroll-margin-top: .6rem; }   /* the track a link opened, until one is played */
 .item.active { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
 .item .w { border-radius: 3px; transition: background-color .08s; }
 .item .w.now { background: color-mix(in srgb, var(--accent) 28%, transparent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 28%, transparent); }
 .item-head { display: flex; gap: .5rem; align-items: center; color: var(--muted); font-size: .8rem; margin-bottom: .3rem; }
-.item .play { color: var(--accent); background: none; border: 0; padding: .1rem .3rem; font: inherit; font-size: 1rem; cursor: pointer; border-radius: 4px; }
+.item .play { color: var(--accent-ink); background: none; border: 0; padding: .1rem .3rem; font: inherit; font-size: 1rem; cursor: pointer; border-radius: 4px; }
 .item .play:hover { background: color-mix(in srgb, var(--accent) 15%, transparent); }
 /* Every line of a card shares one speaker column (subgrid), as wide as the card's longest name, so the text starts at
    the same x. Names longer than 40% of the card wrap. */
@@ -441,6 +461,7 @@ html, body {
 .back-nav a:focus-visible, .lesson-nav a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .player-bar { position: fixed; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: .5rem; padding: .5rem 1rem; background: var(--card-bg); border-top: 1px solid var(--border); }
 .player-bar.hidden { display: none; }
+#player-replay { font-size: 1.4rem; line-height: 1; }
 .player-label { flex: 1; font-size: .85rem; }
 .player-time { font-size: .75rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 
@@ -499,8 +520,18 @@ body.show-particles .pt { color: var(--particle); font-weight: 600; }
   .icon-btn, .item .play { min-width: 44px; min-height: 44px; }
   .settings-btn { top: .5rem; left: .4rem; }
   .app-title-btn, .lesson-list a, .segmented-btn, .settings-install-btn { min-height: 44px; }
-  .about-link { min-height: 44px; }
+  .about-link, .save-audio button { min-height: 44px; }
+  .continue { margin: 0; }
+  .continue a { display: inline-block; padding: .65rem 0; }
   .item-head { margin: -.4rem 0 0 -.6rem; gap: .2rem; }   /* the larger button keeps its icon near the card's edge */
   .switch::after { content: ''; position: absolute; inset: -10px 0; }   /* 24px switch, 44px hit area */
   .player-bar { gap: .25rem; padding: .5rem; }
+}
+
+/* Narrow phones: the time goes under the track name, so the five buttons and a readable name fit. */
+@media (max-width: 480px) {
+  .player-bar { display: grid; grid-template-columns: auto auto minmax(0, 1fr) auto auto; gap: 0 .25rem; }
+  .player-bar .icon-btn { grid-row: 1 / span 2; }
+  .player-label { grid-area: 1 / 3; }
+  .player-time { grid-area: 2 / 3; }
 }

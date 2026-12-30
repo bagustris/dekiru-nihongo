@@ -13,6 +13,32 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [Unreleased]
+
+### Added
+- **↺ Replay line** on the player bar: plays the line being spoken again, or the line before when pressed right at its start. On a keyboard, while a track is open: Space = play / pause, ← = replay the line, → = next line.
+- Lock-screen and media-key controls: track name, play / pause, previous / next track and seeking, in browsers with the Media Session API.
+- **音声を保存 Save audio offline** under a lesson's title downloads all its tracks for listening without a connection.
+- **続きから Continue** on the home page opens the last track you played, without starting it. A link to one track works too: `#/b/<book>/<lesson>/<track>`.
+
+### Changed
+- Settings: the Install and update buttons have no headings, the version is under the app's name, and the rows close up on low screens.
+- A variant that is the same as the line is no longer shown under it.
+
+### Fixed
+- The other-register variants are labelled by what they are: 「うん。」 under 「はい。」 is now 普通体 casual, not 丁寧体 teineigo (109 of 2559 labels changed).
+- Offline, or after a failed download, ▶ says that the audio could not be loaded instead of doing nothing; so does auto-play when it stops at such a track.
+- Settings: on phone screens from 320x568 up everything in the dialog, with **Check for updates** and its result, is visible without scrolling, also when Install is offered (#31).
+- Back, a reload and an update return to the place where you were on the page; a page opened by a link starts at the top.
+- Dark mode: the ▶ buttons and error texts are easier to see.
+- Coloured particles: fixed words such as でも, それから, それで, だから and どうも are no longer coloured in part, and ので is coloured as one word.
+- Settings work for the visit when the browser cannot store them (storage full or blocked).
+- A lesson opened by a link on the very first visit is available offline.
+- With the browser's storage full, an update could replace the app by empty files, and a track could be kept without its end. Now the update fails and the installed version goes on, and only complete tracks are kept.
+- Settings dialog: Tab stays inside it, and screen readers are told which speed is chosen.
+- 初級 track 246: the patient's name is ナタポン (was ナポタン). Tracks 111 and 112: the first speaker's name is a label, not part of the sentence.
+- Auto-transcribed tracks, spelled as in the book's own script: あおぞら日本語学校 (初級 001), サカイ電器 (023), 1時 (106), パク・ユナ (初級 231, 初中級 018), 富良野 (094); and the manga artist's name 井上雄彦 (221) (#3).
+
 ## [2026-12-23.2]
 
 ### Fixed
