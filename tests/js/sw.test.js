@@ -13,8 +13,8 @@ const AUDIO = SOURCE.match(/const AUDIO_CACHE = '([^']+)'/)[1];
 
 // `stored` = {cache name: {path: text}} at the start. `full(path)` says how the storage takes a file: false = whole,
 // 'refuse' = put() fails, 'cut' = only its start is kept and nobody is told (Firefox; then the first `stuck` deletes fail
-// too). `missing` = files that are 404.
-function worker({ stored = {}, full = () => false, stuck = 0, missing = [] } = {}) {
+// too). `missing` = files that are 404. `active` = a release is in use already.
+function worker({ stored = {}, full = () => false, stuck = 0, missing = [], active = false, host = 'x.test' } = {}) {
   const url = (p) => new URL(typeof p === 'string' ? p : p.url, SCOPE).href;
   const names = new Map(Object.entries(stored).map(([name, files]) => [name, new Map(Object.entries(files).map(([p, text]) => [url(p), text]))]));
   const caches = {
@@ -38,7 +38,7 @@ function worker({ stored = {}, full = () => false, stuck = 0, missing = [] } = {
   };
   const handlers = {}, fetched = [], queue = [];
   let busy = 0;
-  const self = { registration: { scope: SCOPE }, location: new URL(`${SCOPE}sw.js`), clients: { claim() {} }, skipWaiting() {}, addEventListener: (t, fn) => { handlers[t] = fn; } };
+  const self = { registration: { scope: SCOPE, active: active ? {} : null }, location: new URL(`https://${host}/app/sw.js`), clients: { claim() {} }, skipWaiting() {}, addEventListener: (t, fn) => { handlers[t] = fn; } };
   vm.runInNewContext(SOURCE, {
     self, URL, Response, AbortController, setTimeout, clearTimeout, caches, console: { warn() {} },
     fetch: async (req, { cache } = {}) => {
@@ -101,6 +101,33 @@ test('install fails, and leaves the release in use alone, when a file is missing
     await assert.rejects(sw.install(), undefined, name);
     assert.deepEqual(sw.stored(), inUse, name);
   }
+});
+
+test('a new sw.js that still has the version in use does not touch the files of that release', async () => {
+  const inUse = { [RELEASE]: { 'index.html': 'old', 'js/app.js': 'old', 'data/lessons/1/lesson_01.json': 'lesson' } };
+  for (const how of [false, 'refuse', 'cut']) {
+    const sw = worker({ stored: inUse, active: true, full: () => how });
+    await assert.rejects(sw.install(), /in use/, String(how));
+    assert.deepEqual(sw.stored(), inUse, String(how));
+  }
+  // The browser was closed after this release was stored and before it took over: go on with it, without writing.
+  const ready = worker();
+  await ready.install();
+  const again = worker({ stored: { ...ready.stored(), 'dekiru-nihongo-v2020-01-01.1': { 'index.html': 'old' } }, active: true, full: () => 'refuse' });
+  await again.install();
+  assert.equal(again.stored()[RELEASE]['js/app.js'], 'new');
+  // It does install where the files change without a new version, and over what an interrupted install has left.
+  for (const opts of [{ stored: inUse, active: true, host: 'localhost' }, { stored: { [RELEASE]: { 'js/app.js': 'old' } }, active: true }, { stored: inUse }]) {
+    const sw = worker(opts);
+    await sw.install();
+    assert.equal(sw.stored()[RELEASE]['js/app.js'], 'new');
+  }
+});
+
+test('index.html is stored last: it marks a complete release', async () => {
+  const sw = worker();
+  await sw.install();
+  assert.equal(Object.keys(sw.stored()[RELEASE]).at(-1), 'index.html');
 });
 
 test('playing a track that is not saved stores the whole file, or nothing', async () => {

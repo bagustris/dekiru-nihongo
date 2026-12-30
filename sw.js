@@ -12,7 +12,6 @@ const CACHE_PREFIX = 'dekiru-nihongo-';
 // tools/bump_version.py (.github/workflows/release.yml): do not bump it by hand.
 const CORE_ASSETS = [
   '.',
-  'index.html',
   'style.css',
   'manifest.json',
   'icon.svg',
@@ -23,6 +22,7 @@ const CORE_ASSETS = [
   'js/offline.js',
   'js/app.js',
   'data/books.json',
+  'index.html',   // stored last: a cache that has it is complete
 ];
 
 const CORE_URLS = new Set(CORE_ASSETS.map((path) => new URL(path, self.registration.scope).href));
@@ -40,6 +40,16 @@ async function store(cache, url, response) {
   throw new Error(`${url} was not stored: storage full?`);
 }
 
+async function holds(cache, path, file) {
+  const kept = await cache.match(path);
+  if (!kept) return false;
+  const [a, b] = (await Promise.all([kept.arrayBuffer(), file.clone().arrayBuffer()])).map((buf) => new Uint8Array(buf));
+  return a.length === b.length && a.every((byte, i) => byte === b[i]);
+}
+
+// While developing, the files change without a new version.
+const LOCAL = ['localhost', '127.0.0.1'].includes(self.location.hostname);
+
 // All core files or none: when one cannot be fetched or stored the install fails, and the release in use goes on.
 async function install() {
   // cache: 'reload' skips the HTTP cache, so a new release never precaches stale copies of its own files.
@@ -51,6 +61,13 @@ async function install() {
   }));
   if (files.some((file) => file.status !== 200)) throw new Error('a core file is missing');
   const cache = await caches.open(CACHE_VERSION);
+  // This version is complete already: either this very release, installed when the browser was closed before it took
+  // over, or the release in use, because sw.js keeps its version until a merge is stamped. Never write into that one, a
+  // failure would delete it: wait for the stamp, the browser checks again.
+  if (!LOCAL && self.registration.active && await cache.match('index.html')) {
+    for (const [i, path] of CORE_ASSETS.entries()) if (!(await holds(cache, path, files[i]))) throw new Error('this version is in use');
+    return;
+  }
   try {
     for (const [i, path] of CORE_ASSETS.entries()) await store(cache, path, files[i]);
   } catch (e) {
