@@ -4,9 +4,11 @@
 Writes data/particles/<book>/lesson_NN.json = {track: [[[c0, c1], ...] per line]}, character
 offsets into the line's `text`. build_data.py merges it into data/lessons/ as `p` on each line.
 Uses the MeCab/UniDic POS tag (pos1 == 助詞): case, binding, adverbial, conjunctive and
-sentence-final particles. Not marked: です/ます (助動詞) and the verb te-form て/で. Run with .venv/bin/python.
+sentence-final particles. Not marked: です/ます (助動詞), the verb te-form て/で and the parts of a fixed word (でも, それから,
+どうも: see fixed_words). Run with .venv/bin/python.
 """
 import json
+import re
 from pathlib import Path
 
 import fugashi
@@ -38,10 +40,33 @@ def kamo_units(toks):
     return skip
 
 
+# Conjunctions that UniDic splits into word + particle. They count only where a clause starts, or right after an interjection
+# (はいだから…). は alone is there for the shop はなまる: a particle cannot start a clause.
+CONJUNCTIONS = ("それでは", "それでも", "それで", "それから", "それに", "ですから", "だから", "だけど", "でも", "では", "は")
+CLAUSE_END = "。、？！…「『"
+
+
+def fixed_words(toks):
+    """Indices of 助詞 tokens that are part of a word: the conjunctions above, どうも, names in katakana (木村ユウト) and
+    words spelled out with ・ (わ・い・わ・い)."""
+    skip = set()
+    for k, t in enumerate(toks):
+        before = toks[k - 1] if k else None
+        if before is None or before.surface[-1] in CLAUSE_END or before.feature.pos1 == "感動詞":
+            rest = [x.surface for x in toks[k:k + 3]]
+            n = next((n for n in range(len(rest), 0, -1) if "".join(rest[:n]) in CONJUNCTIONS), 0)
+            skip.update(range(k, k + n))
+        if t.surface == "も" and before is not None and before.surface == "どう":
+            skip.add(k)
+        if re.search("[ァ-ヶ]", t.surface) or "・" in [x.surface for x in toks[max(0, k - 1):k + 2]]:
+            skip.add(k)
+    return skip
+
+
 def particles(text):
     out, pos = [], 0
     toks = list(tagger(text))
-    skip = kamo_units(toks)
+    skip = kamo_units(toks) | fixed_words(toks)
     for k, t in enumerate(toks):
         i = text.find(t.surface, pos)
         if i < 0:
@@ -51,7 +76,11 @@ def particles(text):
             continue
         if k and t.surface == "と" and toks[k - 1].surface + "と" in FILLERS:
             continue
-        if t.feature.pos1 == "助詞" and not (t.feature.pos2 == "接続助詞" and t.surface in VERB_FORM):
+        # ので ("because") is の + 助動詞 で after a verb or adjective: one particle, not a coloured の and a plain で
+        if (t.surface == "で" and k > 1 and toks[k - 1].surface == "の" and toks[k - 2].feature.pos1 in ("動詞", "形容詞", "助動詞")
+                and out and out[-1][1] == i):
+            out[-1][1] = pos
+        elif t.feature.pos1 == "助詞" and not (t.feature.pos2 == "接続助詞" and t.surface in VERB_FORM):
             out.append([i, pos])
     return out
 

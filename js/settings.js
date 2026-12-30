@@ -13,21 +13,25 @@ const SettingsManager = (() => {
     speed: 1,
   };
 
+  // Choices that could not be stored (site data blocked, storage full): they still hold until the page closes.
+  let unsaved = {};
+
   function load() {
+    let stored = {};
     try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (!raw) return { ...DEFAULTS };
-      return { ...DEFAULTS, ...JSON.parse(raw) };
+      stored = JSON.parse(localStorage.getItem(STORAGE_KEY)) || {};
     } catch {
-      return { ...DEFAULTS };
+      // unreadable or unavailable: the defaults
     }
+    return { ...DEFAULTS, ...stored, ...unsaved };
   }
 
   function save(settings) {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(settings));
+      unsaved = {};
     } catch {
-      // localStorage unavailable (private mode, quota, etc.) — fail silently
+      unsaved = { ...settings };
     }
   }
 

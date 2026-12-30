@@ -4,10 +4,14 @@ A static, installable web app for studying the listening scripts of **できる�
 (初級, 初中級, 中級).
 
 - **Click any script item to hear its audio track.**
+- **↺ replays the line** being spoken; on a keyboard Space = play / pause, ← = replay the line, → = next line.
 - **Opposite-register variant** of each line (casual ⇄ teineigo) and a **Kansai-ben** version,
   shown or hidden in Settings (no audio for these).
 - Listening tracks whose script is only in the book show "see the book, p.N".
-- Works offline once opened; adjustable playback speed; auto-play next track.
+- Works offline: lessons you have opened and tracks you have played, or all of a lesson's audio with
+  **Save audio offline** under its title.
+- **Continue** on the home page returns to the last track; `#/b/<book>/<lesson>/<track>` links to one.
+- Adjustable playback speed; auto-play next track; lock-screen controls.
 
 The variants are AI-generated study aids and can contain mistakes.
 Kansai-ben in particular is stylised, not authoritative.

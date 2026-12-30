@@ -10,7 +10,7 @@
 </head>
 <body>
 
-<header class="app-header">
+<header id="app-header" class="app-header">
   <button id="btn-settings" type="button" class="icon-btn settings-btn" aria-haspopup="dialog" aria-label="設定 Settings">
     <span class="hamburger-icon"><span></span><span></span><span></span></span>
   </button>
@@ -64,9 +64,9 @@
       </label>
     </div>
 
-    <div class="settings-row settings-row-column">
+    <div class="settings-row settings-row-column speed-row">
       <span class="settings-row-label">再生速度<span>Playback speed</span></span>
-      <div id="setting-speed" class="settings-segmented" role="radiogroup" aria-label="Playback speed">
+      <div id="setting-speed" class="settings-segmented" role="group" aria-label="Playback speed">
         <button type="button" class="segmented-btn" data-value="0.75">0.75×</button>
         <button type="button" class="segmented-btn active" data-value="1">1×</button>
         <button type="button" class="segmented-btn" data-value="1.25">1.25×</button>
@@ -74,18 +74,16 @@
     </div>
 
     <div id="settings-install-row" class="settings-row settings-row-column hidden">
-      <span class="settings-row-label">アプリとしてインストール<span>Install on PC &amp; smartphone</span></span>
       <button id="btn-install" type="button" class="settings-install-btn hidden">インストール<span>Install</span></button>
       <p id="install-hint" class="settings-install-hint hidden"></p>
     </div>
 
     <div id="settings-update-row" class="settings-row settings-row-column">
-      <span class="settings-row-label">アプリを更新<span>Get the latest version</span></span>
       <button id="btn-update" type="button" class="settings-install-btn">アップデートを確認<span>Check for updates</span></button>
       <p id="settings-update-hint" class="settings-install-hint hidden" role="status" aria-live="polite"></p>
     </div>
 
-    <div class="settings-row settings-row-column">
+    <div class="settings-row">
       <p class="about-app">できる日本語<span id="about-version" class="about-version">v2026-12-23.2</span></p>
       <a class="about-link" href="CHANGELOG.md" target="_blank" rel="noopener">更新履歴<span>Changelog</span></a>
     </div>
@@ -96,6 +94,7 @@
 <div id="player-bar" class="player-bar hidden" aria-live="polite">
   <input id="player-seek" class="player-seek" type="range" min="0" max="0" step="any" value="0" disabled aria-label="Seek">
   <button id="player-toggle" type="button" class="icon-btn" aria-label="Play / pause">▶</button>
+  <button id="player-replay" type="button" class="icon-btn" aria-label="この文をもう一度 Replay line">↺</button>
   <span id="player-label" class="player-label"></span>
   <span id="player-time" class="player-time" aria-hidden="true">0:00 / 0:00</span>
   <button id="player-prev" type="button" class="icon-btn" aria-label="Previous">⏮</button>
@@ -105,6 +104,8 @@
 
 <script src="js/settings.js"></script>
 <script src="js/player.js"></script>
+<script src="js/place.js"></script>
+<script src="js/offline.js"></script>
 <script src="js/app.js"></script>
 <script>
 if ('serviceWorker' in navigator) {

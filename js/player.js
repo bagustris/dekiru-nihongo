@@ -51,6 +51,22 @@ function followDelta({ top, bottom, viewTop, viewBottom }) {
   return top - viewTop - Math.max(0, Math.min(room / 4, room - (bottom - top)));
 }
 
+// "Replay line": where the line being spoken at time t starts, or the line before when t is within a second of that
+// start, so pressing twice goes back one more. `words` = [{s, e, line}] in order, timed words only. Playback starts
+// LINE_LEAD seconds early, and a position inside that lead already counts as the line. Before the first line: 0.
+const LINE_LEAD = 0.15;
+function lineStarts(words) { return words.filter((w, i) => !i || w.line !== words[i - 1].line).map((w) => w.s); }
+function lineStart(words, t) {
+  const now = t + LINE_LEAD + 0.05;   // a browser may land slightly before the time it was sent to
+  const begun = lineStarts(words).filter((s) => s <= now);
+  const i = begun.length - 1;
+  return begun[i > 0 && t - begun[i] < 1 ? i - 1 : i] ?? 0;
+}
+// Start of the line after the one at time t; null on the last line.
+function nextLineStart(words, t) {
+  return lineStarts(words).find((s) => s > t + LINE_LEAD + 0.05) ?? null;
+}
+
 // Screen Wake Lock (#29): held only while set(true) (audio playing) and the page is visible. The browser drops the
 // lock whenever the page is hidden, so it is requested again on return. A missing API or a refusal is ignored.
 function createWakeLock(nav, doc) {
@@ -83,6 +99,37 @@ function createWakeLock(nav, doc) {
   return { set(v) { playing = !!v; sync(); } };
 }
 
+// Media Session: the track's name, play / pause, ⏮ ⏭ and seeking on the lock screen and from media keys.
+// `metadata(item)` makes the browser's MediaMetadata. A missing API, or an action it does not know, is ignored.
+function createMediaSession(nav, player, metadata) {
+  const ms = nav.mediaSession;
+  if (!ms) return;
+  let shown = null;
+  function handle(action, on, fn) {   // null takes the control away
+    try { ms.setActionHandler(action, on ? fn : null); } catch { /* unknown action */ }
+  }
+  function sync(s) {
+    const bar = playerBarState(s);
+    if (s.item !== shown) { shown = s.item; ms.metadata = shown ? metadata(shown) : null; }
+    ms.playbackState = !bar.visible ? 'none' : s.playing ? 'playing' : 'paused';
+    const skip = (d, sec) => player.seek(player.currentTime() + ((d && d.seekOffset) || 10) * sec);
+    handle('play', bar.visible, () => { if (!player.state().playing) player.toggle(); });
+    handle('pause', bar.visible, () => { if (player.state().playing) player.toggle(); });
+    handle('previoustrack', !bar.prevDisabled, () => player.prev());
+    handle('nexttrack', !bar.nextDisabled, () => player.next());
+    handle('seekbackward', bar.visible, (d) => skip(d, -1));
+    handle('seekforward', bar.visible, (d) => skip(d, 1));
+    handle('seekto', bar.visible, (d) => player.seek(d.seekTime));
+    const duration = player.duration();
+    if (!ms.setPositionState) return;
+    if (bar.visible && Number.isFinite(duration) && duration > 0) {
+      ms.setPositionState({ duration, playbackRate: player.rate(), position: Math.min(player.currentTime(), duration) });
+    } else ms.setPositionState();   // length not known yet
+  }
+  player.onChange(sync);
+  player.onJump(sync);
+}
+
 // Single shared <audio>; plays one track at a time, remembers a queue so the
 // player bar's prev/next and "auto-play next" work within the open lesson.
 const Player = (() => {
@@ -94,6 +141,7 @@ const Player = (() => {
   let rate = 1;
   const listeners = [];
   const tickers = [];
+  const jumpers = [];
   let raf = 0;
 
   // currentTime at display rate while playing ('timeupdate' is only ~4 Hz: too coarse for words).
@@ -107,7 +155,10 @@ const Player = (() => {
 
   function emit() { listeners.forEach((fn) => fn(state())); }
   function state() {
-    return { index, queueLength: queue.length, item: queue[index] || null, playing: !audio.paused && !audio.ended && !audio.error };
+    return {
+      index, queueLength: queue.length, item: queue[index] || null, playing: !audio.paused && !audio.ended && !audio.error,
+      failed: index >= 0 && !!audio.error,   // the track could not be loaded, e.g. offline and not saved
+    };
   }
 
   function setQueue(items) { stop(); queue = items; index = -1; }
@@ -141,6 +192,13 @@ const Player = (() => {
     audio.currentTime = Math.min(Math.max(t, 0), d);
   }
 
+  // Jump inside the current track and play from there, also when it was paused or over (replay line).
+  function playFrom(t) {
+    if (index < 0) return;
+    seek(t);
+    if (!state().playing) toggle();
+  }
+
   audio.addEventListener('ended', () => {
     if (autoNext && index + 1 < queue.length) playIndex(index + 1);
     else emit();
@@ -149,19 +207,23 @@ const Player = (() => {
   audio.addEventListener('seeked', () => tickers.forEach((fn) => fn(audio.currentTime)));
   // the length arrives after play() on a preload = 'none' track: repaint the seek line (not a state change, so no emit)
   audio.addEventListener('durationchange', () => tickers.forEach((fn) => fn(audio.currentTime)));
+  // the position or its speed changed other than by playing on (lock-screen seek bar)
+  for (const ev of ['durationchange', 'seeked', 'ratechange']) audio.addEventListener(ev, () => jumpers.forEach((fn) => fn(state())));
   audio.addEventListener('pause', emit);
   audio.addEventListener('error', emit);
 
   return {
-    setQueue, playIndex, toggle, activate, stop, seek,
+    setQueue, playIndex, toggle, activate, stop, seek, playFrom,
     duration: () => audio.duration,
     currentTime: () => audio.currentTime,
+    rate: () => audio.playbackRate,
     prev: () => playIndex(Math.max(0, index - 1)),
     next: () => playIndex(index + 1),
     setAutoNext: (v) => { autoNext = !!v; },
     setRate: (r) => { rate = r; audio.playbackRate = r; },
     onChange: (fn) => listeners.push(fn),
     onTick: (fn) => tickers.push(fn),
+    onJump: (fn) => jumpers.push(fn),
     state,
   };
 })();

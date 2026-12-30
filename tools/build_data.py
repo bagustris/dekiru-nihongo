@@ -35,6 +35,31 @@ def register(text: str) -> str:
     return "polite" if re.search(r"(です|ます|ません|ました|でした|でしょう|ください|ございます|ましょう|まして|まして|ますか|ませんか)", text) else "casual"
 
 
+POLITE = re.compile(r"です|でし[たょ]|ます|ませ|まし[たてょ]|まーす|ください|ございま|なさい")
+INFORMAL = re.compile(r"うん|はーい|ねえ|あのさ|って(?=いい|どう)|てる|てます|ちゃっ|じゃあ|ほんと|すごく")
+
+
+def alt_register(text: str, alt: str) -> str:
+    """Which way the other-register variant goes from its line: 'polite' or 'casual', the label the app puts on it.
+
+    Judged from the pair: a line with no です/ます (はい, いらっしゃいませ) can have a variant more casual still (うん, いらっしゃい).
+    The one with more polite endings is the polite one; when they have equally many, the one with fewer informal words;
+    when that is equal too, the variant goes by its own wording."""
+    for marks, more, fewer in ((POLITE, "polite", "casual"), (INFORMAL, "casual", "polite")):
+        d = len(marks.findall(alt)) - len(marks.findall(text))
+        if d:
+            return more if d > 0 else fewer
+    return "polite" if POLITE.search(alt) or re.match("はい|ええ|いい?え", alt) else "casual"
+
+
+def add_variants(ln, v):
+    """Put the variants on a line. One that repeats the line word for word says nothing, so it is left out."""
+    for k in ("alt", "kansai"):
+        ln[k] = v[k] if v.get(k) and v[k] != ln["text"] else None
+    if ln["alt"]:
+        ln["altReg"] = alt_register(ln["text"], ln["alt"])
+
+
 def build_book(book, overrides):
     out = D / "lessons" / book
     out.mkdir(parents=True, exist_ok=True)
@@ -43,7 +68,7 @@ def build_book(book, overrides):
         les = json.load(open(f))
         var = load(D / "variants" / book / f.name) or {}
         parts = load(D / "particles" / book / f.name) or {}
-        n_tracks = n_var = 0
+        n_tracks = n_var = size = 0
         for sec in les["sections"]:
             for it in sec["items"]:
                 for ln in it["lines"]:
@@ -94,12 +119,12 @@ def build_book(book, overrides):
                 v = var.get(it["track"], [])
                 for i, ln in enumerate(it["lines"]):
                     if i < len(v):
-                        ln["alt"] = v[i].get("alt") or None
-                        ln["kansai"] = v[i].get("kansai") or None
+                        add_variants(ln, v[i])
                         n_var += 1
                 n_tracks += 1
+                size += mp3.stat().st_size if mp3.exists() else 0
         (out / f.name).write_text(json.dumps(les, ensure_ascii=False, separators=(",", ":")) + "\n")
-        meta.append({"lesson": les["lesson"], "title": les["title"], "tracks": n_tracks, "variants": n_var})
+        meta.append({"lesson": les["lesson"], "title": les["title"], "tracks": n_tracks, "variants": n_var, "audioBytes": size})
     return meta
 
 

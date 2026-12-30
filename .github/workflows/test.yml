@@ -1,0 +1,24 @@
+name: Tests
+
+# The checks of TESTING.md on every pull request: release.yml publishes whatever is merged without testing it.
+on: pull_request
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: node --test tests/js/*.test.js
+      # the versions of the project venv (CLAUDE.md), so that no test is skipped
+      - run: pip install fugashi==1.5.2 unidic-lite==1.0.8 pykakasi numpy
+      - run: python -m unittest discover -s tests/py
+      - run: python tools/check_data.py

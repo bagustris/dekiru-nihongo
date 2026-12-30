@@ -49,6 +49,22 @@ test('the stylesheet really hides a .hidden settings row (its class is checked i
   assert.ok(hide > css.indexOf('.settings-row {'), 'rule missing, or before the display: flex it overrides');
 });
 
+test('every script and stylesheet of index.html is in the CORE_ASSETS of sw.js', () => {
+  const sw = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
+  const files = [...html.matchAll(/<(?:script src|link rel="(?:stylesheet|manifest|icon)" href)="([^"]+)"/g)].map((m) => m[1]);
+  assert.ok(files.length > 5, String(files));
+  for (const f of files) assert.ok(sw.includes(`'${f}'`), f);
+});
+
+test('▶ and error texts use colours that change in dark mode', () => {
+  const css = fs.readFileSync(path.join(ROOT, 'style.css'), 'utf8');
+  const dark = css.slice(css.indexOf('@media (prefers-color-scheme: dark)'), css.indexOf('\n}\n', css.indexOf('@media (prefers-color-scheme: dark)')));
+  for (const [rule, token] of [['.item .play {', '--accent-ink'], ['.error {', '--incorrect']]) {
+    assert.ok(css.includes(`${rule} color: var(${token});`), rule);
+    assert.ok(dark.includes(`${token}: `), token);
+  }
+});
+
 test('player.js loads before app.js', () => {
   assert.ok(html.indexOf('js/player.js') !== -1 && html.indexOf('js/player.js') < html.indexOf('js/app.js'));
 });

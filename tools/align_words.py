@@ -40,6 +40,9 @@ MODEL_DIR = ROOT / "work" / "models" / "ja-hiragana"
 # moves per bunsetsu-ish unit instead of flickering through ます, は, か ...
 GLUE_POS1 = {"助詞", "助動詞", "接尾辞"}
 SKIP_POS1 = {"補助記号", "空白"}
+# Kana the narrator reads out before the first line (the 例1 / 例2 of the book), which the script leaves out: aligned with the
+# lines, so that their first word does not land on it, and then dropped.
+NARRATED = {"7024083/111": ["れい", "いち"], "7024083/112": ["れい", "に"]}
 
 _tagger = fugashi.Tagger()
 _kks = pykakasi.kakasi()
@@ -174,9 +177,10 @@ def main():
             from sherox.alignment import get_backend
             backend = get_backend("ctc", model_dir=str(MODEL_DIR), num_threads=8, language="ja")
         flat = [u for us in per_line for u in us]
+        lead = NARRATED.get(f"{book}/{track}", [])
         wav = ROOT / "work" / "16k" / book / f"{track}.wav"
         try:
-            res = backend.align(read_wav(wav), 16000, [u[2] for u in flat], "ja")
+            res = backend.align(read_wav(wav), 16000, lead + [u[2] for u in flat], "ja")[len(lead):]
             assert len(res) == len(flat)
         except Exception as e:  # noqa: BLE001 - keep going, report at the end
             print(f"FAIL {book}/{track}: {e}", file=sys.stderr)

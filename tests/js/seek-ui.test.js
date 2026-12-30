@@ -6,7 +6,7 @@ const { loadApp, FakeElement } = require('./load');
 // The app with track 0 playing and its length known.
 function playingApp() {
   const app = loadApp();
-  app.Player.setQueue(['t0', 't1'].map((t) => ({ audio: `${t}.mp3`, label: t, el: new FakeElement(), words: [] })));
+  app.Player.setQueue(['t0', 't1'].map((t) => ({ audio: `${t}.mp3`, label: t, el: new FakeElement(), words: [], place: {} })));
   app.Player.activate(0);
   app.audio.duration = 48;
   app.audio.fire('durationchange');

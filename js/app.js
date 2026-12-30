@@ -1,4 +1,5 @@
 const el = {
+  header: document.getElementById('app-header'),
   btnSettings: document.getElementById('btn-settings'),
   btnSettingsClose: document.getElementById('btn-settings-close'),
   settingsOverlay: document.getElementById('settings-overlay'),
@@ -14,6 +15,7 @@ const el = {
   playerBar: document.getElementById('player-bar'),
   playerToggle: document.getElementById('player-toggle'),
   playerLabel: document.getElementById('player-label'),
+  playerReplay: document.getElementById('player-replay'),
   playerPrev: document.getElementById('player-prev'),
   playerNext: document.getElementById('player-next'),
   follow: document.getElementById('btn-follow'),
@@ -21,16 +23,16 @@ const el = {
   playerTime: document.getElementById('player-time'),
 };
 
-function openSettings() {
-  el.settingsOverlay.classList.remove('hidden');
-  el.btnSettingsClose.focus();
+const settingsOpen = () => !el.settingsOverlay.classList.contains('hidden');
+function showSettings(open) {
+  el.settingsOverlay.classList.toggle('hidden', !open);
+  for (const behind of [el.header, el.app, el.playerBar]) behind.inert = open;   // Tab stays in the dialog
+  (open ? el.btnSettingsClose : el.btnSettings).focus();
 }
-function closeSettings() {
-  el.settingsOverlay.classList.add('hidden');
-  el.btnSettings.focus();
-}
+const openSettings = () => showSettings(true);
+const closeSettings = () => showSettings(false);
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape' && !el.settingsOverlay.classList.contains('hidden')) closeSettings();
+  if (e.key === 'Escape' && settingsOpen()) closeSettings();
 });
 
 el.btnHomeTitle.addEventListener('click', () => { location.hash = '#/'; });
@@ -51,6 +53,8 @@ function h(tag, attrs, ...kids) {
   return node;
 }
 
+const showPage = (...kids) => el.app.replaceChildren(...kids.filter(Boolean));
+
 // --- data ---
 let booksCache = null;
 const lessonCache = new Map();
@@ -64,12 +68,22 @@ async function getBooks() {
   if (!booksCache) booksCache = await getJSON('data/books.json');
   return booksCache;
 }
+const lessonPaths = new Set();   // every lesson file asked for
 async function getLesson(book, n) {
   const key = `${book}/${n}`;
   if (!lessonCache.has(key)) {
-    lessonCache.set(key, await getJSON(`data/lessons/${book}/lesson_${String(n).padStart(2, '0')}.json`));
+    const path = `data/lessons/${book}/lesson_${String(n).padStart(2, '0')}.json`;
+    lessonPaths.add(path);
+    lessonCache.set(key, await getJSON(path));
   }
   return lessonCache.get(key);
+}
+// On the very first visit the lesson is fetched before the service worker is there to keep a copy for offline use:
+// ask again once it has taken over.
+if (navigator.serviceWorker && !navigator.serviceWorker.controller) {
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    for (const path of lessonPaths) fetch(path).catch(() => {});
+  }, { once: true });
 }
 
 // --- views ---
@@ -77,7 +91,7 @@ async function getLesson(book, n) {
 // superseded by a newer navigation and must not touch the DOM or the player.
 let renderSeq = 0;
 
-async function renderHome(seq) {
+async function renderHome(seq, scrollY) {
   Player.setQueue([]);
   el.app.replaceChildren(h('p', { class: 'muted' }, '読み込み中… Loading'));
   let books;
@@ -87,14 +101,17 @@ async function renderHome(seq) {
     return;
   }
   if (seq !== renderSeq) return;
-  el.app.replaceChildren(
+  const last = continueLink(LastTrack.load(), books);
+  showPage(
     h('p', { class: 'intro' }, '▶ を押すと音声が流れます。Press ▶ on a track to hear its audio.'),
+    last && h('p', { class: 'continue' }, h('a', { href: last.href }, '続きから', h('span', {}, 'Continue'), `${last.text} →`)),
     h('div', { class: 'book-grid' }, books.map((b) => h('section', { class: 'card' },
       h('h2', {}, b.title, h('span', { class: 'sub' }, b.en)),
       h('ol', { class: 'lesson-list' }, b.lessons.map((l) =>
         h('li', {}, h('a', { href: `#/b/${b.id}/${l.lesson}` },
-          `第${l.lesson}課 ${l.title}`, h('span', { class: 'count' }, `${l.tracks}`)))))))),
-  );
+          `第${l.lesson}課 ${l.title}`, h('span', { class: 'count' }, `${l.tracks}`)))))))));
+  window.scrollTo(0, scrollY ?? 0);
+  ScrollPlace.arrive();
 }
 
 function variantBlock(kind, label, text) {
@@ -134,18 +151,44 @@ function jpEl(ln, words) {
 }
 
 function lineEl(ln, words) {
-  const polite = ln.register === 'polite';
+  // a lesson kept offline from before altReg existed: the variant counts as the opposite of the line
+  const altReg = ln.altReg || (ln.register === 'polite' ? 'casual' : 'polite');
   const first = words.length;
   const row = h('div', { class: 'line' },
     ln.speaker && h('span', { class: ln.guess ? 'speaker guess' : 'speaker' }, ln.speaker),
     jpEl(ln, words),
-    ln.alt && variantBlock('alt', polite ? '普通体 casual' : '丁寧体 teineigo', ln.alt),
+    ln.alt && variantBlock('alt', altReg === 'casual' ? '普通体 casual' : '丁寧体 teineigo', ln.alt),
     ln.kansai && variantBlock('kansai', '関西弁 Kansai', ln.kansai));
   for (const w of words.slice(first)) w.line = row;
   return row;
 }
 
-async function renderLesson(book, n, seq) {
+// The quiet "save this lesson's audio" link under the title: its size, then 12 / 22, then Saved.
+function saveAudioEl(paths, bytes, seq) {
+  const label = `音声を保存 Save audio offline${bytes ? ` (${(bytes / 1e6).toFixed(1)} MB)` : ''}`;
+  const button = h('button', { type: 'button' }, label);
+  const status = h('span', { role: 'status' });
+  const show = (saved, tried) => {
+    const all = saved === paths.length;
+    button.disabled = false;
+    button.textContent = tried ? 'もう一度 Try again' : label;
+    button.classList.toggle('hidden', all);
+    status.textContent = all ? '✓ 保存済み Saved' : tried ? `${saved} / ${paths.length} だけ保存できました。Only ${saved} of ${paths.length} saved.` : '';
+  };
+  button.addEventListener('click', async () => {
+    button.disabled = true;
+    status.textContent = '';
+    OfflineAudio.persist();
+    const stop = () => seq !== renderSeq;   // the reader left the lesson
+    const saved = await OfflineAudio.save(paths, { stop, onProgress: (n) => { button.textContent = `${n} / ${paths.length}`; } })
+      .catch(() => 0);   // storage blocked
+    show(saved, true);
+  });
+  OfflineAudio.missing(paths).then((todo) => show(paths.length - todo.length, false), () => {});
+  return h('p', { class: 'save-audio' }, button, status);
+}
+
+async function renderLesson({ book, lesson: n, track }, seq, scrollY) {
   Player.setQueue([]);
   el.app.replaceChildren(h('p', { class: 'muted' }, '読み込み中… Loading'));
   let les, books;
@@ -161,6 +204,7 @@ async function renderLesson(book, n, seq) {
     return;
   }
   const queue = [];
+  let target = null;   // the card of the track the address names
   const sections = les.sections.map((sec) => h('section', { class: 'card' },
     h('h3', {}, `${sec.id} ${sec.title}`, sec.bookPage ? h('span', { class: 'sub' }, `本冊 p.${sec.bookPage}`) : null),
     sec.items.map((it) => {
@@ -173,27 +217,34 @@ async function renderLesson(book, n, seq) {
         it.lines.length ? h('div', { class: 'lines' }, it.lines.map((ln) => lineEl(ln, words)))
           : h('p', { class: 'muted' }, it.bookPage ? `スクリプトは本冊 p.${it.bookPage} を見てください。See the book, p.${it.bookPage} (no script text here).` : 'スクリプトなし No script text available (audio only).'));
       btn.addEventListener('click', () => { Player.activate(idx); followIfPlaying(); });   // only the ▶ button plays, not the whole card
-      queue.push({ audio: it.audio, label: `${les.lesson}課 ${sec.id} · ${it.track}`, el: card, words });
+      queue.push({ audio: it.audio, label: `${les.lesson}課 ${sec.id} · ${it.track}`, el: card, words, artist: meta.title, place: { book, lesson: n, track: it.track } });
+      if (it.track === track) target = card;
       return card;
     })));
   Player.setQueue(queue);
   const links = lessonNavLinks(n, meta.lessons.length);
   const prev = links.prev ? h('a', { href: `#/b/${book}/${links.prev}` }, '← 前の課') : h('span');
   const next = links.next ? h('a', { href: `#/b/${book}/${links.next}` }, '次の課 →') : h('span');
-  el.app.replaceChildren(
+  showPage(
     h('p', { class: 'back-nav' }, h('a', { href: '#/' }, '← ' + meta.title)),
     h('h2', { class: 'lesson-title' }, `第${les.lesson}課 ${les.title}`),
+    OfflineAudio.available() && saveAudioEl(queue.map((q) => q.audio), meta.lessons[n - 1]?.audioBytes, seq),
     h('p', { class: 'notice' }, '丁寧さの違い・関西弁は AI が作成した学習用の例で、正確とは限りません。Register and Kansai-ben variants are AI-generated study aids.'),
     h('div', { class: 'section-grid' }, sections),
     h('nav', { class: 'lesson-nav' }, prev, next));
-  window.scrollTo(0, 0);
+  if (target) target.classList.add('target');
+  if (target && scrollY == null) target.scrollIntoView();
+  else window.scrollTo(0, scrollY ?? 0);
+  ScrollPlace.arrive();
 }
 
 function route() {
   const seq = ++renderSeq;
-  const m = location.hash.match(/^#\/b\/(\d+)\/(\d+)$/);
-  if (m) renderLesson(m[1], Number(m[2]), seq); else renderHome(seq);
+  const scrollY = ScrollPlace.leave();
+  const place = parseRoute(location.hash);
+  if (place) renderLesson(place, seq, scrollY); else renderHome(seq, scrollY);
 }
+history.scrollRestoration = 'manual';   // ScrollPlace does it: the browser would scroll before the page is rendered
 window.addEventListener('hashchange', route);
 
 // --- player bar + active highlight ---
@@ -214,9 +265,22 @@ Player.onChange((s) => {
   if (!bar.visible) return;
   const view = playButtonView(true, s.playing);
   paintPlayButton(s.item.el, view);
-  el.playerLabel.textContent = s.item.label;
+  el.playerLabel.textContent = s.failed ? `${s.item.label}: 音声を読み込めません。Could not load audio (offline?)` : s.item.label;
   el.playerToggle.textContent = view.icon;
 });
+
+// The first play in a lesson ends the outline that a link to a track put on its card, and every new track is remembered.
+let startedItem = null;
+Player.onChange((s) => {
+  if (!s.playing || s.item === startedItem) return;
+  startedItem = s.item;
+  for (const card of el.app.querySelectorAll('.target')) card.classList.remove('target');
+  LastTrack.save(s.item.place);
+});
+
+createMediaSession(navigator, Player, (item) => new MediaMetadata({
+  title: item.label, artist: item.artist, artwork: [{ src: 'icon.svg', sizes: 'any', type: 'image/svg+xml' }],
+}));
 
 // --- word highlight (from forced alignment) ---
 // Current word = last one that has started; cleared after a pause so silence isn't "on" a word.
@@ -302,6 +366,7 @@ window.addEventListener('touchmove', (e) => {   // past a tap's jitter
 }, { passive: true });
 window.addEventListener('wheel', (e) => { if (!e.ctrlKey) pauseFollow(e); }, { passive: true });
 window.addEventListener('keydown', (e) => {
+  if (shortcut(e)) { e.preventDefault(); return; }
   const tag = e.target.tagName;
   if (!['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(e.key)) return;
   if (tag === 'INPUT' || (tag === 'BUTTON' && e.key === ' ')) return;
@@ -310,6 +375,29 @@ window.addEventListener('keydown', (e) => {
 window.addEventListener('pointerdown', (e) => {   // dragging the page's scrollbar
   if (e.target === document.documentElement && e.clientX >= e.target.clientWidth) pauseFollow(e);
 });
+
+// --- replay a line ---
+function playLine(start) {
+  if (start == null) return;
+  Player.playFrom(start - LINE_LEAD);
+  resumeFollow();
+}
+function replayLine() { playLine(lineStart(Player.state().item.words, Player.currentTime())); }
+el.playerReplay.addEventListener('click', replayLine);
+
+// Keys while a track is in the player bar: Space = play / pause, ← = replay the line, → = next line. The seek line keeps
+// its own arrow keys, and Space on a button presses that button. True when the key was used.
+function shortcut(e) {
+  const { item } = Player.state();
+  const tag = e.target.tagName;
+  if (!item || settingsOpen() || e.ctrlKey || e.altKey || e.metaKey || e.shiftKey) return false;
+  if (e.key === ' ' && tag !== 'BUTTON') { if (!e.repeat) { Player.toggle(); followIfPlaying(); } }
+  else if (tag === 'INPUT') return false;
+  else if (e.key === 'ArrowLeft') replayLine();
+  else if (e.key === 'ArrowRight') playLine(nextLineStart(item.words, Player.currentTime()));
+  else return false;
+  return true;
+}
 
 // --- keep the screen awake while audio plays ---
 const wakeLock = createWakeLock(navigator, document);
@@ -388,7 +476,11 @@ function initSettingsPanel() {
   const seg = document.getElementById('setting-speed');
   const sync = () => {
     const cur = String(SettingsManager.get('speed'));
-    seg.querySelectorAll('.segmented-btn').forEach((b) => b.classList.toggle('active', b.dataset.value === cur));
+    seg.querySelectorAll('.segmented-btn').forEach((b) => {
+      const on = b.dataset.value === cur;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on);
+    });
   };
   seg.addEventListener('click', (e) => {
     const b = e.target.closest('.segmented-btn');
@@ -419,7 +511,7 @@ function renderInstallRow() {
   const installed = window.matchMedia('(display-mode: standalone)').matches;
   const offer = !installed && !!deferredInstallPrompt;
   el.installButton.classList.toggle('hidden', !offer);
-  el.installRow.classList.toggle('hidden', !offer);   // no heading over an empty row
+  el.installRow.classList.toggle('hidden', !offer);   // an empty row would only take up room
 }
 window.addEventListener('beforeinstallprompt', (e) => {
   e.preventDefault();
@@ -437,7 +529,11 @@ function initUpdateButton() {
     el.updateRow.classList.add('hidden');
     return;
   }
-  const say = (text) => { el.updateHint.textContent = text; el.updateHint.classList.remove('hidden'); };
+  const say = (text) => {
+    el.updateHint.textContent = text;
+    el.updateHint.classList.remove('hidden');
+    el.updateHint.scrollIntoView({ block: 'nearest' });   // it may be below the edge of the dialog on a very low screen
+  };
   const idle = () => { el.updateButton.disabled = false; };
   let reloading = false;
   const finish = () => {
